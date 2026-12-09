@@ -4,7 +4,8 @@
 本仓库不包含其源代码，只包含它导出的官方运行时（`player-static/`、`extensions/`、`ui/`）
 以及作者创作的 `src/` + `assets/`。
 
-> 作者持有 LetsGal 的**可盈利发布授权**，随包分发与公开演示在授权范围内。许可范围见 [NOTICE.md](NOTICE.md)。
+> 作者已**购买 LetsGal 的使用权与发布权限**，随包分发与公开演示在授权范围内。
+> 本项目原创内容的许可见 [LICENSE](LICENSE)（CC BY-NC 4.0），第三方声明见 [NOTICE.md](NOTICE.md)。
 
 仓库里的 `src/` + `assets/` 就是"装配一份可玩版本"所需的全部作者输入。
 

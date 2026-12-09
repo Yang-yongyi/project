@@ -1,0 +1,64 @@
+# LICENSE · 授权说明
+
+本项目采用**分层授权**：作者原创内容用 CC BY-NC 4.0，第三方内容各归其权利人。
+
+---
+
+## 1. 适用 CC BY-NC 4.0 的部分（作者原创）
+
+以下内容由 **杨永毅、陶源** 创作，以 **Creative Commons
+Attribution-NonCommercial 4.0 International（CC BY-NC 4.0）** 授权：
+
+| 内容 | 位置 |
+|---|---|
+| 剧情文本与演出编排（章节 JSON） | `src/chapters/*.json` |
+| 角色 / 场景 / 变量配置 | `src/meta.json`、`src/manifest.json`、`src/config.json` |
+| 美术资源（AI 生成后人工筛选与调色） | `assets/images/`、`assets/gallery-thumbnails/` |
+| 本项目编写的文档与截图 | `README.md`、`PROCESS.md`、`BUILD.md`、`NOTICE.md`、`screenshots/` |
+
+**你可以自由地：**
+
+- **共享** —— 以任何媒介或格式复制、发行本作品
+- **演绎** —— 修改、转换或以本作品为基础进行创作
+
+**但必须遵守：**
+
+- **署名（BY）** —— 必须给出适当署名、提供许可协议链接，并说明是否作出修改
+- **非商业（NC）** —— **不得将本作品用于商业目的**
+- **不得增加限制** —— 不得用法律条款或技术措施限制他人做许可协议允许的事
+
+**建议署名格式：**
+
+```
+《门内的春天》 by 杨永毅、陶源， licensed under CC BY-NC 4.0
+https://creativecommons.org/licenses/by-nc/4.0/
+```
+
+**完整法律文本（简体中文）：**
+https://creativecommons.org/licenses/by-nc/4.0/legalcode.zh-Hans
+
+---
+
+## 2. 不适用上述许可的部分（第三方）
+
+CC BY-NC 4.0 **仅覆盖第 1 节列出的作者原创内容**。以下内容各自保留原有权利，
+**不得**按 CC BY-NC 4.0 再分发：
+
+| 内容 | 位置 | 权利 / 授权 |
+|---|---|---|
+| **LetsGal Studio 运行时** | `player-static/`、`extensions/`、`ui/` | 第三方**非开源**引擎构建产物。作者已**购买其使用权与发布权限**，仅在授权范围内随作品分发；源码不在本仓库 |
+| **Spine Runtimes** | `SPINE-RUNTIMES-LICENSE.txt` | © Esoteric Software LLC，遵循 Spine Editor License Agreement |
+| **字体** | `assets/fonts/` | 各自的 SIL OFL / 商用许可，原文见 `assets/fonts/licenses/` |
+| **BGM 与音效** | `assets/audio/` | 素材库授权（耳聆网等），仅限本作使用 |
+
+> 简言之：**故事归我们（CC BY-NC 4.0），播放器归 LetsGal（已购授权），字体与音频归各自的作者。**
+> 详见 [NOTICE.md](NOTICE.md)。
+
+---
+
+## 3. 商业使用
+
+如需将本作品（或其改编）用于商业目的，请先联系作者获得单独授权：
+`Yang-yongyi`（GitHub）。
+
+2026-12
