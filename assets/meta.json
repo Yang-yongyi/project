@@ -10524,7 +10524,8 @@
       "action-sfx.onUiClick": true
     },
     "ink.zenly.ext-8fe2d3": {
-      "click-effects.preset": "starlight"
+      "click-effects.preset": "starlight",
+      "click-effects.enabled": false
     },
     "avg.official.studio-ui-showcase": {
       "showcase-card.animation": "fade"

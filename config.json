@@ -10,12 +10,12 @@
   "graphicsRendering": {
     "mode": "auto",
     "fixedScale": 1,
-    "autoMaxScale": 2,
+    "autoMaxScale": 1.5,
     "antialias": true,
     "imageSampling": "auto",
     "chineseLineBreak": true,
     "frameRate": 60,
-    "effectQuality": "high"
+    "effectQuality": "medium"
   },
   "autoSave": {
     "enabled": true,
