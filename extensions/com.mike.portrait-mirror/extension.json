@@ -1,0 +1,11 @@
+{
+  "id": "com.mike.portrait-mirror",
+  "name": "立绘镜转",
+  "author": "Mike233",
+  "version": "0.1.0",
+  "entry": "dist/index.mjs",
+  "hasProgram": true,
+  "sdkVersion": "^3.5.0",
+  "description": "在剧本中临时左右镜转指定角色的舞台立绘，支持恢复原方向。",
+  "permissions": []
+}

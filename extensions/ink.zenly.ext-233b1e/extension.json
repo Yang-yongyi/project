@@ -1,0 +1,10 @@
+{
+  "id": "ink.zenly.ext-233b1e",
+  "name": "复杂粒子效果",
+  "author": "池水三两升",
+  "version": "1.0.0",
+  "entry": "dist/index.mjs",
+  "hasProgram": true,
+  "sdkVersion": "^1.21.0",
+  "description": "提供樱花、飘雪、孔明灯、礼花等粒子特效，支持可视化调参、多轨道编排、循环播放、自定义预设、图层控制与存档恢复。"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "com.mike.bookmark",
+  "name": "保存并退出",
+  "author": "Mike233",
+  "version": "0.2.1",
+  "entry": "dist/index.mjs",
+  "hasProgram": true,
+  "sdkVersion": "^2.8.0-beta.1",
+  "description": "一键保存当前状态并结束游戏；下次打开自动回到你停下的那句话。",
+  "permissions": []
+}

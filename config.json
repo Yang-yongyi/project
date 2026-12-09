@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "assetsUrl": "./assets/",
+  "title": "门内的春天",
+  "gameId": "5e076916-cdcb-43d2-a530-54855985ccea",
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "graphicsRendering": {
+    "mode": "auto",
+    "fixedScale": 1,
+    "autoMaxScale": 2,
+    "antialias": true,
+    "imageSampling": "auto",
+    "chineseLineBreak": true,
+    "frameRate": 60,
+    "effectQuality": "high"
+  },
+  "autoSave": {
+    "enabled": true,
+    "intervalSeconds": 300
+  },
+  "backgroundColor": "#ffffff",
+  "window": {
+    "lockAspectRatio": false,
+    "allowMaximize": true,
+    "allowFullscreen": true,
+    "launchMode": "windowed"
+  },
+  "cursor": {
+    "mode": "custom",
+    "image": "images/db697f681dbe3c82c78f3797877ba290.png",
+    "imagePixelRatio": 2,
+    "imageSize": {
+      "width": 24,
+      "height": 24
+    },
+    "hotspot": {
+      "x": 4,
+      "y": 4
+    },
+    "fallback": "default",
+    "css": "",
+    "cssImagePixelRatio": 1,
+    "cssImageSize": {
+      "width": 24,
+      "height": 24
+    }
+  },
+  "encryption": null,
+  "analytics": {
+    "official": true,
+    "gameVersion": "1.0.0"
+  }
+}

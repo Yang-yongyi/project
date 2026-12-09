@@ -1,0 +1,288 @@
+{
+  "version": 2,
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "elements": [
+    {
+      "id": "mask",
+      "type": "rect",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "anchor": "c",
+      "name": "遮罩",
+      "style": {
+        "fill": "rgba(8, 10, 14, 0.9)",
+        "radius": 0,
+        "backdropBlur": 24,
+        "opacity": 100,
+        "customCss": "background-image: radial-gradient(ellipse 62% 55% at 82% -8%, rgba(227,194,104,0.1), transparent 62%), radial-gradient(ellipse 50% 46% at 4% 104%, rgba(94,110,140,0.12), transparent 66%), linear-gradient(160deg, rgba(14,17,24,0.97), rgba(7,9,13,0.97));"
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 420,
+          "delayMs": 0
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 220,
+          "delayMs": 80
+        }
+      },
+      "selectorId": "vui-f64705ad201e50cbb261c4275c660dbb"
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "rect": {
+        "x": 104,
+        "y": 76,
+        "w": 680,
+        "h": 24
+      },
+      "anchor": "tl",
+      "name": "文字_小标",
+      "style": {
+        "fontSize": 13,
+        "color": "#e3c268",
+        "letterSpacing": 5,
+        "fontWeight": 700,
+        "fontFamily": "\"JetBrains Mono\", \"SF Mono\", \"Menlo\", monospace",
+        "opacity": 100,
+        "customCss": "text-transform: uppercase; text-shadow: 0 0 14px rgba(227,194,104,0.22);"
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 360,
+          "delayMs": 70
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 140,
+          "delayMs": 40
+        }
+      },
+      "props": {
+        "text": "GLOSSARY / WORLD NOTES"
+      },
+      "selectorId": "vui-bd0186ad30e757b1a648d5d7795d437e"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "rect": {
+        "x": 100,
+        "y": 106,
+        "w": 820,
+        "h": 72
+      },
+      "anchor": "tl",
+      "name": "文字_用语辞典",
+      "style": {
+        "fontSize": 48,
+        "color": "#ece9df",
+        "letterSpacing": 6,
+        "fontWeight": 740,
+        "fontFamily": "\"M PLUS Rounded 1c\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "opacity": 100,
+        "customCss": "text-shadow: 0 4px 26px rgba(0,0,0,0.6);"
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 440,
+          "delayMs": 105
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 200,
+          "delayMs": 20
+        }
+      },
+      "props": {
+        "text": "用语辞典"
+      },
+      "selectorId": "vui-f82184ff3e495746be437c84792a1d41"
+    },
+    {
+      "id": "title-rule",
+      "type": "line",
+      "rect": {
+        "x": 104,
+        "y": 196,
+        "w": 380,
+        "h": 2
+      },
+      "anchor": "tl",
+      "name": "装饰_标题线",
+      "style": {
+        "fill": "rgba(227,194,104,0.5)",
+        "opacity": 100,
+        "customCss": "background: linear-gradient(90deg, rgba(227,194,104,0.55), transparent);"
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-left",
+          "durationMs": 460,
+          "delayMs": 150
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 140,
+          "delayMs": 0
+        }
+      },
+      "props": {},
+      "selectorId": "vui-42c77c8cb6de5b908fabf534671f57bf"
+    },
+    {
+      "id": "close-btn",
+      "type": "button",
+      "rect": {
+        "x": 1760,
+        "y": 84,
+        "w": 52,
+        "h": 52
+      },
+      "anchor": "tr",
+      "name": "按钮_关闭当前界面",
+      "style": {
+        "fontSize": 21,
+        "color": "#e3c268",
+        "fill": "rgba(227,194,104,0.06)",
+        "borderColor": "rgba(227,194,104,0.32)",
+        "borderWidth": 1,
+        "radius": 10,
+        "opacity": 100,
+        "customCss": "transition: background .16s, border-color .16s, transform .2s cubic-bezier(0.22,1,0.36,1); &:hover { background: rgba(227,194,104,0.14); border-color: rgba(227,194,104,0.72); transform: rotate(90deg); }"
+      },
+      "animation": {
+        "enter": {
+          "preset": "scale",
+          "durationMs": 300,
+          "delayMs": 190
+        },
+        "exit": {
+          "preset": "shrink",
+          "durationMs": 160,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "×"
+      },
+      "events": {
+        "onClick": {
+          "type": "ui.close"
+        }
+      },
+      "selectorId": "vui-ce12c0bc77935f119581f2eff30474c1"
+    },
+    {
+      "id": "glossary-book",
+      "type": "glossary",
+      "rect": {
+        "x": 100,
+        "y": 236,
+        "w": 1720,
+        "h": 730
+      },
+      "anchor": "c",
+      "name": "智能组件_词条书",
+      "style": {
+        "radius": 16,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "rise",
+          "durationMs": 520,
+          "delayMs": 220
+        },
+        "exit": {
+          "preset": "sink",
+          "durationMs": 240,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "sharedSource": "ext:ink.zenly.glossary.entries",
+        "slotSource": "",
+        "detailLayout": "text",
+        "listRatio": 32,
+        "listRows": 8,
+        "showCategories": true,
+        "allCategoryLabel": "全部",
+        "lockedMode": "masked",
+        "lockedTitle": "???",
+        "lockedBody": "尚未解锁。随剧情推进,这一条会被记录下来。",
+        "showUnreadDots": true,
+        "readSource": "ext:ink.zenly.glossary.read",
+        "markReadTarget": "ink.zenly.glossary/mark-read",
+        "themeVariable": "ink.zenly.glossary.theme",
+        "accentColor": "#e3c268",
+        "panelFill": "rgba(12, 15, 22, 0.72)",
+        "textColor": "#ece9df",
+        "titleField": "title",
+        "categoryField": "category",
+        "subtitleField": "subtitle",
+        "bodyField": "body",
+        "imageField": "image",
+        "orderField": "order",
+        "unlockedField": "unlocked",
+        "emptyText": "辞典里还没有任何词条"
+      },
+      "selectorId": "vui-cd5f423aba0251338e2d81549033c606"
+    },
+    {
+      "id": "footer-hint",
+      "type": "text",
+      "rect": {
+        "x": 102,
+        "y": 1006,
+        "w": 780,
+        "h": 22
+      },
+      "anchor": "bl",
+      "name": "文字_底部提示",
+      "style": {
+        "fontSize": 10,
+        "color": "rgba(220,218,205,0.36)",
+        "letterSpacing": 2,
+        "fontFamily": "\"JetBrains Mono\", monospace",
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 320,
+          "delayMs": 360
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 120,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "点击词条查看详情 / 右上角可切换配色主题"
+      },
+      "selectorId": "vui-4fce9517e5ea5f0ea53ec35ab4960fa3"
+    }
+  ],
+  "transition": {
+    "exit": {
+      "preset": "fade",
+      "durationMs": 240,
+      "delayMs": 0
+    }
+  },
+  "name": "用语辞典"
+}

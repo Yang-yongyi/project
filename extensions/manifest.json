@@ -1,0 +1,54 @@
+{
+  "extensions": [
+    {
+      "id": "avg.internal.default-shell",
+      "manifestPath": "avg.internal.default-shell/manifest.json",
+      "entryPath": "avg.internal.default-shell/dist/index.mjs"
+    },
+    {
+      "id": "avg.official.image-overlay",
+      "manifestPath": "avg.official.image-overlay/extension.json",
+      "entryPath": "avg.official.image-overlay/dist/index.mjs"
+    },
+    {
+      "id": "avg.official.studio-ui-showcase",
+      "manifestPath": "avg.official.studio-ui-showcase/extension.json",
+      "entryPath": "avg.official.studio-ui-showcase/dist/index.mjs"
+    },
+    {
+      "id": "com.angrypowman.character-stickers",
+      "manifestPath": "com.angrypowman.character-stickers/extension.json",
+      "entryPath": "com.angrypowman.character-stickers/dist/index.mjs"
+    },
+    {
+      "id": "com.mike.bookmark",
+      "manifestPath": "com.mike.bookmark/extension.json",
+      "entryPath": "com.mike.bookmark/dist/index.mjs"
+    },
+    {
+      "id": "com.mike.portrait-mirror",
+      "manifestPath": "com.mike.portrait-mirror/extension.json",
+      "entryPath": "com.mike.portrait-mirror/dist/index.mjs"
+    },
+    {
+      "id": "com.xts619.action-sfx",
+      "manifestPath": "com.xts619.action-sfx/extension.json",
+      "entryPath": "com.xts619.action-sfx/dist/index.mjs"
+    },
+    {
+      "id": "ink.zenly.ext-233b1e",
+      "manifestPath": "ink.zenly.ext-233b1e/extension.json",
+      "entryPath": "ink.zenly.ext-233b1e/dist/index.mjs"
+    },
+    {
+      "id": "ink.zenly.ext-8fe2d3",
+      "manifestPath": "ink.zenly.ext-8fe2d3/extension.json",
+      "entryPath": "ink.zenly.ext-8fe2d3/dist/index.mjs"
+    },
+    {
+      "id": "ink.zenly.glossary",
+      "manifestPath": "ink.zenly.glossary/extension.json",
+      "entryPath": "ink.zenly.glossary/dist/index.mjs"
+    }
+  ]
+}

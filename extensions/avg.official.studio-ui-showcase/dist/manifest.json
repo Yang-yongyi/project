@@ -1,0 +1,12 @@
+{
+  "id": "avg.official.studio-ui-showcase",
+  "name": "Studio 组件包演示",
+  "description": "给扩展开发者看的示例：演示怎样自定义扩展设置页和扩展方法的检查器。不用于游戏项目。",
+  "author": "LetsGal Studio",
+  "version": "1.0.0",
+  "entry": "dist/index.mjs",
+  "studioEntry": "dist/studio.mjs",
+  "sdkVersion": ">=1.0.0",
+  "riskTier": "safe",
+  "permissions": []
+}

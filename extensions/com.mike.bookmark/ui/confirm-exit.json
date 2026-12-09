@@ -1,0 +1,152 @@
+{
+  "version": 2,
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "elements": [
+    {
+      "id": "backdrop",
+      "type": "rect",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 1080
+      },
+      "anchor": "c",
+      "selectorId": "vui-5381ceb885075c04a6af010a1a2779b5",
+      "name": "背景遮罩",
+      "style": {
+        "fill": "rgba(0,0,0,.55)"
+      }
+    },
+    {
+      "id": "panel",
+      "type": "rect",
+      "rect": {
+        "x": 550,
+        "y": 345,
+        "w": 820,
+        "h": 390
+      },
+      "anchor": "c",
+      "selectorId": "vui-6e264e1afaac5a74add6e54af0344b12",
+      "name": "确认框底板",
+      "style": {
+        "fill": "#ffffff",
+        "borderColor": "#bbbbbb",
+        "borderWidth": 1,
+        "radius": 8,
+        "customCss": "box-shadow: 0 8px 28px rgba(0,0,0,.25); pointer-events: none;"
+      }
+    },
+    {
+      "id": "question",
+      "type": "text",
+      "rect": {
+        "x": 602,
+        "y": 389,
+        "w": 716,
+        "h": 56
+      },
+      "anchor": "c",
+      "selectorId": "vui-f5f9b01baec055c9859ef075244dcb37",
+      "name": "确认标题",
+      "style": {
+        "fontSize": 36,
+        "fontWeight": 600,
+        "color": "#222222",
+        "fontFamily": "\"Segoe UI\",\"Microsoft YaHei\",sans-serif",
+        "textAlign": "left"
+      },
+      "props": {
+        "text": "保存并退出？"
+      }
+    },
+    {
+      "id": "description",
+      "type": "text",
+      "rect": {
+        "x": 602,
+        "y": 475,
+        "w": 716,
+        "h": 92
+      },
+      "anchor": "c",
+      "selectorId": "vui-e53693a02a6e55bea843616a9b61d847",
+      "name": "说明文字",
+      "style": {
+        "fontSize": 26,
+        "color": "#555555",
+        "fontFamily": "\"Segoe UI\",\"Microsoft YaHei\",sans-serif",
+        "textAlign": "left",
+        "customCss": "line-height: 1.7;"
+      },
+      "props": {
+        "text": "保存当前进度并关闭游戏。\n下次打开时，将回到当前对白。"
+      }
+    },
+    {
+      "id": "cancel",
+      "type": "button",
+      "rect": {
+        "x": 602,
+        "y": 619,
+        "w": 346,
+        "h": 64
+      },
+      "anchor": "c",
+      "selectorId": "vui-27f841f9d2a751b886d8783586b3220d",
+      "name": "返回游戏（取消）",
+      "refId": "bookmark-cancel",
+      "style": {
+        "fontSize": 26,
+        "color": "#222222",
+        "fill": "#f5f5f5",
+        "borderColor": "#999999",
+        "borderWidth": 1,
+        "radius": 4,
+        "fontFamily": "\"Segoe UI\",\"Microsoft YaHei\",sans-serif",
+        "customCss": "&:hover { background: #e5e5e5 !important; color: #222222 !important; border-color: #555555 !important; } &:focus-visible { outline: 3px solid #377cc8; outline-offset: 3px; }"
+      },
+      "props": {
+        "text": "返回游戏"
+      }
+    },
+    {
+      "id": "confirm",
+      "type": "button",
+      "rect": {
+        "x": 972,
+        "y": 619,
+        "w": 346,
+        "h": 64
+      },
+      "anchor": "c",
+      "selectorId": "vui-59589c00d49d502b96b77c58d5a071c6",
+      "name": "保存并退出（确认）",
+      "refId": "bookmark-confirm",
+      "style": {
+        "fontSize": 26,
+        "color": "#ffffff",
+        "fill": "#303030",
+        "borderColor": "#303030",
+        "borderWidth": 1,
+        "radius": 4,
+        "fontFamily": "\"Segoe UI\",\"Microsoft YaHei\",sans-serif",
+        "customCss": "&:hover { background: #111111 !important; color: #ffffff !important; border-color: #111111 !important; } &:focus-visible { outline: 3px solid #377cc8; outline-offset: 3px; }"
+      },
+      "props": {
+        "text": "保存并退出"
+      }
+    }
+  ],
+  "container": {
+    "size": "(100%, 100%)",
+    "position": "(0, 0)",
+    "interactable": true,
+    "pointerEventsPassthrough": false
+  },
+  "name": "确认保存并退出"
+}

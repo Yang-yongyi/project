@@ -1,0 +1,13 @@
+{
+  "id": "avg.official.studio-ui-showcase",
+  "name": "Studio 组件包演示",
+  "author": "愤怒的泡面",
+  "version": "1.0.0",
+  "entry": "dist/index.mjs",
+  "hasProgram": true,
+  "sdkVersion": ">=1.0.0",
+  "description": "给扩展开发者看的示例：演示怎样自定义扩展设置页和扩展方法的检查器。不用于游戏项目。",
+  "studioEntry": "dist/studio.mjs",
+  "permissions": [],
+  "riskTier": "safe"
+}

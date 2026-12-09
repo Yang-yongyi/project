@@ -1,11 +1,11 @@
-# 构建产物 / 本地临时文件
+# 构建产物 / 本地临时文件（仅根目录）
+/dist/
+/build/
+/out/
+/release/
 *.zip
 *.7z
 *.rar
-dist/
-build/
-out/
-release/
 
 # Windows
 Thumbs.db

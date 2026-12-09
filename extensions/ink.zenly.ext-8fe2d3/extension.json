@@ -1,0 +1,11 @@
+{
+  "id": "ink.zenly.ext-8fe2d3",
+  "name": "鼠标点击特效",
+  "author": "池水Official",
+  "version": "1.1.0",
+  "entry": "dist/index.mjs",
+  "hasProgram": true,
+  "sdkVersion": "^1.21.0",
+  "description": "为 LetsGal Studio 游戏舞台提供全局鼠标点击反馈，内置十种 Canvas 粒子特效，支持主辅色、尺寸、密度、时长与叠加数量配置，并保持对话、按钮和选项等底层交互正常。",
+  "permissions": []
+}

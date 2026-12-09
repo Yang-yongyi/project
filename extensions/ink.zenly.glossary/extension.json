@@ -1,0 +1,100 @@
+{
+  "id": "ink.zenly.glossary",
+  "name": "用语辞典",
+  "author": "一只池水喵",
+  "version": "1.1.3",
+  "entry": "dist/index.mjs",
+  "hasProgram": true,
+  "sdkVersion": ">=2.0.0",
+  "description": "剧本指令登记与解锁世界观词条(TIPS),解锁时弹书签横幅;词条书界面支持分类浏览、未读红点与玩家主题换色。",
+  "dataDependencies": {
+    "glossaryCatalog": {
+      "contract": "ink.zenly.glossary-catalog",
+      "version": "^1.0.0",
+      "name": "用语辞典词条",
+      "description": "用语辞典的词条目录。词条名称是唯一键，正文、分类、配图等内容均在资产中心维护。",
+      "access": "read",
+      "autoCreate": {
+        "contractVersion": "1.0.0",
+        "name": "用语辞典",
+        "runtimePolicy": "readonly",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "description": "业务唯一的词条名称"
+            },
+            "category": {
+              "type": "string"
+            },
+            "subtitle": {
+              "type": "string"
+            },
+            "body": {
+              "type": "string"
+            },
+            "image": {
+              "type": "string"
+            },
+            "order": {
+              "type": "number"
+            },
+            "unlocked": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "title"
+          ],
+          "additionalProperties": true,
+          "columns": [
+            {
+              "key": "title",
+              "label": "词条名称",
+              "type": "text",
+              "description": "必填且必须唯一；剧本中的解锁指令直接使用这个名称。"
+            },
+            {
+              "key": "category",
+              "label": "分类",
+              "type": "text"
+            },
+            {
+              "key": "subtitle",
+              "label": "副标题",
+              "type": "text"
+            },
+            {
+              "key": "body",
+              "label": "正文",
+              "type": "long-text"
+            },
+            {
+              "key": "image",
+              "label": "配图",
+              "type": "image"
+            },
+            {
+              "key": "order",
+              "label": "排序权重",
+              "type": "number",
+              "description": "数值越小越靠前；留空时按数据集合中的顺序。"
+            },
+            {
+              "key": "unlocked",
+              "label": "初始解锁",
+              "type": "boolean",
+              "default": false
+            }
+          ],
+          "titleColumn": "title",
+          "imageColumn": "image"
+        },
+        "documents": []
+      }
+    }
+  },
+  "permissions": [],
+  "riskTier": "safe"
+}

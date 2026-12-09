@@ -1,0 +1,220 @@
+{
+  "version": 2,
+  "name": "用语解锁横幅",
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "elements": [
+    {
+      "id": "toast-card",
+      "type": "rect",
+      "name": "横幅底板",
+      "rect": {
+        "x": 1392,
+        "y": 42,
+        "w": 476,
+        "h": 132
+      },
+      "anchor": "tr",
+      "style": {
+        "fill": "rgba(16, 20, 28, 0.88)",
+        "borderColor": "rgba(227, 194, 104, 0.3)",
+        "borderWidth": 1,
+        "radius": 16,
+        "backdropBlur": 12,
+        "opacity": 100,
+        "customCss": "background-image:radial-gradient(circle at 92% 12%,rgba(227,194,104,.12),transparent 36%),linear-gradient(145deg,rgba(25,29,39,.94),rgba(12,15,22,.94));box-shadow:0 18px 48px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.06);"
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-right",
+          "durationMs": 360,
+          "delayMs": 0
+        },
+        "exit": {
+          "preset": "slide-right",
+          "durationMs": 260,
+          "delayMs": 0
+        }
+      }
+    },
+    {
+      "id": "toast-accent",
+      "type": "rect",
+      "name": "书签强调线",
+      "rect": {
+        "x": 1410,
+        "y": 60,
+        "w": 4,
+        "h": 96
+      },
+      "anchor": "tr",
+      "style": {
+        "fill": "#e3c268",
+        "radius": 999,
+        "opacity": 100,
+        "customCss": "background:linear-gradient(180deg,#e3c268,rgba(227,194,104,.22));box-shadow:0 0 14px rgba(227,194,104,.28);"
+      },
+      "animation": {
+        "enter": {
+          "preset": "scale",
+          "durationMs": 420,
+          "delayMs": 100
+        },
+        "exit": {
+          "preset": "shrink",
+          "durationMs": 180,
+          "delayMs": 0
+        }
+      }
+    },
+    {
+      "id": "toast-book",
+      "type": "text",
+      "name": "书签图标",
+      "rect": {
+        "x": 1434,
+        "y": 82,
+        "w": 52,
+        "h": 52
+      },
+      "anchor": "tr",
+      "style": {
+        "fontSize": 23,
+        "fontWeight": 700,
+        "color": "#e3c268",
+        "textAlign": "center",
+        "opacity": 100,
+        "customCss": "display:flex;align-items:center;justify-content:center;border:1px solid rgba(227,194,104,.34);border-radius:14px;background:rgba(227,194,104,.09);"
+      },
+      "animation": {
+        "enter": {
+          "preset": "scale",
+          "durationMs": 320,
+          "delayMs": 120
+        },
+        "exit": {
+          "preset": "shrink",
+          "durationMs": 180,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "◇"
+      }
+    },
+    {
+      "id": "toast-label",
+      "type": "text",
+      "name": "用语解锁标签",
+      "rect": {
+        "x": 1510,
+        "y": 67,
+        "w": 130,
+        "h": 24
+      },
+      "anchor": "tr",
+      "style": {
+        "fontSize": 12,
+        "fontWeight": 700,
+        "color": "#e3c268",
+        "letterSpacing": 4,
+        "opacity": 100
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 280,
+          "delayMs": 150
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 140,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "用语解锁"
+      }
+    },
+    {
+      "id": "toast-category",
+      "refId": "glossary-toast-category",
+      "type": "text",
+      "name": "词条分类",
+      "rect": {
+        "x": 1650,
+        "y": 64,
+        "w": 190,
+        "h": 28
+      },
+      "anchor": "tr",
+      "style": {
+        "fontSize": 11,
+        "color": "rgba(227,194,104,0.86)",
+        "textAlign": "center",
+        "opacity": 100,
+        "customCss": "display:flex;align-items:center;justify-content:center;border:1px solid rgba(227,194,104,.24);border-radius:999px;background:rgba(227,194,104,.06);padding:0 10px;"
+      },
+      "animation": {
+        "enter": {
+          "preset": "fade",
+          "durationMs": 260,
+          "delayMs": 190
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 120,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "世界观"
+      }
+    },
+    {
+      "id": "toast-text",
+      "refId": "glossary-toast-text",
+      "type": "text",
+      "name": "动态解锁文案",
+      "rect": {
+        "x": 1510,
+        "y": 101,
+        "w": 330,
+        "h": 42
+      },
+      "anchor": "tr",
+      "style": {
+        "fontSize": 19,
+        "fontWeight": 650,
+        "color": "rgba(255, 255, 255, 0.95)",
+        "letterSpacing": 1,
+        "opacity": 100,
+        "customCss": "display:flex;align-items:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-shadow:0 2px 12px rgba(0,0,0,.48);"
+      },
+      "animation": {
+        "enter": {
+          "preset": "slide-right",
+          "durationMs": 340,
+          "delayMs": 160
+        },
+        "exit": {
+          "preset": "fade",
+          "durationMs": 150,
+          "delayMs": 0
+        }
+      },
+      "props": {
+        "text": "新的词条已记录"
+      }
+    }
+  ],
+  "transition": {
+    "exit": {
+      "preset": "fade",
+      "durationMs": 260,
+      "delayMs": 0
+    }
+  }
+}
