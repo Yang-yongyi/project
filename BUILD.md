@@ -2,7 +2,9 @@
 
 本作由 **LetsGal Studio** 制作并导出。**LetsGal 是第三方非开源引擎**：
 本仓库不包含其源代码，只包含它导出的官方运行时（`player-static/`、`extensions/`、`ui/`）
-以及作者创作的 `src/` + `assets/`。许可范围见 [NOTICE.md](NOTICE.md)。
+以及作者创作的 `src/` + `assets/`。
+
+> 作者持有 LetsGal 的**可盈利发布授权**，随包分发与公开演示在授权范围内。许可范围见 [NOTICE.md](NOTICE.md)。
 
 仓库里的 `src/` + `assets/` 就是"装配一份可玩版本"所需的全部作者输入。
 
