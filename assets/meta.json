@@ -115,7 +115,7 @@
         "expressions": [
           {
             "name": "不安",
-            "assetPath": "images/a6f92be10fb7cc09aaaed3596c64fe99.png",
+            "assetPath": "images/a6f92be10fb7cc09aaaed3596c64fe99.webp",
             "portraitProfileId": "8be6933a-e295-4e1d-aa38-1aec1936438a-portrait",
             "portraitProfileStates": {
               "8be6933a-e295-4e1d-aa38-1aec1936438a-portrait": null
@@ -124,7 +124,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/984c1919dd70c83c9c07949636d7bb91.webp",
-              "sourceAssetPath": "images/a6f92be10fb7cc09aaaed3596c64fe99.png",
+              "sourceAssetPath": "images/a6f92be10fb7cc09aaaed3596c64fe99.webp",
               "sourceHash": "3839591cbfc10aa2f3ddb18a7cdf2aecf2308fcd34e45a2496a820ca9184685d",
               "sourceSize": 1458950,
               "sourceMtimeMs": 1796286852881.521
@@ -132,7 +132,7 @@
           },
           {
             "name": "尴尬",
-            "assetPath": "images/101fdad615857f8da0370c3b57a87c16.png",
+            "assetPath": "images/101fdad615857f8da0370c3b57a87c16.webp",
             "portraitProfileId": "8be6933a-e295-4e1d-aa38-1aec1936438a-portrait",
             "portraitProfileStates": {
               "8be6933a-e295-4e1d-aa38-1aec1936438a-portrait": null
@@ -141,7 +141,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/46d0cd1722ee864369439989d286d858.webp",
-              "sourceAssetPath": "images/101fdad615857f8da0370c3b57a87c16.png",
+              "sourceAssetPath": "images/101fdad615857f8da0370c3b57a87c16.webp",
               "sourceHash": "7b9bfa18cdba2401f0479cd947ff7ea6d66da4f285e838195d717a80c373aec3",
               "sourceSize": 1322364,
               "sourceMtimeMs": 1796287117976.6287
@@ -149,7 +149,7 @@
           },
           {
             "name": "高兴",
-            "assetPath": "images/261f38f24bc2ad7a0bcc6d8728aa88e0.png",
+            "assetPath": "images/261f38f24bc2ad7a0bcc6d8728aa88e0.webp",
             "portraitProfileId": "8be6933a-e295-4e1d-aa38-1aec1936438a-portrait",
             "portraitProfileStates": {
               "8be6933a-e295-4e1d-aa38-1aec1936438a-portrait": null
@@ -158,7 +158,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/82f98045983bbc752a2508fd5033c6f1.webp",
-              "sourceAssetPath": "images/261f38f24bc2ad7a0bcc6d8728aa88e0.png",
+              "sourceAssetPath": "images/261f38f24bc2ad7a0bcc6d8728aa88e0.webp",
               "sourceHash": "8e91d0e56e1e73c051891aba82ac3dbed083203152b4612f4c880aa6927eafee",
               "sourceSize": 1313144,
               "sourceMtimeMs": 1796287139784.391
@@ -166,7 +166,7 @@
           },
           {
             "name": "害羞",
-            "assetPath": "images/fc2592d4290495c5a0f27f44f1e8d623.png",
+            "assetPath": "images/fc2592d4290495c5a0f27f44f1e8d623.webp",
             "portraitProfileId": "8be6933a-e295-4e1d-aa38-1aec1936438a-portrait",
             "portraitProfileStates": {
               "8be6933a-e295-4e1d-aa38-1aec1936438a-portrait": null
@@ -175,7 +175,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/3c8244e46356ab5ceb6e63a0a197d070.webp",
-              "sourceAssetPath": "images/fc2592d4290495c5a0f27f44f1e8d623.png",
+              "sourceAssetPath": "images/fc2592d4290495c5a0f27f44f1e8d623.webp",
               "sourceHash": "46463bc281555b8c934883bab5f8e4952455f899cc2b35157df80f1081c6a664",
               "sourceSize": 1292530,
               "sourceMtimeMs": 1796287108840.797
@@ -183,7 +183,7 @@
           },
           {
             "name": "平静",
-            "assetPath": "images/5eb6d4127caddb9a3098f39d97201350.png",
+            "assetPath": "images/5eb6d4127caddb9a3098f39d97201350.webp",
             "portraitProfileId": "8be6933a-e295-4e1d-aa38-1aec1936438a-portrait",
             "portraitProfileStates": {
               "8be6933a-e295-4e1d-aa38-1aec1936438a-portrait": null
@@ -200,7 +200,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/80219fe9a92f946e35158346f201f67b.webp",
-              "sourceAssetPath": "images/5eb6d4127caddb9a3098f39d97201350.png",
+              "sourceAssetPath": "images/5eb6d4127caddb9a3098f39d97201350.webp",
               "sourceHash": "92afbf50a6976aa85276faf1f7587a1a41b81eca027651b80f7a202cffcf8414",
               "sourceSize": 1079798,
               "sourceMtimeMs": 1796287073088.9507,
@@ -214,7 +214,7 @@
           },
           {
             "name": "失落",
-            "assetPath": "images/5e5b8f1f7bca597c9e1a5ae53a9e3690.png",
+            "assetPath": "images/5e5b8f1f7bca597c9e1a5ae53a9e3690.webp",
             "portraitProfileId": "8be6933a-e295-4e1d-aa38-1aec1936438a-portrait",
             "portraitProfileStates": {
               "8be6933a-e295-4e1d-aa38-1aec1936438a-portrait": null
@@ -223,7 +223,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/a985033c63cfd76e212ac5faf8284567.webp",
-              "sourceAssetPath": "images/5e5b8f1f7bca597c9e1a5ae53a9e3690.png",
+              "sourceAssetPath": "images/5e5b8f1f7bca597c9e1a5ae53a9e3690.webp",
               "sourceHash": "4ce5ec5930a96315adda2c9856b9cb0d00fbdc5a4ffaa0ff1973cb6feff49fed",
               "sourceSize": 793404,
               "sourceMtimeMs": 1796287902773.8845
@@ -231,7 +231,7 @@
           },
           {
             "name": "坚定",
-            "assetPath": "images/457b5c71349ed0567f0a03a57d9ae7f6.png",
+            "assetPath": "images/457b5c71349ed0567f0a03a57d9ae7f6.webp",
             "portraitProfileId": "8be6933a-e295-4e1d-aa38-1aec1936438a-portrait",
             "portraitProfileStates": {
               "8be6933a-e295-4e1d-aa38-1aec1936438a-portrait": null
@@ -240,7 +240,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/b759b32b2a41a0f29d971f666a815db6.webp",
-              "sourceAssetPath": "images/457b5c71349ed0567f0a03a57d9ae7f6.png",
+              "sourceAssetPath": "images/457b5c71349ed0567f0a03a57d9ae7f6.webp",
               "sourceHash": "08bbdaf282f8a693df287d9c883f027bd7dc45d36e42d76141364bb02c683b3e",
               "sourceSize": 958890,
               "sourceMtimeMs": 1796449549218.2234
@@ -248,7 +248,7 @@
           },
           {
             "name": "小心",
-            "assetPath": "images/0a7faa2b586dfe02f9333c91c6237641.png",
+            "assetPath": "images/0a7faa2b586dfe02f9333c91c6237641.webp",
             "portraitProfileId": "8be6933a-e295-4e1d-aa38-1aec1936438a-portrait",
             "portraitProfileStates": {
               "8be6933a-e295-4e1d-aa38-1aec1936438a-portrait": null
@@ -257,7 +257,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/b80debe9598f23c0bbf535600f725a7d.webp",
-              "sourceAssetPath": "images/0a7faa2b586dfe02f9333c91c6237641.png",
+              "sourceAssetPath": "images/0a7faa2b586dfe02f9333c91c6237641.webp",
               "sourceHash": "dffe4f73f996cbe8840ebc619be37618484039c6f9aa1900dd586a07eed7b421",
               "sourceSize": 735236,
               "sourceMtimeMs": 1796455627823.718
@@ -265,7 +265,7 @@
           },
           {
             "name": "忧郁",
-            "assetPath": "images/c2b68f9adafec0f31c37506b5beba217.png",
+            "assetPath": "images/c2b68f9adafec0f31c37506b5beba217.webp",
             "portraitProfileId": "8be6933a-e295-4e1d-aa38-1aec1936438a-portrait",
             "portraitProfileStates": {
               "8be6933a-e295-4e1d-aa38-1aec1936438a-portrait": null
@@ -274,7 +274,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/b38fdd9868e8af0cf906b0b979fd93c7.webp",
-              "sourceAssetPath": "images/c2b68f9adafec0f31c37506b5beba217.png",
+              "sourceAssetPath": "images/c2b68f9adafec0f31c37506b5beba217.webp",
               "sourceHash": "a62f07714f650cdac76256a3328ba5665020fec216aceeb78ca5f9ad7ce04075",
               "sourceSize": 861307,
               "sourceMtimeMs": 1796456596291.023
@@ -282,7 +282,7 @@
           },
           {
             "name": "犹豫",
-            "assetPath": "images/135c2c124435656bce6aafde905ac3b5.png",
+            "assetPath": "images/135c2c124435656bce6aafde905ac3b5.webp",
             "portraitProfileId": "8be6933a-e295-4e1d-aa38-1aec1936438a-portrait",
             "portraitProfileStates": {
               "8be6933a-e295-4e1d-aa38-1aec1936438a-portrait": null
@@ -291,7 +291,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/841419118b8dffd2341a378692332245.webp",
-              "sourceAssetPath": "images/135c2c124435656bce6aafde905ac3b5.png",
+              "sourceAssetPath": "images/135c2c124435656bce6aafde905ac3b5.webp",
               "sourceHash": "4fdd001c198b4fa563b2fcbe6348c13b7c278946b24036355d7f8d194f0aad3f",
               "sourceSize": 847608,
               "sourceMtimeMs": 1796457996802.849
@@ -315,7 +315,7 @@
         "expressions": [
           {
             "name": "高兴",
-            "assetPath": "images/ccfbdba327d84d82d7a5656c71abb0e8.png",
+            "assetPath": "images/ccfbdba327d84d82d7a5656c71abb0e8.webp",
             "portraitProfileId": "d37c6a7e-3595-4277-ab99-a5d7dff6513a-portrait",
             "portraitProfileStates": {
               "d37c6a7e-3595-4277-ab99-a5d7dff6513a-portrait": null
@@ -324,7 +324,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/731ff8cd5f43fa21d275bd2e7090c3ca.webp",
-              "sourceAssetPath": "images/ccfbdba327d84d82d7a5656c71abb0e8.png",
+              "sourceAssetPath": "images/ccfbdba327d84d82d7a5656c71abb0e8.webp",
               "sourceHash": "afd2bf289ebd2e4e0330d3180a5c130e494003bcfb16a09a76bbf86d73c34c0e",
               "sourceSize": 1073537,
               "sourceMtimeMs": 1796291695806.1655,
@@ -346,7 +346,7 @@
           },
           {
             "name": "流泪悲伤",
-            "assetPath": "images/5f2038fabe666c0675679e4c4372b3f5.png",
+            "assetPath": "images/5f2038fabe666c0675679e4c4372b3f5.webp",
             "portraitProfileId": "d37c6a7e-3595-4277-ab99-a5d7dff6513a-portrait",
             "portraitProfileStates": {
               "d37c6a7e-3595-4277-ab99-a5d7dff6513a-portrait": null
@@ -355,7 +355,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/500066ed41e50c42d7a4a8506d0cd053.webp",
-              "sourceAssetPath": "images/5f2038fabe666c0675679e4c4372b3f5.png",
+              "sourceAssetPath": "images/5f2038fabe666c0675679e4c4372b3f5.webp",
               "sourceHash": "9b0b9c052a7cc19a8a52d5c90ca12a51be052d50c16c0fc0390bebc2275be080",
               "sourceSize": 1039945,
               "sourceMtimeMs": 1796291699593.197
@@ -363,7 +363,7 @@
           },
           {
             "name": "尴尬",
-            "assetPath": "images/a4c7cd2c135a7574419204c16e1f57fa.png",
+            "assetPath": "images/a4c7cd2c135a7574419204c16e1f57fa.webp",
             "portraitProfileId": "d37c6a7e-3595-4277-ab99-a5d7dff6513a-portrait",
             "portraitProfileStates": {
               "d37c6a7e-3595-4277-ab99-a5d7dff6513a-portrait": null
@@ -372,7 +372,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/b9e51212832c31598c2e2d2a9b5fec4a.webp",
-              "sourceAssetPath": "images/a4c7cd2c135a7574419204c16e1f57fa.png",
+              "sourceAssetPath": "images/a4c7cd2c135a7574419204c16e1f57fa.webp",
               "sourceHash": "e7b372701ee5f6f477986cad01c316c6c459106910816bbad8152ceec8f8711e",
               "sourceSize": 1090298,
               "sourceMtimeMs": 1796291704161.6545
@@ -380,7 +380,7 @@
           },
           {
             "name": "生气",
-            "assetPath": "images/66993679c87de6ab3aa441ed5dd0ab5e.png",
+            "assetPath": "images/66993679c87de6ab3aa441ed5dd0ab5e.webp",
             "portraitProfileId": "d37c6a7e-3595-4277-ab99-a5d7dff6513a-portrait",
             "portraitProfileStates": {
               "d37c6a7e-3595-4277-ab99-a5d7dff6513a-portrait": null
@@ -389,7 +389,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/9eec8b9cae0449fb742cbdc99ae266cd.webp",
-              "sourceAssetPath": "images/66993679c87de6ab3aa441ed5dd0ab5e.png",
+              "sourceAssetPath": "images/66993679c87de6ab3aa441ed5dd0ab5e.webp",
               "sourceHash": "86ad066fab23604871f7e8d7c192f703ade4e864b377eeab987e570717dadcbb",
               "sourceSize": 1119902,
               "sourceMtimeMs": 1796291697626.7134
@@ -397,7 +397,7 @@
           },
           {
             "name": "脸红，害羞",
-            "assetPath": "images/6d69292192f21843d2a63c11f9793efd.png",
+            "assetPath": "images/6d69292192f21843d2a63c11f9793efd.webp",
             "portraitProfileId": "d37c6a7e-3595-4277-ab99-a5d7dff6513a-portrait",
             "portraitProfileStates": {
               "d37c6a7e-3595-4277-ab99-a5d7dff6513a-portrait": null
@@ -406,7 +406,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/926174b53bcfd7795974be6ec440e0ba.webp",
-              "sourceAssetPath": "images/6d69292192f21843d2a63c11f9793efd.png",
+              "sourceAssetPath": "images/6d69292192f21843d2a63c11f9793efd.webp",
               "sourceHash": "6a14bb87da2ad717b1c4f3e6c8b3aa3b09ad2733a84ab2a586b23939f44d9801",
               "sourceSize": 1100402,
               "sourceMtimeMs": 1796291706102.8806
@@ -414,7 +414,7 @@
           },
           {
             "name": "纠结",
-            "assetPath": "images/81806bd32f3e2d6e6fd003b83fb0b3ae.png",
+            "assetPath": "images/81806bd32f3e2d6e6fd003b83fb0b3ae.webp",
             "portraitProfileId": "d37c6a7e-3595-4277-ab99-a5d7dff6513a-portrait",
             "portraitProfileStates": {
               "d37c6a7e-3595-4277-ab99-a5d7dff6513a-portrait": null
@@ -423,7 +423,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/e446c2c57d96ac42e728510f9ad7efb1.webp",
-              "sourceAssetPath": "images/81806bd32f3e2d6e6fd003b83fb0b3ae.png",
+              "sourceAssetPath": "images/81806bd32f3e2d6e6fd003b83fb0b3ae.webp",
               "sourceHash": "b26ed617cbd6e20b960f3e1cee1121b9b2117c3a7602131175a4d2456b91d874",
               "sourceSize": 509738,
               "sourceMtimeMs": 1796292155291.627
@@ -431,7 +431,7 @@
           },
           {
             "name": "严肃",
-            "assetPath": "images/46b3fbee16c2b3c6d5f0c3c7d069fa92.png",
+            "assetPath": "images/46b3fbee16c2b3c6d5f0c3c7d069fa92.webp",
             "portraitProfileId": "d37c6a7e-3595-4277-ab99-a5d7dff6513a-portrait",
             "portraitProfileStates": {
               "d37c6a7e-3595-4277-ab99-a5d7dff6513a-portrait": null
@@ -440,7 +440,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/8d9c1d970289930cb6f8dc2e0abbe190.webp",
-              "sourceAssetPath": "images/46b3fbee16c2b3c6d5f0c3c7d069fa92.png",
+              "sourceAssetPath": "images/46b3fbee16c2b3c6d5f0c3c7d069fa92.webp",
               "sourceHash": "03fa5e0988be9c49f0bf0108c9a68a22b8d67215dc4a3a398fd0f345564edc66",
               "sourceSize": 1078869,
               "sourceMtimeMs": 1796291715614.0815
@@ -448,7 +448,7 @@
           },
           {
             "name": "担忧",
-            "assetPath": "images/691f4028086f5446c6a4664837915888.png",
+            "assetPath": "images/691f4028086f5446c6a4664837915888.webp",
             "portraitProfileId": "d37c6a7e-3595-4277-ab99-a5d7dff6513a-portrait",
             "portraitProfileStates": {
               "d37c6a7e-3595-4277-ab99-a5d7dff6513a-portrait": null
@@ -457,7 +457,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/65287fac548ee17148b494e81d633f30.webp",
-              "sourceAssetPath": "images/691f4028086f5446c6a4664837915888.png",
+              "sourceAssetPath": "images/691f4028086f5446c6a4664837915888.webp",
               "sourceHash": "2a0301ecf0def0f3e72f0e196bf1b9f4c93c25b223903671e4583e7904cae09c",
               "sourceSize": 1068535,
               "sourceMtimeMs": 1796291715669.946
@@ -465,7 +465,7 @@
           },
           {
             "name": "坚定",
-            "assetPath": "images/66c308255faa34596eead4c00eafddcc.png",
+            "assetPath": "images/66c308255faa34596eead4c00eafddcc.webp",
             "portraitProfileId": "d37c6a7e-3595-4277-ab99-a5d7dff6513a-portrait",
             "portraitProfileStates": {
               "d37c6a7e-3595-4277-ab99-a5d7dff6513a-portrait": null
@@ -474,7 +474,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/1fc212215838f27b1ead4391b5e4b4a9.webp",
-              "sourceAssetPath": "images/66c308255faa34596eead4c00eafddcc.png",
+              "sourceAssetPath": "images/66c308255faa34596eead4c00eafddcc.webp",
               "sourceHash": "6327bc5fc5280aa796d88bc4e507fab229996429babc19471bb265a8bed028f3",
               "sourceSize": 871371,
               "sourceMtimeMs": 1796449833085.8518
@@ -482,7 +482,7 @@
           },
           {
             "name": "哭",
-            "assetPath": "images/1dd17ad72db7fae8ea97f441da680ac1.png",
+            "assetPath": "images/1dd17ad72db7fae8ea97f441da680ac1.webp",
             "portraitProfileId": "d37c6a7e-3595-4277-ab99-a5d7dff6513a-portrait",
             "portraitProfileStates": {
               "d37c6a7e-3595-4277-ab99-a5d7dff6513a-portrait": null
@@ -491,7 +491,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/04a63e755b688743c539b66da96219c3.webp",
-              "sourceAssetPath": "images/1dd17ad72db7fae8ea97f441da680ac1.png",
+              "sourceAssetPath": "images/1dd17ad72db7fae8ea97f441da680ac1.webp",
               "sourceHash": "d66d53d065f33befc4a8283240ecf7fd6eeeaa9e277ecd9c3c04a0ea91520164",
               "sourceSize": 913329,
               "sourceMtimeMs": 1796473291547.9578
@@ -499,7 +499,7 @@
           },
           {
             "name": "激动",
-            "assetPath": "images/17b1ce7c9b71e93e9d05b53d92d9d7f7.png",
+            "assetPath": "images/17b1ce7c9b71e93e9d05b53d92d9d7f7.webp",
             "portraitProfileId": "d37c6a7e-3595-4277-ab99-a5d7dff6513a-portrait",
             "portraitProfileStates": {
               "d37c6a7e-3595-4277-ab99-a5d7dff6513a-portrait": null
@@ -508,7 +508,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/3790161046a2d290a3db74278db121ed.webp",
-              "sourceAssetPath": "images/17b1ce7c9b71e93e9d05b53d92d9d7f7.png",
+              "sourceAssetPath": "images/17b1ce7c9b71e93e9d05b53d92d9d7f7.webp",
               "sourceHash": "b010223999911c4862072b36f9381102933460de181f334f8fe77114cb1c4def",
               "sourceSize": 903338,
               "sourceMtimeMs": 1796476887277.2925
@@ -532,7 +532,7 @@
         "expressions": [
           {
             "name": "平静",
-            "assetPath": "images/2dc8339bb0a93da553dc7cc613d3705b.png",
+            "assetPath": "images/2dc8339bb0a93da553dc7cc613d3705b.webp",
             "portraitProfileId": "ba03607b-85f9-499a-9282-158b7f1da35f-portrait",
             "portraitProfileStates": {
               "ba03607b-85f9-499a-9282-158b7f1da35f-portrait": null
@@ -541,7 +541,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/c6ad0c9e3d1a88454e667b00379d9141.webp",
-              "sourceAssetPath": "images/2dc8339bb0a93da553dc7cc613d3705b.png",
+              "sourceAssetPath": "images/2dc8339bb0a93da553dc7cc613d3705b.webp",
               "sourceHash": "04bd52079292597bc275e36be58e9a1ae5c3629021a3c6a7c094bb3a3175f7ce",
               "sourceSize": 281402,
               "sourceMtimeMs": 1796294828517.771,
@@ -563,7 +563,7 @@
           },
           {
             "name": "克制",
-            "assetPath": "images/0f9f89d4ff2d2d7f3f8881898c4907f9.png",
+            "assetPath": "images/0f9f89d4ff2d2d7f3f8881898c4907f9.webp",
             "portraitProfileId": "ba03607b-85f9-499a-9282-158b7f1da35f-portrait",
             "portraitProfileStates": {
               "ba03607b-85f9-499a-9282-158b7f1da35f-portrait": null
@@ -572,7 +572,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/3280e0157526a713f25b3ed8cab6921e.webp",
-              "sourceAssetPath": "images/0f9f89d4ff2d2d7f3f8881898c4907f9.png",
+              "sourceAssetPath": "images/0f9f89d4ff2d2d7f3f8881898c4907f9.webp",
               "sourceHash": "67b30732dc7a72029a71076f8f88c1d9345824cc8ae9fe1c8d4edf62cdfc7cc7",
               "sourceSize": 819322,
               "sourceMtimeMs": 1796294855421.582
@@ -580,7 +580,7 @@
           },
           {
             "name": "困惑悲伤",
-            "assetPath": "images/3d4208184bd3384507269bcfef1f7b73.png",
+            "assetPath": "images/3d4208184bd3384507269bcfef1f7b73.webp",
             "portraitProfileId": "ba03607b-85f9-499a-9282-158b7f1da35f-portrait",
             "portraitProfileStates": {
               "ba03607b-85f9-499a-9282-158b7f1da35f-portrait": null
@@ -589,7 +589,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/032cf6e37aa4e95b0aea9a72ff569164.webp",
-              "sourceAssetPath": "images/3d4208184bd3384507269bcfef1f7b73.png",
+              "sourceAssetPath": "images/3d4208184bd3384507269bcfef1f7b73.webp",
               "sourceHash": "4374fad3143df7b3d521c64ac849450684ea78d28e80853e4a13e2d85b6e2736",
               "sourceSize": 704266,
               "sourceMtimeMs": 1796294838752.2253
@@ -597,7 +597,7 @@
           },
           {
             "name": "欣慰高兴",
-            "assetPath": "images/da0fcd5c1ae10d944205943c8c6dad24.png",
+            "assetPath": "images/da0fcd5c1ae10d944205943c8c6dad24.webp",
             "portraitProfileId": "ba03607b-85f9-499a-9282-158b7f1da35f-portrait",
             "portraitProfileStates": {
               "ba03607b-85f9-499a-9282-158b7f1da35f-portrait": null
@@ -606,7 +606,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/fe89041e746a63b1858011adbda1f9bd.webp",
-              "sourceAssetPath": "images/da0fcd5c1ae10d944205943c8c6dad24.png",
+              "sourceAssetPath": "images/da0fcd5c1ae10d944205943c8c6dad24.webp",
               "sourceHash": "2c7225c0d8f37ec73fff20ee5d2ba78428c569f5158dc36a889c8535d8d535e3",
               "sourceSize": 794871,
               "sourceMtimeMs": 1796294833470.2556
@@ -614,7 +614,7 @@
           },
           {
             "name": "困惑二号",
-            "assetPath": "images/1694eb8702bfc7343255c279525ab9a1.png",
+            "assetPath": "images/1694eb8702bfc7343255c279525ab9a1.webp",
             "portraitProfileId": "ba03607b-85f9-499a-9282-158b7f1da35f-portrait",
             "portraitProfileStates": {
               "ba03607b-85f9-499a-9282-158b7f1da35f-portrait": null
@@ -623,7 +623,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/2f1da15bc75717d08a1e59c97d7b6634.webp",
-              "sourceAssetPath": "images/1694eb8702bfc7343255c279525ab9a1.png",
+              "sourceAssetPath": "images/1694eb8702bfc7343255c279525ab9a1.webp",
               "sourceHash": "d83a760859c4dbe903bf7e8e1f36ae8ba885468cb838407f219be957263765da",
               "sourceSize": 698617,
               "sourceMtimeMs": 1796294863573.266
@@ -631,7 +631,7 @@
           },
           {
             "name": "疲惫",
-            "assetPath": "images/3ede161ebc568f01df424139a12714a0.png",
+            "assetPath": "images/3ede161ebc568f01df424139a12714a0.webp",
             "portraitProfileId": "ba03607b-85f9-499a-9282-158b7f1da35f-portrait",
             "portraitProfileStates": {
               "ba03607b-85f9-499a-9282-158b7f1da35f-portrait": null
@@ -640,7 +640,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/61cfb03d8acbbc59aab03acc478c74ad.webp",
-              "sourceAssetPath": "images/3ede161ebc568f01df424139a12714a0.png",
+              "sourceAssetPath": "images/3ede161ebc568f01df424139a12714a0.webp",
               "sourceHash": "e242dfc1b82fc5f53cf9be9fb79893b80b13c30210b7fa76dabf62495402f6ca",
               "sourceSize": 771987,
               "sourceMtimeMs": 1796294859176.5837
@@ -664,7 +664,7 @@
         "expressions": [
           {
             "name": "平静",
-            "assetPath": "images/d7508b4b49dc0c6e4f6bca9f27a17fd7.png",
+            "assetPath": "images/d7508b4b49dc0c6e4f6bca9f27a17fd7.webp",
             "portraitProfileId": "db6f6020-4646-4e62-96d5-12585e4d6a3c-portrait",
             "portraitProfileStates": {
               "db6f6020-4646-4e62-96d5-12585e4d6a3c-portrait": null
@@ -673,7 +673,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/ae52faaaab157c3f621881764af553de.webp",
-              "sourceAssetPath": "images/d7508b4b49dc0c6e4f6bca9f27a17fd7.png",
+              "sourceAssetPath": "images/d7508b4b49dc0c6e4f6bca9f27a17fd7.webp",
               "sourceHash": "445db54d003d26b02ba26ba69b210eba33889259dcbffd78e6fa97ce20d754ba",
               "sourceSize": 3315376,
               "sourceMtimeMs": 1796296084903.1838,
@@ -695,7 +695,7 @@
           },
           {
             "name": "慌张",
-            "assetPath": "images/0f5459977317b33deccec0e800715a36.png",
+            "assetPath": "images/0f5459977317b33deccec0e800715a36.webp",
             "portraitProfileId": "db6f6020-4646-4e62-96d5-12585e4d6a3c-portrait",
             "portraitProfileStates": {
               "db6f6020-4646-4e62-96d5-12585e4d6a3c-portrait": null
@@ -704,7 +704,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/6bb819f9953e79ef4f7d659e08a31cc6.webp",
-              "sourceAssetPath": "images/0f5459977317b33deccec0e800715a36.png",
+              "sourceAssetPath": "images/0f5459977317b33deccec0e800715a36.webp",
               "sourceHash": "09bf1f8c7f6cfb7e9f98199484ac58c62c5231eee700a84cc8f4ec527f2deabb",
               "sourceSize": 2985524,
               "sourceMtimeMs": 1796296070125.8762
@@ -712,7 +712,7 @@
           },
           {
             "name": "温柔",
-            "assetPath": "images/a87fb2920c7abb69101de4a5504238b0.png",
+            "assetPath": "images/a87fb2920c7abb69101de4a5504238b0.webp",
             "portraitProfileId": "db6f6020-4646-4e62-96d5-12585e4d6a3c-portrait",
             "portraitProfileStates": {
               "db6f6020-4646-4e62-96d5-12585e4d6a3c-portrait": null
@@ -721,7 +721,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/574857c74280235b830fd310b5d75bd7.webp",
-              "sourceAssetPath": "images/a87fb2920c7abb69101de4a5504238b0.png",
+              "sourceAssetPath": "images/a87fb2920c7abb69101de4a5504238b0.webp",
               "sourceHash": "7f5eeeee0034440ebe7432ccfc9853af2db1aeeb2224fd2d1d35b1556b80b7eb",
               "sourceSize": 2949842,
               "sourceMtimeMs": 1796296069332.0908
@@ -729,7 +729,7 @@
           },
           {
             "name": "失落",
-            "assetPath": "images/8ee85bca0b6fd1cb79c999ff40f580e4.png",
+            "assetPath": "images/8ee85bca0b6fd1cb79c999ff40f580e4.webp",
             "portraitProfileId": "db6f6020-4646-4e62-96d5-12585e4d6a3c-portrait",
             "portraitProfileStates": {
               "db6f6020-4646-4e62-96d5-12585e4d6a3c-portrait": null
@@ -738,7 +738,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/386175fc2368bed2e24d192545c956aa.webp",
-              "sourceAssetPath": "images/8ee85bca0b6fd1cb79c999ff40f580e4.png",
+              "sourceAssetPath": "images/8ee85bca0b6fd1cb79c999ff40f580e4.webp",
               "sourceHash": "702577f67e6bec4da4204daa2c13c206e231583b12331d583c47ba83746f0f0c",
               "sourceSize": 2902514,
               "sourceMtimeMs": 1796296066004.48
@@ -746,7 +746,7 @@
           },
           {
             "name": "担心",
-            "assetPath": "images/bb4ec72f171448767f91f6a868badc6c.png",
+            "assetPath": "images/bb4ec72f171448767f91f6a868badc6c.webp",
             "portraitProfileId": "db6f6020-4646-4e62-96d5-12585e4d6a3c-portrait",
             "portraitProfileStates": {
               "db6f6020-4646-4e62-96d5-12585e4d6a3c-portrait": null
@@ -755,7 +755,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/38c26255f2c7fb78bbfa92daba7d2091.webp",
-              "sourceAssetPath": "images/bb4ec72f171448767f91f6a868badc6c.png",
+              "sourceAssetPath": "images/bb4ec72f171448767f91f6a868badc6c.webp",
               "sourceHash": "0cf5ffe9e3718b7407ec56fd0a3f39f2df246d703be36b99fd01eb619afaf120",
               "sourceSize": 3477642,
               "sourceMtimeMs": 1796296072939.5889
@@ -763,7 +763,7 @@
           },
           {
             "name": "高兴_1",
-            "assetPath": "images/33aa1965f6407a7d809ee477eb427b26.png",
+            "assetPath": "images/33aa1965f6407a7d809ee477eb427b26.webp",
             "portraitProfileId": "db6f6020-4646-4e62-96d5-12585e4d6a3c-portrait",
             "portraitProfileStates": {
               "db6f6020-4646-4e62-96d5-12585e4d6a3c-portrait": null
@@ -772,7 +772,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/db61df455868c32aa6b8c5128b2edb8c.webp",
-              "sourceAssetPath": "images/33aa1965f6407a7d809ee477eb427b26.png",
+              "sourceAssetPath": "images/33aa1965f6407a7d809ee477eb427b26.webp",
               "sourceHash": "927320dd1cc92cbb3f383be843fac631775915b382eca1c6017f9ec7c08f59a7",
               "sourceSize": 3435480,
               "sourceMtimeMs": 1796296074210.8142
@@ -780,7 +780,7 @@
           },
           {
             "name": "困惑",
-            "assetPath": "images/7bf8a35df63d33f5e719c14033dffbab.png",
+            "assetPath": "images/7bf8a35df63d33f5e719c14033dffbab.webp",
             "portraitProfileId": "db6f6020-4646-4e62-96d5-12585e4d6a3c-portrait",
             "portraitProfileStates": {
               "db6f6020-4646-4e62-96d5-12585e4d6a3c-portrait": null
@@ -789,7 +789,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/a2de60931c720c9fb5ee3fd1d27da64b.webp",
-              "sourceAssetPath": "images/7bf8a35df63d33f5e719c14033dffbab.png",
+              "sourceAssetPath": "images/7bf8a35df63d33f5e719c14033dffbab.webp",
               "sourceHash": "ea82b930c6e8a053c16285d1536a186008cfc5d1b0c5c1bec376ce42432ad454",
               "sourceSize": 3466473,
               "sourceMtimeMs": 1796296076478.3862
@@ -797,7 +797,7 @@
           },
           {
             "name": "悲伤",
-            "assetPath": "images/fc59c0ee98b75c2ffcb62cc17773dbb5.png",
+            "assetPath": "images/fc59c0ee98b75c2ffcb62cc17773dbb5.webp",
             "portraitProfileId": "db6f6020-4646-4e62-96d5-12585e4d6a3c-portrait",
             "portraitProfileStates": {
               "db6f6020-4646-4e62-96d5-12585e4d6a3c-portrait": null
@@ -806,7 +806,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/d7e6318cc8dd699d70f83c28e9233ada.webp",
-              "sourceAssetPath": "images/fc59c0ee98b75c2ffcb62cc17773dbb5.png",
+              "sourceAssetPath": "images/fc59c0ee98b75c2ffcb62cc17773dbb5.webp",
               "sourceHash": "418ff6d49a4ae048ad320844ec80e093bb3aefef4a5031c93e8bcf98f8d5fac7",
               "sourceSize": 1358842,
               "sourceMtimeMs": 1796475882872.5176
@@ -830,7 +830,7 @@
         "expressions": [
           {
             "name": "忧郁",
-            "assetPath": "images/32e1a17ea39a845c4aab848e18f7bc60.png",
+            "assetPath": "images/32e1a17ea39a845c4aab848e18f7bc60.webp",
             "portraitProfileId": "43973f70-d7ff-4c3b-9f88-a6737a6667ce-portrait",
             "portraitProfileStates": {
               "43973f70-d7ff-4c3b-9f88-a6737a6667ce-portrait": null
@@ -839,7 +839,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/3503cd1a2f65e480b618bb5369afff9a.webp",
-              "sourceAssetPath": "images/32e1a17ea39a845c4aab848e18f7bc60.png",
+              "sourceAssetPath": "images/32e1a17ea39a845c4aab848e18f7bc60.webp",
               "sourceHash": "0be2447606a2a1459309ec35946fdd642c7b0371b4e809c3f8b166f9ad0d0a8f",
               "sourceSize": 674730,
               "sourceMtimeMs": 1796298681297.8135
@@ -847,7 +847,7 @@
           },
           {
             "name": "高兴",
-            "assetPath": "images/7a28a5ec0863a5e448119dbf659ef732.png",
+            "assetPath": "images/7a28a5ec0863a5e448119dbf659ef732.webp",
             "portraitProfileId": "43973f70-d7ff-4c3b-9f88-a6737a6667ce-portrait",
             "portraitProfileStates": {
               "43973f70-d7ff-4c3b-9f88-a6737a6667ce-portrait": null
@@ -856,7 +856,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/d5afdf79a08a4bd71ec91c39c926a1dc.webp",
-              "sourceAssetPath": "images/7a28a5ec0863a5e448119dbf659ef732.png",
+              "sourceAssetPath": "images/7a28a5ec0863a5e448119dbf659ef732.webp",
               "sourceHash": "a74b4359d0489f325e0db0c85ecc91d78376786f7942d4c68235ca001a8efc03",
               "sourceSize": 689570,
               "sourceMtimeMs": 1796298665243.7158
@@ -864,7 +864,7 @@
           },
           {
             "name": "羞愧",
-            "assetPath": "images/f96d3374a0b71d9287965d00db6228d0.png",
+            "assetPath": "images/f96d3374a0b71d9287965d00db6228d0.webp",
             "portraitProfileId": "43973f70-d7ff-4c3b-9f88-a6737a6667ce-portrait",
             "portraitProfileStates": {
               "43973f70-d7ff-4c3b-9f88-a6737a6667ce-portrait": null
@@ -873,7 +873,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/96b3e272c10b13e23d2815e82b43053e.webp",
-              "sourceAssetPath": "images/f96d3374a0b71d9287965d00db6228d0.png",
+              "sourceAssetPath": "images/f96d3374a0b71d9287965d00db6228d0.webp",
               "sourceHash": "ec7419a45c86c150169f152a0dde505826cb528e0cf5c3d64e71aeca50230a38",
               "sourceSize": 776508,
               "sourceMtimeMs": 1796298679414.1653
@@ -881,7 +881,7 @@
           },
           {
             "name": "尴尬",
-            "assetPath": "images/e4ec6472d3dbc48a8ad6c37a96179daf.png",
+            "assetPath": "images/e4ec6472d3dbc48a8ad6c37a96179daf.webp",
             "portraitProfileId": "43973f70-d7ff-4c3b-9f88-a6737a6667ce-portrait",
             "portraitProfileStates": {
               "43973f70-d7ff-4c3b-9f88-a6737a6667ce-portrait": null
@@ -890,7 +890,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/04682ee8848bfcf330784039836033f4.webp",
-              "sourceAssetPath": "images/e4ec6472d3dbc48a8ad6c37a96179daf.png",
+              "sourceAssetPath": "images/e4ec6472d3dbc48a8ad6c37a96179daf.webp",
               "sourceHash": "697f3f108ee2b6ceb30b071f64c6cb0a87ff74892794c95c676a07150359389b",
               "sourceSize": 668752,
               "sourceMtimeMs": 1796298674345.9663
@@ -898,7 +898,7 @@
           },
           {
             "name": "冷淡",
-            "assetPath": "images/b9da066b90cb68b134c420aae9fec072.png",
+            "assetPath": "images/b9da066b90cb68b134c420aae9fec072.webp",
             "portraitProfileId": "43973f70-d7ff-4c3b-9f88-a6737a6667ce-portrait",
             "portraitProfileStates": {
               "43973f70-d7ff-4c3b-9f88-a6737a6667ce-portrait": null
@@ -907,7 +907,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/82cceebd819ce4a30b1b4c2e43d41236.webp",
-              "sourceAssetPath": "images/b9da066b90cb68b134c420aae9fec072.png",
+              "sourceAssetPath": "images/b9da066b90cb68b134c420aae9fec072.webp",
               "sourceHash": "0fa62f75bd3df9f24a1fa76e5c0e714d7b1a4cbca60f1eac7b924faab99d23ee",
               "sourceSize": 284124,
               "sourceMtimeMs": 1796298660562.472
@@ -915,7 +915,7 @@
           },
           {
             "name": "愤怒",
-            "assetPath": "images/5973265f6ba0cc801b0a081712fc5e45.png",
+            "assetPath": "images/5973265f6ba0cc801b0a081712fc5e45.webp",
             "portraitProfileId": "43973f70-d7ff-4c3b-9f88-a6737a6667ce-portrait",
             "portraitProfileStates": {
               "43973f70-d7ff-4c3b-9f88-a6737a6667ce-portrait": null
@@ -924,7 +924,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/98b6f77de8f455ddee20bec1fba75280.webp",
-              "sourceAssetPath": "images/5973265f6ba0cc801b0a081712fc5e45.png",
+              "sourceAssetPath": "images/5973265f6ba0cc801b0a081712fc5e45.webp",
               "sourceHash": "b81770285432c531218849428e274026acdcbf08a44ebadfede7faa533c28b92",
               "sourceSize": 676803,
               "sourceMtimeMs": 1796298714496.4246
@@ -932,7 +932,7 @@
           },
           {
             "name": "担忧",
-            "assetPath": "images/16045fbb91349fd7a4c9dc0a1f4e5bf9.png",
+            "assetPath": "images/16045fbb91349fd7a4c9dc0a1f4e5bf9.webp",
             "portraitProfileId": "43973f70-d7ff-4c3b-9f88-a6737a6667ce-portrait",
             "portraitProfileStates": {
               "43973f70-d7ff-4c3b-9f88-a6737a6667ce-portrait": null
@@ -941,7 +941,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/aa99134816dd3aaf9fad4843075b7a4b.webp",
-              "sourceAssetPath": "images/16045fbb91349fd7a4c9dc0a1f4e5bf9.png",
+              "sourceAssetPath": "images/16045fbb91349fd7a4c9dc0a1f4e5bf9.webp",
               "sourceHash": "82536ec6a7cb6b4caaf4af2a389dd339db84a1b5a044c8472280046330160ec7",
               "sourceSize": 624507,
               "sourceMtimeMs": 1796299144628.575
@@ -949,7 +949,7 @@
           },
           {
             "name": "冷漠",
-            "assetPath": "images/096be757b7b190a69d25600a4659b4b9.png",
+            "assetPath": "images/096be757b7b190a69d25600a4659b4b9.webp",
             "portraitProfileId": "43973f70-d7ff-4c3b-9f88-a6737a6667ce-portrait",
             "portraitProfileStates": {
               "43973f70-d7ff-4c3b-9f88-a6737a6667ce-portrait": null
@@ -958,7 +958,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/fbebc6bf375792e973343f24ca20b99f.webp",
-              "sourceAssetPath": "images/096be757b7b190a69d25600a4659b4b9.png",
+              "sourceAssetPath": "images/096be757b7b190a69d25600a4659b4b9.webp",
               "sourceHash": "a3e45ff7643f32c4b4504a7f92146971b6d5275648d6ed9240b305cab7549c31",
               "sourceSize": 643847,
               "sourceMtimeMs": 1796363447243.256
@@ -966,7 +966,7 @@
           },
           {
             "name": "避开视线",
-            "assetPath": "images/e15064897232dd1efca8e7447ed9ba42.png",
+            "assetPath": "images/e15064897232dd1efca8e7447ed9ba42.webp",
             "portraitProfileId": "43973f70-d7ff-4c3b-9f88-a6737a6667ce-portrait",
             "portraitProfileStates": {
               "43973f70-d7ff-4c3b-9f88-a6737a6667ce-portrait": null
@@ -975,7 +975,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/0aaf10a349687e545ce0f908c69106e7.webp",
-              "sourceAssetPath": "images/e15064897232dd1efca8e7447ed9ba42.png",
+              "sourceAssetPath": "images/e15064897232dd1efca8e7447ed9ba42.webp",
               "sourceHash": "c699024e9c431bac21951e2935a56207d34fd309274d950b4175598a9c4ddaef",
               "sourceSize": 712985,
               "sourceMtimeMs": 1796455275694.8015
@@ -983,7 +983,7 @@
           },
           {
             "name": "避开视线2",
-            "assetPath": "images/c7bfcb2092c998f512f0fa8b266ddf55.png",
+            "assetPath": "images/c7bfcb2092c998f512f0fa8b266ddf55.webp",
             "portraitProfileId": "43973f70-d7ff-4c3b-9f88-a6737a6667ce-portrait",
             "portraitProfileStates": {
               "43973f70-d7ff-4c3b-9f88-a6737a6667ce-portrait": null
@@ -992,7 +992,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/7d9b22e59eff87732639989af5780af5.webp",
-              "sourceAssetPath": "images/c7bfcb2092c998f512f0fa8b266ddf55.png",
+              "sourceAssetPath": "images/c7bfcb2092c998f512f0fa8b266ddf55.webp",
               "sourceHash": "14492c7d4861752903cc7c577ea7c6c91052334c4f060f6905f9c4f33cca09bd",
               "sourceSize": 756445,
               "sourceMtimeMs": 1796458140694.6938
@@ -1000,7 +1000,7 @@
           },
           {
             "name": "皱眉",
-            "assetPath": "images/b59f2cd186995a85caf307577f174075.png",
+            "assetPath": "images/b59f2cd186995a85caf307577f174075.webp",
             "portraitProfileId": "43973f70-d7ff-4c3b-9f88-a6737a6667ce-portrait",
             "portraitProfileStates": {
               "43973f70-d7ff-4c3b-9f88-a6737a6667ce-portrait": null
@@ -1009,7 +1009,7 @@
             "dialoguePortraitOptimization": {
               "version": 2,
               "assetPath": "images/7716d8120f9c9f23f45b308a8774b6d4.webp",
-              "sourceAssetPath": "images/b59f2cd186995a85caf307577f174075.png",
+              "sourceAssetPath": "images/b59f2cd186995a85caf307577f174075.webp",
               "sourceHash": "14bef39b24e24ec6ddb0d7af1266badf1573130f7a3139c9b7c68fe452e3ff80",
               "sourceSize": 807005,
               "sourceMtimeMs": 1796460814553.181
@@ -1039,7 +1039,7 @@
           {
             "id": "cb629f53-6ee9-4250-b54c-1f64f60c21a0",
             "name": "家中",
-            "assetPath": "images/3c512025f4fc2b09b55795ce3ad52ecf.jpg",
+            "assetPath": "images/3c512025f4fc2b09b55795ce3ad52ecf.webp",
             "distance": 1
           }
         ]
@@ -1051,7 +1051,7 @@
           {
             "id": "8a0e48a0-cb97-4c46-a893-6d869b370c2e",
             "name": "玄关",
-            "assetPath": "images/8e6903f3e77fb3c6935ba08c5291db4a.jpg",
+            "assetPath": "images/8e6903f3e77fb3c6935ba08c5291db4a.webp",
             "distance": 1
           }
         ]
@@ -1063,7 +1063,7 @@
           {
             "id": "b2012568-7abc-4331-b5ff-c607586be09c",
             "name": "jimeng-2026-12-05-5116-以@图片1 为唯一参考，完整保留画面所有内容不变：一栋两层日式现代住宅（米白墙面...",
-            "assetPath": "images/f470563cac6863896feccdae1c3900c2.png",
+            "assetPath": "images/f470563cac6863896feccdae1c3900c2.webp",
             "distance": 1
           }
         ]
@@ -1075,7 +1075,7 @@
           {
             "id": "8b80cf3f-07af-4cfb-bdb2-aa6dda3bf14f",
             "name": "微信图片_20261205181604_397_56",
-            "assetPath": "images/2b7aa926dee7135e56ed83d813a6adda.png",
+            "assetPath": "images/2b7aa926dee7135e56ed83d813a6adda.webp",
             "distance": 1
           }
         ]
@@ -1087,7 +1087,7 @@
           {
             "id": "9c3faab3-5cb5-42dd-b1fa-786deff5ee7b",
             "name": "微信图片_20261205191846_399_56",
-            "assetPath": "images/4b94b4da49d50d3e9824f282481c73ff.png",
+            "assetPath": "images/4b94b4da49d50d3e9824f282481c73ff.webp",
             "distance": 1
           }
         ]
@@ -1099,7 +1099,7 @@
           {
             "id": "e4f0b26b-521a-47ed-b7d0-be59c4d9a838",
             "name": "jimeng-2026-12-05-9089-f42bb3caf2573e3caeaaebcedb82c3a9 改成晚上   ...",
-            "assetPath": "images/9d07b24f6efb796db268ec06780b86fe.png",
+            "assetPath": "images/9d07b24f6efb796db268ec06780b86fe.webp",
             "distance": 0.5
           }
         ]
@@ -1111,7 +1111,7 @@
           {
             "id": "890c1102-63ac-4a10-b831-d720d2d05a8c",
             "name": "jimeng-2026-12-05-1140-6163075d89125d8949e4491ed2acf748将里面上面写着“...",
-            "assetPath": "images/28d7ff10a40e2ef2951a549218e8c0d8.png",
+            "assetPath": "images/28d7ff10a40e2ef2951a549218e8c0d8.webp",
             "distance": 1
           }
         ]
@@ -1123,7 +1123,7 @@
           {
             "id": "3e29f67c-87a2-4695-a33b-ca66b7f6b007",
             "name": "微信图片_20261205200940_417_56",
-            "assetPath": "images/04f5ca204ed6fe0cc34d1f81613caee4.png",
+            "assetPath": "images/04f5ca204ed6fe0cc34d1f81613caee4.webp",
             "distance": 1
           }
         ]
@@ -1135,7 +1135,7 @@
           {
             "id": "8c4be5af-ffad-47c8-91cb-ea905cd60bc8",
             "name": "微信图片_20261205192204_400_56",
-            "assetPath": "images/bbe9f40d0a3cde8614ad36bfabe9a623.png",
+            "assetPath": "images/bbe9f40d0a3cde8614ad36bfabe9a623.webp",
             "distance": 1
           }
         ]
@@ -1147,7 +1147,7 @@
           {
             "id": "85d045fe-8f1b-41cd-960b-001a697f3f18",
             "name": "jimeng-2026-12-05-8128-79f3e5a13c5da93f019531abca7452f2去掉水印并让画面...",
-            "assetPath": "images/6bedd2cc85cbcc8258aa59018012abf4.png",
+            "assetPath": "images/6bedd2cc85cbcc8258aa59018012abf4.webp",
             "distance": 1
           }
         ]
@@ -1159,7 +1159,7 @@
           {
             "id": "7c0fa5ef-377f-415c-a15b-a609a9980878",
             "name": "jimeng-2026-12-06-8683-4e8b7900edd527e595943eb6743cf540光再昏暗一些，图...",
-            "assetPath": "images/bfac856a95d211a0f8658c61c1833230.png",
+            "assetPath": "images/bfac856a95d211a0f8658c61c1833230.webp",
             "distance": 1
           }
         ]
@@ -1171,7 +1171,7 @@
           {
             "id": "d31ca21a-bf1d-4292-80eb-f07914b03c4e",
             "name": "jimeng-2026-12-06-9087-右边的女儿可以再悲伤一点",
-            "assetPath": "images/0ec7f80b9cf37b2024f9eb4719c8086d.png",
+            "assetPath": "images/0ec7f80b9cf37b2024f9eb4719c8086d.webp",
             "distance": 1
           }
         ]
@@ -1183,7 +1183,7 @@
           {
             "id": "f8865d6d-c1f5-4640-92eb-70b07df7184f",
             "name": "jimeng-2026-12-06-9716-efcac3671a87241a26f7df0215b103de光线昏暗，并且只...",
-            "assetPath": "images/d6ae09f7764bb11c3460e44d7eeb156c.png",
+            "assetPath": "images/d6ae09f7764bb11c3460e44d7eeb156c.webp",
             "distance": 1
           }
         ]
@@ -1195,7 +1195,7 @@
           {
             "id": "c70d6562-1833-4376-811c-1fe4fd73d588",
             "name": "jimeng-2026-12-06-5243-月光再暗一些，母亲脸上流露淡淡的悲伤，没有眼泪",
-            "assetPath": "images/f5b45b6eccccffa893188ffdd39790b7.png",
+            "assetPath": "images/f5b45b6eccccffa893188ffdd39790b7.webp",
             "distance": 1
           }
         ]
@@ -1207,7 +1207,7 @@
           {
             "id": "bbef9196-0b79-40b0-a257-6b529441748a",
             "name": "jimeng-2026-12-06-5781-泪痕是干的，会让纸在上面留下皱纹",
-            "assetPath": "images/dc29db6c4d5919d83f146b7872be6f05.png",
+            "assetPath": "images/dc29db6c4d5919d83f146b7872be6f05.webp",
             "distance": 1
           }
         ]
@@ -1219,7 +1219,7 @@
           {
             "id": "acdcae45-97e9-4470-9881-ce24bbe85024",
             "name": "jimeng-2026-12-06-9667-夜深，5e356f1c0b98bea993bdc0812dad2c4c客厅只亮着...",
-            "assetPath": "images/3f0d167b86ce88652da204bb13a4fd09.png",
+            "assetPath": "images/3f0d167b86ce88652da204bb13a4fd09.webp",
             "distance": 1
           }
         ]
@@ -1231,7 +1231,7 @@
           {
             "id": "b1d549f5-5753-409a-9eda-6fd3a2e36d18",
             "name": "jimeng-2026-12-06-3587-4e8401202be093fd32695b72cac9332d清晰一些",
-            "assetPath": "images/4896ee862934397f9338c15411a13796.png",
+            "assetPath": "images/4896ee862934397f9338c15411a13796.webp",
             "distance": 1
           }
         ]
@@ -1243,7 +1243,7 @@
           {
             "id": "1be6fcdd-4261-4de5-a19c-ce85a986a788",
             "name": "jimeng-2026-12-07-5400-女生手背向上，手心向下，向小女孩做出抓取的样子，表情改的很严肃，男生视线再向下一...",
-            "assetPath": "images/5b26c56d22aa944e10845cdab4851ca6.png",
+            "assetPath": "images/5b26c56d22aa944e10845cdab4851ca6.webp",
             "distance": 1
           }
         ]
