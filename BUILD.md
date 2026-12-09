@@ -11,10 +11,22 @@
 |---|---|
 | 游戏 ID | `5e076916-cdcb-43d2-a530-54855985ccea` |
 | 引擎版本 | `1.0.0` |
-| 构建 ID | `2026-12-07T12:43:02.057Z-ecf92b` |
+| 版本号 | `1.0.0` |
+| 构建 ID（桌面端） | `2026-12-09T03:36:51.146Z-0e96a5` |
+| 构建 ID（网页端） | `2026-12-09T05:15:11.031Z-cb031a` |
 | 分辨率 | 1920 × 1080（16:9） |
-| 外壳 | Electron `41.1.1`（win32-x64） |
+| 外壳 | Electron `41.1.1`（win32 / darwin-x64 / darwin-arm64） |
 | 入口章节 | `开始` |
+
+### 1.1 五个平台包
+
+| 文件 | 平台 | 内容 |
+|---|---|---|
+| `门内的春天-1.0.0-win32.zip` | Windows x64 | `门内的春天.exe` + `resources/` |
+| `门内的春天-1.0.0-darwin-arm64.zip` | macOS Apple 芯片 | `门内的春天.app` |
+| `门内的春天-1.0.0-darwin-x64.zip` | macOS Intel | `门内的春天.app` |
+| `门内的春天-1.0.0-android.zip` | Android | `门内的春天-1.0.0-debug.apk`（调试签名） |
+| `门内的春天-1.0.0-web.zip` | 浏览器 | `assets/` + `web/`，见 §3 C |
 
 ## 2. 源数据 ⇄ 运行时目录的对应关系
 
@@ -56,67 +68,59 @@
 
 ### C. 网页版（推荐给评审）
 
-`resources/app/web/` 就是一个纯静态站点：
+`门内的春天-1.0.0-web.zip` 解压后是**两层结构**（不是单目录站点）：
 
 ```
-resources/app/web/
-├─ index.html
-├─ config.json
-├─ player-static/
-├─ extensions/
-└─ resources/
+<发布根目录>/
+├─ assets/                ← 资源：manifest.json / meta.json / chapters / images / audio / fonts
+│                          （config.json 里 assetsUrl = "../assets/"）
+└─ web/                   ← 播放器：index.html / config.json / player-static/ / extensions/
 ```
 
-用一个静态服务器指向这个目录即可运行（需要 HTTP，`file://` 会因为 ES Module 跨域失败）：
+**发布根目录必须选解压后的那一层**（同时包含 `assets/` 和 `web/`），
+访问入口是 **`/web/index.html`**，不是根路径：
 
-```bash
-# 任选其一
-npx serve resources/app/web
-python -m http.server 8123 --directory resources/app/web
-```
+- 本地验证：`npx serve <发布根目录>` → 打开 `http://localhost:3000/web/index.html`
+- Cloudflare Pages / Netlify：Build output directory 选这一层，然后在浏览器里开 `/web/index.html`
+- 需要 HTTP 环境（`file://` 打不开，ES Module 跨域会失败）
 
-部署到 Cloudflare Pages / Netlify / GitHub Pages 时，**发布根目录就选 `resources/app/web`**。
+> 已实测：按上述结构部署后，`../assets/` 解析正常，全站 **0 个 404**。
+> 如果直接发布 `web/` 子目录，会因 `../assets/` 越界而白屏。
 
-## 4. 尾声黑屏的修复（待应用）
+## 4. 尾声黑屏的修复（已应用 ✅）
 
-现象与根因见 `PROCESS.md` §2。在 `src/chapters/67481777e14a.json`（第 11 章）的
-最后一个 `curtain close` 之后，追加两个演出块：
+现象与根因见 `PROCESS.md` §2。**v1.0.0 已经修复**：`src/chapters/ad3506e0e4f1.json`
+（第 11 章，旧文件名为 `67481777e14a.json`）最后一个演出块是 `returnToEntry`：
 
 ```json
-{
-  "id": "<新 uuid>",
-  "type": "stopSound",
-  "props": {
-    "disabled": false,
-    "soundType": "BGM",
-    "action": "stop",
-    "fadeDuration": "1500",
-    "uri": "",
-    "soundId": ""
-  }
-},
-{
-  "id": "<新 uuid>",
-  "type": "returnToEntry",
-  "props": { "disabled": false }
-}
+{"id":"e1f7ce4a-d940-4ec1-a36b-e3022ef4b34d","type":"returnToEntry","props":{"disabled":false}}
 ```
 
-要点：
+与首版相比，这一版还做了两处改动：
+
+| 改动 | 首版 | v1.0.0 |
+|---|---|---|
+| 尾声最后一块 | `curtain close`（黑屏，无后续） | `curtain close` + **`returnToEntry`** |
+| 结尾黑幕时长 | 1000 ms | 2000 ms |
+| 第 11 章空 `narration` | 缺 `content` 字段 | 补为空文本 |
+
+要点（如果以后要再改）：
 
 - **不要用 `endChapter`**：本工程 `manifest.json` 没有 `schedule`，
   引擎走线性平铺模式，`endChapter` 拿不到 `targetNodeIndex` 就只会 `stop()`，仍然是黑屏；
 - `returnToEntry` 会调用 `ScriptingSystem.restart(true)`，从入口章节「开始」重新跑，
   也就是回到标题画面；
-- 若想做成"致谢 → 回标题"，在 `returnToEntry` 前插一张 `storyParagraph` 字卡即可。
+- 若想做成"致谢 → 回标题"，在 `returnToEntry` 前插一张 `storyParagraph` 字卡即可；
+- 若想在回标题时收掉 BGM，在 `returnToEntry` 前再加一个 `stopSound(BGM)` 块。
 
 ## 5. 已知构建差异
 
-| 项 | 当前 | 建议 |
+| 项 | v1.0.0 现状 | 建议 |
 |---|---|---|
-| `config.json → debug` | `true` | 正式版可改 `false` |
+| `config.json → debug` | 已不带该字段（走默认关闭） | 无需处理 |
 | `config.json → analytics.official` | `true` | 按需关闭 |
 | `main` 包体积 | 19.2 MB（未分包） | 无需处理 |
+| Android 包 | debug 签名 | 上架前需换成 release 签名 |
 
 ## 6. 校验清单（每次出新版跑一遍）
 

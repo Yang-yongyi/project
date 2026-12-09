@@ -1,0 +1,1767 @@
+{
+  "version": 1,
+  "buildId": "2026-12-09T05:15:11.031Z-cb031a",
+  "engineVersion": "1.0.0",
+  "title": "门内的春天",
+  "gameId": "5e076916-cdcb-43d2-a530-54855985ccea",
+  "entryChapter": "开始",
+  "chapters": [
+    {
+      "id": "开始",
+      "sourceId": "2556a376-8b2c-4813-87ea-9c6537b379e3",
+      "name": "开始",
+      "file": "chapters/dffe1afff6cb.json",
+      "size": 1690,
+      "hash": "dffe1afff6cbaa1a1753431028d7635a"
+    },
+    {
+      "id": "序章",
+      "sourceId": "ch-ea514cd2-67dc-47a9-99f7-624096480687",
+      "name": "序章",
+      "file": "chapters/33088321755c.json",
+      "size": 18155,
+      "hash": "33088321755c76ab050af770efb22b76"
+    },
+    {
+      "id": "第1章",
+      "sourceId": "ch-cd0d6837-916d-400b-8c43-05eb7cf56010",
+      "name": "第1章",
+      "file": "chapters/be2042c2db44.json",
+      "size": 26519,
+      "hash": "be2042c2db44cddd91f7acc2d144b5bd"
+    },
+    {
+      "id": "间章",
+      "sourceId": "ch-b0b68793-9fb7-4fc5-b1c3-698735e08496",
+      "name": "间章",
+      "file": "chapters/c96ec7fb9d06.json",
+      "size": 55755,
+      "hash": "c96ec7fb9d060854055ef573f25fcc78"
+    },
+    {
+      "id": "第4章",
+      "sourceId": "ch-f5c2a943-6e56-4764-8c53-58d6be0ed8a3",
+      "name": "第4章",
+      "file": "chapters/351a68610f6c.json",
+      "size": 18204,
+      "hash": "351a68610f6cf72b4e30411aa7cd90d9"
+    },
+    {
+      "id": "第12章",
+      "sourceId": "ch-dcb72d28-4509-452e-9f1f-58f73eabd214",
+      "name": "第12章",
+      "file": "chapters/b34597db5af5.json",
+      "size": 19819,
+      "hash": "b34597db5af565402bfac37b61ccd9fc"
+    },
+    {
+      "id": "第5章",
+      "sourceId": "ch-374fc193-ff4d-4c11-9f85-5fc34aa79ee7",
+      "name": "第5章",
+      "file": "chapters/fdf9e0a85c64.json",
+      "size": 16315,
+      "hash": "fdf9e0a85c64ea760ef80752bedb02c8"
+    },
+    {
+      "id": "第6章",
+      "sourceId": "ch-859e36ec-0b59-463f-b81a-17ffcee6702d",
+      "name": "第6章",
+      "file": "chapters/638fd380e600.json",
+      "size": 24910,
+      "hash": "638fd380e6009cb210c2d8f60dfabba4"
+    },
+    {
+      "id": "第7章",
+      "sourceId": "ch-fc4f405c-a963-48bc-b46e-b3dcd49de4c0",
+      "name": "第7章",
+      "file": "chapters/8926db7f60e3.json",
+      "size": 35225,
+      "hash": "8926db7f60e3ee9765f23104d9670699"
+    },
+    {
+      "id": "第8章",
+      "sourceId": "ch-b42e7e1f-0ac9-4bad-ac7d-88f442a7b95a",
+      "name": "第8章",
+      "file": "chapters/1e7f721bf4fc.json",
+      "size": 13056,
+      "hash": "1e7f721bf4fc7aabc755564769d618ff"
+    },
+    {
+      "id": "第9章",
+      "sourceId": "ch-2c540292-b94c-4977-9cfc-dc227c138f74",
+      "name": "第9章",
+      "file": "chapters/aabe4b468412.json",
+      "size": 17529,
+      "hash": "aabe4b4684127bac5e40318653bf963a"
+    },
+    {
+      "id": "第10章",
+      "sourceId": "ch-2d75b7a2-812d-4e89-844d-9a878cde6632",
+      "name": "第10章",
+      "file": "chapters/9cba7a74e305.json",
+      "size": 45855,
+      "hash": "9cba7a74e3051cd0dd1613bc9b136ffa"
+    },
+    {
+      "id": "第11章",
+      "sourceId": "ch-c0585155-ad3d-4e9d-9a82-268002414f10",
+      "name": "第11章",
+      "file": "chapters/ad3506e0e4f1.json",
+      "size": 1575,
+      "hash": "ad3506e0e4f1353962a9db7de5f7008d"
+    }
+  ],
+  "meta": {
+    "file": "meta.json",
+    "size": 383164,
+    "hash": "196588d18b896b735a23feacbb8cd90f"
+  },
+  "assets": {
+    "db697f681dbe3c82c78f3797877ba290": {
+      "type": "image",
+      "originalName": "css-amber-pointer@2x.png",
+      "file": "images/db697f681dbe3c82c78f3797877ba290.png",
+      "size": 1977,
+      "mime": "image/png"
+    },
+    "1e82da374b4a21ca3858dbe877caef43": {
+      "type": "audio",
+      "originalName": "尘封的老相册.mp3",
+      "file": "audio/1e82da374b4a21ca3858dbe877caef43.mp3",
+      "size": 3722361,
+      "mime": "audio/mpeg"
+    },
+    "d034fb2d9181e4235e11bfacc299e82a": {
+      "type": "audio",
+      "originalName": "开门-肯尼日常-02.ogg",
+      "file": "audio/d034fb2d9181e4235e11bfacc299e82a.ogg",
+      "size": 30280,
+      "mime": "audio/ogg"
+    },
+    "60adec704df1501b328770087820b4b1": {
+      "type": "audio",
+      "originalName": "安详.mp3",
+      "file": "audio/60adec704df1501b328770087820b4b1.mp3",
+      "size": 2603276,
+      "mime": "audio/mpeg"
+    },
+    "7fbbd8bb62424497ca30398a39b92b5e": {
+      "type": "audio",
+      "originalName": "木地板脚步-橡皮鸭二辑-03.ogg",
+      "file": "audio/7fbbd8bb62424497ca30398a39b92b5e.ogg",
+      "size": 6272,
+      "mime": "audio/ogg"
+    },
+    "15c243c3b26cd9bf7d1b36406890cdec": {
+      "type": "audio",
+      "originalName": "放下书本-肯尼日常-02.ogg",
+      "file": "audio/15c243c3b26cd9bf7d1b36406890cdec.ogg",
+      "size": 11185,
+      "mime": "audio/ogg"
+    },
+    "7aa32bfc2c0e5e51887209f947fd3dad": {
+      "type": "audio",
+      "originalName": "物体刮擦-猫头鹰-03.wav",
+      "file": "audio/7aa32bfc2c0e5e51887209f947fd3dad.wav",
+      "size": 397640,
+      "mime": "audio/wav"
+    },
+    "c4c723bd22c761b741598fbc6f913c63": {
+      "type": "audio",
+      "originalName": "黑耀-日常1.mp3",
+      "file": "audio/c4c723bd22c761b741598fbc6f913c63.mp3",
+      "size": 3947667,
+      "mime": "audio/mpeg"
+    },
+    "17127c9c9b31f515aaed1c2a1140abb7": {
+      "type": "audio",
+      "originalName": "水龙头流水-猫头鹰-01.wav",
+      "file": "audio/17127c9c9b31f515aaed1c2a1140abb7.wav",
+      "size": 2066086,
+      "mime": "audio/wav"
+    },
+    "6fe1b807c5d9e923294c5f91d5d3716b": {
+      "type": "audio",
+      "originalName": "玻璃门敲门-大音库-02.mp3",
+      "file": "audio/6fe1b807c5d9e923294c5f91d5d3716b.mp3",
+      "size": 64891,
+      "mime": "audio/mpeg"
+    },
+    "45ed99a71280a0ad3201c0785a095e9e": {
+      "type": "audio",
+      "originalName": "紧张2.mp3",
+      "file": "audio/45ed99a71280a0ad3201c0785a095e9e.mp3",
+      "size": 1443438,
+      "mime": "audio/mpeg"
+    },
+    "88bf68b62d64ba9dbc441a8b7ef9d5ed": {
+      "type": "audio",
+      "originalName": "彷徨的虚幻回忆.mp3",
+      "file": "audio/88bf68b62d64ba9dbc441a8b7ef9d5ed.mp3",
+      "size": 3337839,
+      "mime": "audio/mpeg"
+    },
+    "413cb0eecce11431d9625a384f9605c3": {
+      "type": "audio",
+      "originalName": "气愤.mp3",
+      "file": "audio/413cb0eecce11431d9625a384f9605c3.mp3",
+      "size": 1682720,
+      "mime": "audio/mpeg"
+    },
+    "b56b9d259e976c6df89b84e8d61f697c": {
+      "type": "audio",
+      "originalName": "紧张喘息-猫头鹰-01.wav",
+      "file": "audio/b56b9d259e976c6df89b84e8d61f697c.wav",
+      "size": 496078,
+      "mime": "audio/wav"
+    },
+    "3bf45d08163883dbb10849bfb6658b8b": {
+      "type": "audio",
+      "originalName": "伤感2.mp3",
+      "file": "audio/3bf45d08163883dbb10849bfb6658b8b.mp3",
+      "size": 1522851,
+      "mime": "audio/mpeg"
+    },
+    "cd68cbf415e20fe19f2ef19dce9e738a": {
+      "type": "audio",
+      "originalName": "悲伤的过往.mp3",
+      "file": "audio/cd68cbf415e20fe19f2ef19dce9e738a.mp3",
+      "size": 6115234,
+      "mime": "audio/mpeg"
+    },
+    "43f71392f19ef29d076689dd4240825e": {
+      "type": "audio",
+      "originalName": "门体活动-橡皮鸭二辑-03.ogg",
+      "file": "audio/43f71392f19ef29d076689dd4240825e.ogg",
+      "size": 12603,
+      "mime": "audio/ogg"
+    },
+    "1ce5b421755b2f6cda348684efdf9280": {
+      "type": "audio",
+      "originalName": "富有的日常.mp3",
+      "file": "audio/1ce5b421755b2f6cda348684efdf9280.mp3",
+      "size": 3203047,
+      "mime": "audio/mpeg"
+    },
+    "303d53ac660ae19f1881236a724b2efd": {
+      "type": "audio",
+      "originalName": "门体吱响-橡皮鸭一辑-01.ogg",
+      "file": "audio/303d53ac660ae19f1881236a724b2efd.ogg",
+      "size": 110059,
+      "mime": "audio/ogg"
+    },
+    "1a9e3a10e8059ff4ce6f2cecf0226f88": {
+      "type": "audio",
+      "originalName": "女鞋行走脚步-猫头鹰-01.wav",
+      "file": "audio/1a9e3a10e8059ff4ce6f2cecf0226f88.wav",
+      "size": 1035324,
+      "mime": "audio/wav"
+    },
+    "9bd61c5ee37967d981ed6618a933b8ff": {
+      "type": "audio",
+      "originalName": "永远的瞬间.mp3",
+      "file": "audio/9bd61c5ee37967d981ed6618a933b8ff.mp3",
+      "size": 3012876,
+      "mime": "audio/mpeg"
+    },
+    "78b6d3706c33ebe9a4e76c858ecea606": {
+      "type": "audio",
+      "originalName": "温柔.mp3",
+      "file": "audio/78b6d3706c33ebe9a4e76c858ecea606.mp3",
+      "size": 2450720,
+      "mime": "audio/mpeg"
+    },
+    "e14191d3bcdf7dcdb3792aa01c9d4839": {
+      "type": "audio",
+      "originalName": "告白或者事后.mp3",
+      "file": "audio/e14191d3bcdf7dcdb3792aa01c9d4839.mp3",
+      "size": 4378613,
+      "mime": "audio/mpeg"
+    },
+    "3c512025f4fc2b09b55795ce3ad52ecf": {
+      "type": "image",
+      "originalName": "家中.jpg",
+      "file": "images/3c512025f4fc2b09b55795ce3ad52ecf.jpg",
+      "size": 103173,
+      "mime": "image/jpeg"
+    },
+    "8e6903f3e77fb3c6935ba08c5291db4a": {
+      "type": "image",
+      "originalName": "玄关.jpg",
+      "file": "images/8e6903f3e77fb3c6935ba08c5291db4a.jpg",
+      "size": 65103,
+      "mime": "image/jpeg"
+    },
+    "f470563cac6863896feccdae1c3900c2": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-05-5116-以@图片1 为唯一参考，完整保留画面所有内容不变：一栋两层日式现代住宅（米白墙面....png",
+      "file": "images/f470563cac6863896feccdae1c3900c2.png",
+      "size": 2662596,
+      "mime": "image/png"
+    },
+    "2b7aa926dee7135e56ed83d813a6adda": {
+      "type": "image",
+      "originalName": "微信图片_20261205181604_397_56.png",
+      "file": "images/2b7aa926dee7135e56ed83d813a6adda.png",
+      "size": 1957618,
+      "mime": "image/png"
+    },
+    "4b94b4da49d50d3e9824f282481c73ff": {
+      "type": "image",
+      "originalName": "微信图片_20261205191846_399_56.png",
+      "file": "images/4b94b4da49d50d3e9824f282481c73ff.png",
+      "size": 2357448,
+      "mime": "image/png"
+    },
+    "9d07b24f6efb796db268ec06780b86fe": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-05-9089-f42bb3caf2573e3caeaaebcedb82c3a9 改成晚上   ....png",
+      "file": "images/9d07b24f6efb796db268ec06780b86fe.png",
+      "size": 2552680,
+      "mime": "image/png"
+    },
+    "28d7ff10a40e2ef2951a549218e8c0d8": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-05-1140-6163075d89125d8949e4491ed2acf748将里面上面写着“....png",
+      "file": "images/28d7ff10a40e2ef2951a549218e8c0d8.png",
+      "size": 1371095,
+      "mime": "image/png"
+    },
+    "04f5ca204ed6fe0cc34d1f81613caee4": {
+      "type": "image",
+      "originalName": "微信图片_20261205200940_417_56.png",
+      "file": "images/04f5ca204ed6fe0cc34d1f81613caee4.png",
+      "size": 2515222,
+      "mime": "image/png"
+    },
+    "bbe9f40d0a3cde8614ad36bfabe9a623": {
+      "type": "image",
+      "originalName": "微信图片_20261205192204_400_56.png",
+      "file": "images/bbe9f40d0a3cde8614ad36bfabe9a623.png",
+      "size": 2589308,
+      "mime": "image/png"
+    },
+    "6bedd2cc85cbcc8258aa59018012abf4": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-05-8128-79f3e5a13c5da93f019531abca7452f2去掉水印并让画面....png",
+      "file": "images/6bedd2cc85cbcc8258aa59018012abf4.png",
+      "size": 2707378,
+      "mime": "image/png"
+    },
+    "bfac856a95d211a0f8658c61c1833230": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-06-8683-4e8b7900edd527e595943eb6743cf540光再昏暗一些，图....png",
+      "file": "images/bfac856a95d211a0f8658c61c1833230.png",
+      "size": 2861323,
+      "mime": "image/png"
+    },
+    "0ec7f80b9cf37b2024f9eb4719c8086d": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-06-9087-右边的女儿可以再悲伤一点.png",
+      "file": "images/0ec7f80b9cf37b2024f9eb4719c8086d.png",
+      "size": 2596649,
+      "mime": "image/png"
+    },
+    "d6ae09f7764bb11c3460e44d7eeb156c": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-06-9716-efcac3671a87241a26f7df0215b103de光线昏暗，并且只....png",
+      "file": "images/d6ae09f7764bb11c3460e44d7eeb156c.png",
+      "size": 2710908,
+      "mime": "image/png"
+    },
+    "f5b45b6eccccffa893188ffdd39790b7": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-06-5243-月光再暗一些，母亲脸上流露淡淡的悲伤，没有眼泪.png",
+      "file": "images/f5b45b6eccccffa893188ffdd39790b7.png",
+      "size": 2863600,
+      "mime": "image/png"
+    },
+    "dc29db6c4d5919d83f146b7872be6f05": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-06-5781-泪痕是干的，会让纸在上面留下皱纹.png",
+      "file": "images/dc29db6c4d5919d83f146b7872be6f05.png",
+      "size": 1574971,
+      "mime": "image/png"
+    },
+    "3f0d167b86ce88652da204bb13a4fd09": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-06-9667-夜深，5e356f1c0b98bea993bdc0812dad2c4c客厅只亮着....png",
+      "file": "images/3f0d167b86ce88652da204bb13a4fd09.png",
+      "size": 2307560,
+      "mime": "image/png"
+    },
+    "4896ee862934397f9338c15411a13796": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-06-3587-4e8401202be093fd32695b72cac9332d清晰一些.png",
+      "file": "images/4896ee862934397f9338c15411a13796.png",
+      "size": 2354328,
+      "mime": "image/png"
+    },
+    "5b26c56d22aa944e10845cdab4851ca6": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-07-5400-女生手背向上，手心向下，向小女孩做出抓取的样子，表情改的很严肃，男生视线再向下一....png",
+      "file": "images/5b26c56d22aa944e10845cdab4851ca6.png",
+      "size": 2686833,
+      "mime": "image/png"
+    },
+    "a6f92be10fb7cc09aaaed3596c64fe99": {
+      "type": "image",
+      "originalName": "担心.png",
+      "file": "images/a6f92be10fb7cc09aaaed3596c64fe99.png",
+      "size": 1458950,
+      "mime": "image/png"
+    },
+    "984c1919dd70c83c9c07949636d7bb91": {
+      "type": "image",
+      "originalName": "a34b052e30715e6cd9cd8df5.webp",
+      "file": "images/984c1919dd70c83c9c07949636d7bb91.webp",
+      "size": 79026,
+      "mime": "image/webp"
+    },
+    "101fdad615857f8da0370c3b57a87c16": {
+      "type": "image",
+      "originalName": "尴尬.png",
+      "file": "images/101fdad615857f8da0370c3b57a87c16.png",
+      "size": 1322364,
+      "mime": "image/png"
+    },
+    "46d0cd1722ee864369439989d286d858": {
+      "type": "image",
+      "originalName": "dca75fdcf346c66bca83d10b.webp",
+      "file": "images/46d0cd1722ee864369439989d286d858.webp",
+      "size": 78526,
+      "mime": "image/webp"
+    },
+    "261f38f24bc2ad7a0bcc6d8728aa88e0": {
+      "type": "image",
+      "originalName": "高兴.png",
+      "file": "images/261f38f24bc2ad7a0bcc6d8728aa88e0.png",
+      "size": 1313144,
+      "mime": "image/png"
+    },
+    "82f98045983bbc752a2508fd5033c6f1": {
+      "type": "image",
+      "originalName": "c841be48009bae4c09d26222.webp",
+      "file": "images/82f98045983bbc752a2508fd5033c6f1.webp",
+      "size": 78258,
+      "mime": "image/webp"
+    },
+    "fc2592d4290495c5a0f27f44f1e8d623": {
+      "type": "image",
+      "originalName": "害羞.png",
+      "file": "images/fc2592d4290495c5a0f27f44f1e8d623.png",
+      "size": 1292530,
+      "mime": "image/png"
+    },
+    "3c8244e46356ab5ceb6e63a0a197d070": {
+      "type": "image",
+      "originalName": "87b2ce04e96ecc655068142c.webp",
+      "file": "images/3c8244e46356ab5ceb6e63a0a197d070.webp",
+      "size": 76452,
+      "mime": "image/webp"
+    },
+    "5eb6d4127caddb9a3098f39d97201350": {
+      "type": "image",
+      "originalName": "平静.png",
+      "file": "images/5eb6d4127caddb9a3098f39d97201350.png",
+      "size": 1079798,
+      "mime": "image/png"
+    },
+    "80219fe9a92f946e35158346f201f67b": {
+      "type": "image",
+      "originalName": "984043bba961275cb40aa7d6.webp",
+      "file": "images/80219fe9a92f946e35158346f201f67b.webp",
+      "size": 198670,
+      "mime": "image/webp"
+    },
+    "5e5b8f1f7bca597c9e1a5ae53a9e3690": {
+      "type": "image",
+      "originalName": "失落.png",
+      "file": "images/5e5b8f1f7bca597c9e1a5ae53a9e3690.png",
+      "size": 793404,
+      "mime": "image/png"
+    },
+    "a985033c63cfd76e212ac5faf8284567": {
+      "type": "image",
+      "originalName": "88a35afd9327003973940c03.webp",
+      "file": "images/a985033c63cfd76e212ac5faf8284567.webp",
+      "size": 61862,
+      "mime": "image/webp"
+    },
+    "457b5c71349ed0567f0a03a57d9ae7f6": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-05-1567.png",
+      "file": "images/457b5c71349ed0567f0a03a57d9ae7f6.png",
+      "size": 958890,
+      "mime": "image/png"
+    },
+    "b759b32b2a41a0f29d971f666a815db6": {
+      "type": "image",
+      "originalName": "73df8e2304153f8d432e212f.webp",
+      "file": "images/b759b32b2a41a0f29d971f666a815db6.webp",
+      "size": 63668,
+      "mime": "image/webp"
+    },
+    "0a7faa2b586dfe02f9333c91c6237641": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-05-2925.png",
+      "file": "images/0a7faa2b586dfe02f9333c91c6237641.png",
+      "size": 735236,
+      "mime": "image/png"
+    },
+    "b80debe9598f23c0bbf535600f725a7d": {
+      "type": "image",
+      "originalName": "0fa28d75f2a6756ab24b3a83.webp",
+      "file": "images/b80debe9598f23c0bbf535600f725a7d.webp",
+      "size": 60056,
+      "mime": "image/webp"
+    },
+    "c2b68f9adafec0f31c37506b5beba217": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-05-7345.png",
+      "file": "images/c2b68f9adafec0f31c37506b5beba217.png",
+      "size": 861307,
+      "mime": "image/png"
+    },
+    "b38fdd9868e8af0cf906b0b979fd93c7": {
+      "type": "image",
+      "originalName": "ada60035fa82645f7f15111a.webp",
+      "file": "images/b38fdd9868e8af0cf906b0b979fd93c7.webp",
+      "size": 58978,
+      "mime": "image/webp"
+    },
+    "135c2c124435656bce6aafde905ac3b5": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-05-1707-抠图.png",
+      "file": "images/135c2c124435656bce6aafde905ac3b5.png",
+      "size": 847608,
+      "mime": "image/png"
+    },
+    "841419118b8dffd2341a378692332245": {
+      "type": "image",
+      "originalName": "7f80b5fdf60194230c3b18e8.webp",
+      "file": "images/841419118b8dffd2341a378692332245.webp",
+      "size": 63602,
+      "mime": "image/webp"
+    },
+    "ccfbdba327d84d82d7a5656c71abb0e8": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-1233.png",
+      "file": "images/ccfbdba327d84d82d7a5656c71abb0e8.png",
+      "size": 1073537,
+      "mime": "image/png"
+    },
+    "731ff8cd5f43fa21d275bd2e7090c3ca": {
+      "type": "image",
+      "originalName": "5b79c5f896d2b8f439e5274d.webp",
+      "file": "images/731ff8cd5f43fa21d275bd2e7090c3ca.webp",
+      "size": 177754,
+      "mime": "image/webp"
+    },
+    "5f2038fabe666c0675679e4c4372b3f5": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-2330.png",
+      "file": "images/5f2038fabe666c0675679e4c4372b3f5.png",
+      "size": 1039945,
+      "mime": "image/png"
+    },
+    "500066ed41e50c42d7a4a8506d0cd053": {
+      "type": "image",
+      "originalName": "135ff1fe7329683f69d65495.webp",
+      "file": "images/500066ed41e50c42d7a4a8506d0cd053.webp",
+      "size": 66954,
+      "mime": "image/webp"
+    },
+    "a4c7cd2c135a7574419204c16e1f57fa": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-5537.png",
+      "file": "images/a4c7cd2c135a7574419204c16e1f57fa.png",
+      "size": 1090298,
+      "mime": "image/png"
+    },
+    "b9e51212832c31598c2e2d2a9b5fec4a": {
+      "type": "image",
+      "originalName": "7c1f8dc9efda75f2fe7eac26.webp",
+      "file": "images/b9e51212832c31598c2e2d2a9b5fec4a.webp",
+      "size": 71292,
+      "mime": "image/webp"
+    },
+    "66993679c87de6ab3aa441ed5dd0ab5e": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-6293.png",
+      "file": "images/66993679c87de6ab3aa441ed5dd0ab5e.png",
+      "size": 1119902,
+      "mime": "image/png"
+    },
+    "9eec8b9cae0449fb742cbdc99ae266cd": {
+      "type": "image",
+      "originalName": "f15f439c275ddd7751f0520e.webp",
+      "file": "images/9eec8b9cae0449fb742cbdc99ae266cd.webp",
+      "size": 70370,
+      "mime": "image/webp"
+    },
+    "6d69292192f21843d2a63c11f9793efd": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-6780.png",
+      "file": "images/6d69292192f21843d2a63c11f9793efd.png",
+      "size": 1100402,
+      "mime": "image/png"
+    },
+    "926174b53bcfd7795974be6ec440e0ba": {
+      "type": "image",
+      "originalName": "0e0a34d09f035ae908454945.webp",
+      "file": "images/926174b53bcfd7795974be6ec440e0ba.webp",
+      "size": 69442,
+      "mime": "image/webp"
+    },
+    "81806bd32f3e2d6e6fd003b83fb0b3ae": {
+      "type": "image",
+      "originalName": "纠结，害羞.png",
+      "file": "images/81806bd32f3e2d6e6fd003b83fb0b3ae.png",
+      "size": 509738,
+      "mime": "image/png"
+    },
+    "e446c2c57d96ac42e728510f9ad7efb1": {
+      "type": "image",
+      "originalName": "7880840b8d011d887dc5893c.webp",
+      "file": "images/e446c2c57d96ac42e728510f9ad7efb1.webp",
+      "size": 58642,
+      "mime": "image/webp"
+    },
+    "46b3fbee16c2b3c6d5f0c3c7d069fa92": {
+      "type": "image",
+      "originalName": "平静-2.png",
+      "file": "images/46b3fbee16c2b3c6d5f0c3c7d069fa92.png",
+      "size": 1078869,
+      "mime": "image/png"
+    },
+    "8d9c1d970289930cb6f8dc2e0abbe190": {
+      "type": "image",
+      "originalName": "b67dea81259d26c13512c07c.webp",
+      "file": "images/8d9c1d970289930cb6f8dc2e0abbe190.webp",
+      "size": 68236,
+      "mime": "image/webp"
+    },
+    "691f4028086f5446c6a4664837915888": {
+      "type": "image",
+      "originalName": "失望.png",
+      "file": "images/691f4028086f5446c6a4664837915888.png",
+      "size": 1068535,
+      "mime": "image/png"
+    },
+    "65287fac548ee17148b494e81d633f30": {
+      "type": "image",
+      "originalName": "9443d2221a4a77c77771acad.webp",
+      "file": "images/65287fac548ee17148b494e81d633f30.webp",
+      "size": 68858,
+      "mime": "image/webp"
+    },
+    "66c308255faa34596eead4c00eafddcc": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-05-1466.png",
+      "file": "images/66c308255faa34596eead4c00eafddcc.png",
+      "size": 871371,
+      "mime": "image/png"
+    },
+    "1fc212215838f27b1ead4391b5e4b4a9": {
+      "type": "image",
+      "originalName": "bb04b42c47a95c25314eccc8.webp",
+      "file": "images/1fc212215838f27b1ead4391b5e4b4a9.webp",
+      "size": 63846,
+      "mime": "image/webp"
+    },
+    "1dd17ad72db7fae8ea97f441da680ac1": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-05-9178-将人物抠出来.png",
+      "file": "images/1dd17ad72db7fae8ea97f441da680ac1.png",
+      "size": 913329,
+      "mime": "image/png"
+    },
+    "04a63e755b688743c539b66da96219c3": {
+      "type": "image",
+      "originalName": "e242a6ba3ad6e150d40373c1.webp",
+      "file": "images/04a63e755b688743c539b66da96219c3.webp",
+      "size": 69294,
+      "mime": "image/webp"
+    },
+    "17b1ce7c9b71e93e9d05b53d92d9d7f7": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-05-3681-生成一张情绪悲伤激动的图片.png",
+      "file": "images/17b1ce7c9b71e93e9d05b53d92d9d7f7.png",
+      "size": 903338,
+      "mime": "image/png"
+    },
+    "3790161046a2d290a3db74278db121ed": {
+      "type": "image",
+      "originalName": "4d58333e3ddfde8fe514a3da.webp",
+      "file": "images/3790161046a2d290a3db74278db121ed.webp",
+      "size": 69342,
+      "mime": "image/webp"
+    },
+    "2dc8339bb0a93da553dc7cc613d3705b": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-1272.png",
+      "file": "images/2dc8339bb0a93da553dc7cc613d3705b.png",
+      "size": 281402,
+      "mime": "image/png"
+    },
+    "c6ad0c9e3d1a88454e667b00379d9141": {
+      "type": "image",
+      "originalName": "e37efc7c4acf40c4b273da7b.webp",
+      "file": "images/c6ad0c9e3d1a88454e667b00379d9141.webp",
+      "size": 124986,
+      "mime": "image/webp"
+    },
+    "0f9f89d4ff2d2d7f3f8881898c4907f9": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-2596.png",
+      "file": "images/0f9f89d4ff2d2d7f3f8881898c4907f9.png",
+      "size": 819322,
+      "mime": "image/png"
+    },
+    "3280e0157526a713f25b3ed8cab6921e": {
+      "type": "image",
+      "originalName": "070652ca8f76bf873a2afc64.webp",
+      "file": "images/3280e0157526a713f25b3ed8cab6921e.webp",
+      "size": 53290,
+      "mime": "image/webp"
+    },
+    "3d4208184bd3384507269bcfef1f7b73": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-3699.png",
+      "file": "images/3d4208184bd3384507269bcfef1f7b73.png",
+      "size": 704266,
+      "mime": "image/png"
+    },
+    "032cf6e37aa4e95b0aea9a72ff569164": {
+      "type": "image",
+      "originalName": "b021c56240021107698fc482.webp",
+      "file": "images/032cf6e37aa4e95b0aea9a72ff569164.webp",
+      "size": 50384,
+      "mime": "image/webp"
+    },
+    "da0fcd5c1ae10d944205943c8c6dad24": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-7284.png",
+      "file": "images/da0fcd5c1ae10d944205943c8c6dad24.png",
+      "size": 794871,
+      "mime": "image/png"
+    },
+    "fe89041e746a63b1858011adbda1f9bd": {
+      "type": "image",
+      "originalName": "ea658a6bea60651420e008eb.webp",
+      "file": "images/fe89041e746a63b1858011adbda1f9bd.webp",
+      "size": 52766,
+      "mime": "image/webp"
+    },
+    "1694eb8702bfc7343255c279525ab9a1": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-7332.png",
+      "file": "images/1694eb8702bfc7343255c279525ab9a1.png",
+      "size": 698617,
+      "mime": "image/png"
+    },
+    "2f1da15bc75717d08a1e59c97d7b6634": {
+      "type": "image",
+      "originalName": "4509d716f44373cc3fa27e00.webp",
+      "file": "images/2f1da15bc75717d08a1e59c97d7b6634.webp",
+      "size": 50766,
+      "mime": "image/webp"
+    },
+    "3ede161ebc568f01df424139a12714a0": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-9990.png",
+      "file": "images/3ede161ebc568f01df424139a12714a0.png",
+      "size": 771987,
+      "mime": "image/png"
+    },
+    "61cfb03d8acbbc59aab03acc478c74ad": {
+      "type": "image",
+      "originalName": "3c20421ec55ff55767acf60f.webp",
+      "file": "images/61cfb03d8acbbc59aab03acc478c74ad.webp",
+      "size": 50970,
+      "mime": "image/webp"
+    },
+    "d7508b4b49dc0c6e4f6bca9f27a17fd7": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-1674.png",
+      "file": "images/d7508b4b49dc0c6e4f6bca9f27a17fd7.png",
+      "size": 3315376,
+      "mime": "image/png"
+    },
+    "ae52faaaab157c3f621881764af553de": {
+      "type": "image",
+      "originalName": "54c3532039152e594ede70a6.webp",
+      "file": "images/ae52faaaab157c3f621881764af553de.webp",
+      "size": 222060,
+      "mime": "image/webp"
+    },
+    "0f5459977317b33deccec0e800715a36": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-1792.png",
+      "file": "images/0f5459977317b33deccec0e800715a36.png",
+      "size": 2985524,
+      "mime": "image/png"
+    },
+    "6bb819f9953e79ef4f7d659e08a31cc6": {
+      "type": "image",
+      "originalName": "73d77c1f1ea78b24a90573d3.webp",
+      "file": "images/6bb819f9953e79ef4f7d659e08a31cc6.webp",
+      "size": 83120,
+      "mime": "image/webp"
+    },
+    "a87fb2920c7abb69101de4a5504238b0": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-3022.png",
+      "file": "images/a87fb2920c7abb69101de4a5504238b0.png",
+      "size": 2949842,
+      "mime": "image/png"
+    },
+    "574857c74280235b830fd310b5d75bd7": {
+      "type": "image",
+      "originalName": "0b061bdd80c050bd2a4af935.webp",
+      "file": "images/574857c74280235b830fd310b5d75bd7.webp",
+      "size": 83454,
+      "mime": "image/webp"
+    },
+    "8ee85bca0b6fd1cb79c999ff40f580e4": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-4267.png",
+      "file": "images/8ee85bca0b6fd1cb79c999ff40f580e4.png",
+      "size": 2902514,
+      "mime": "image/png"
+    },
+    "386175fc2368bed2e24d192545c956aa": {
+      "type": "image",
+      "originalName": "a10f9a69da97f613311e4b29.webp",
+      "file": "images/386175fc2368bed2e24d192545c956aa.webp",
+      "size": 83702,
+      "mime": "image/webp"
+    },
+    "bb4ec72f171448767f91f6a868badc6c": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-7068.png",
+      "file": "images/bb4ec72f171448767f91f6a868badc6c.png",
+      "size": 3477642,
+      "mime": "image/png"
+    },
+    "38c26255f2c7fb78bbfa92daba7d2091": {
+      "type": "image",
+      "originalName": "e82faa29d927e6f94df1506f.webp",
+      "file": "images/38c26255f2c7fb78bbfa92daba7d2091.webp",
+      "size": 86586,
+      "mime": "image/webp"
+    },
+    "33aa1965f6407a7d809ee477eb427b26": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-9567.png",
+      "file": "images/33aa1965f6407a7d809ee477eb427b26.png",
+      "size": 3435480,
+      "mime": "image/png"
+    },
+    "db61df455868c32aa6b8c5128b2edb8c": {
+      "type": "image",
+      "originalName": "260563822b419c61ee84e044.webp",
+      "file": "images/db61df455868c32aa6b8c5128b2edb8c.webp",
+      "size": 85370,
+      "mime": "image/webp"
+    },
+    "7bf8a35df63d33f5e719c14033dffbab": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-9996.png",
+      "file": "images/7bf8a35df63d33f5e719c14033dffbab.png",
+      "size": 3466473,
+      "mime": "image/png"
+    },
+    "a2de60931c720c9fb5ee3fd1d27da64b": {
+      "type": "image",
+      "originalName": "7331844cd7bb97731ef5feb0.webp",
+      "file": "images/a2de60931c720c9fb5ee3fd1d27da64b.webp",
+      "size": 86808,
+      "mime": "image/webp"
+    },
+    "fc59c0ee98b75c2ffcb62cc17773dbb5": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-05-1061-将人物抠出来.png",
+      "file": "images/fc59c0ee98b75c2ffcb62cc17773dbb5.png",
+      "size": 1358842,
+      "mime": "image/png"
+    },
+    "d7e6318cc8dd699d70f83c28e9233ada": {
+      "type": "image",
+      "originalName": "2a9d1d1bb3420b6d3da962af.webp",
+      "file": "images/d7e6318cc8dd699d70f83c28e9233ada.webp",
+      "size": 91084,
+      "mime": "image/webp"
+    },
+    "32e1a17ea39a845c4aab848e18f7bc60": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-3746.png",
+      "file": "images/32e1a17ea39a845c4aab848e18f7bc60.png",
+      "size": 674730,
+      "mime": "image/png"
+    },
+    "3503cd1a2f65e480b618bb5369afff9a": {
+      "type": "image",
+      "originalName": "b649ca9c4147aa592fc140d1.webp",
+      "file": "images/3503cd1a2f65e480b618bb5369afff9a.webp",
+      "size": 49408,
+      "mime": "image/webp"
+    },
+    "7a28a5ec0863a5e448119dbf659ef732": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-5107.png",
+      "file": "images/7a28a5ec0863a5e448119dbf659ef732.png",
+      "size": 689570,
+      "mime": "image/png"
+    },
+    "d5afdf79a08a4bd71ec91c39c926a1dc": {
+      "type": "image",
+      "originalName": "a54fd0a6da4bba47b8e5288d.webp",
+      "file": "images/d5afdf79a08a4bd71ec91c39c926a1dc.webp",
+      "size": 49084,
+      "mime": "image/webp"
+    },
+    "f96d3374a0b71d9287965d00db6228d0": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-6586.png",
+      "file": "images/f96d3374a0b71d9287965d00db6228d0.png",
+      "size": 776508,
+      "mime": "image/png"
+    },
+    "96b3e272c10b13e23d2815e82b43053e": {
+      "type": "image",
+      "originalName": "b30e42011ef81bdc8b3821d9.webp",
+      "file": "images/96b3e272c10b13e23d2815e82b43053e.webp",
+      "size": 53088,
+      "mime": "image/webp"
+    },
+    "e4ec6472d3dbc48a8ad6c37a96179daf": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-6791.png",
+      "file": "images/e4ec6472d3dbc48a8ad6c37a96179daf.png",
+      "size": 668752,
+      "mime": "image/png"
+    },
+    "04682ee8848bfcf330784039836033f4": {
+      "type": "image",
+      "originalName": "5ce3751e203552064ce47e5c.webp",
+      "file": "images/04682ee8848bfcf330784039836033f4.webp",
+      "size": 48748,
+      "mime": "image/webp"
+    },
+    "b9da066b90cb68b134c420aae9fec072": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-8033.png",
+      "file": "images/b9da066b90cb68b134c420aae9fec072.png",
+      "size": 284124,
+      "mime": "image/png"
+    },
+    "82cceebd819ce4a30b1b4c2e43d41236": {
+      "type": "image",
+      "originalName": "5fea96584c719469be3f4560.webp",
+      "file": "images/82cceebd819ce4a30b1b4c2e43d41236.webp",
+      "size": 49686,
+      "mime": "image/webp"
+    },
+    "5973265f6ba0cc801b0a081712fc5e45": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-9968.png",
+      "file": "images/5973265f6ba0cc801b0a081712fc5e45.png",
+      "size": 676803,
+      "mime": "image/png"
+    },
+    "98b6f77de8f455ddee20bec1fba75280": {
+      "type": "image",
+      "originalName": "5d8b874c60ab4aa60087e54c.webp",
+      "file": "images/98b6f77de8f455ddee20bec1fba75280.webp",
+      "size": 48326,
+      "mime": "image/webp"
+    },
+    "16045fbb91349fd7a4c9dc0a1f4e5bf9": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-03-1380.png",
+      "file": "images/16045fbb91349fd7a4c9dc0a1f4e5bf9.png",
+      "size": 624507,
+      "mime": "image/png"
+    },
+    "aa99134816dd3aaf9fad4843075b7a4b": {
+      "type": "image",
+      "originalName": "15b349449d419660e46547c3.webp",
+      "file": "images/aa99134816dd3aaf9fad4843075b7a4b.webp",
+      "size": 45484,
+      "mime": "image/webp"
+    },
+    "096be757b7b190a69d25600a4659b4b9": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-04-3707.png",
+      "file": "images/096be757b7b190a69d25600a4659b4b9.png",
+      "size": 643847,
+      "mime": "image/png"
+    },
+    "fbebc6bf375792e973343f24ca20b99f": {
+      "type": "image",
+      "originalName": "4013b3eeda6e30dcef80fe4e.webp",
+      "file": "images/fbebc6bf375792e973343f24ca20b99f.webp",
+      "size": 45422,
+      "mime": "image/webp"
+    },
+    "e15064897232dd1efca8e7447ed9ba42": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-05-7322.png",
+      "file": "images/e15064897232dd1efca8e7447ed9ba42.png",
+      "size": 712985,
+      "mime": "image/png"
+    },
+    "0aaf10a349687e545ce0f908c69106e7": {
+      "type": "image",
+      "originalName": "6897a2ec90c1a561e1d0d761.webp",
+      "file": "images/0aaf10a349687e545ce0f908c69106e7.webp",
+      "size": 48312,
+      "mime": "image/webp"
+    },
+    "c7bfcb2092c998f512f0fa8b266ddf55": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-05-5588-抠图.png",
+      "file": "images/c7bfcb2092c998f512f0fa8b266ddf55.png",
+      "size": 756445,
+      "mime": "image/png"
+    },
+    "7d9b22e59eff87732639989af5780af5": {
+      "type": "image",
+      "originalName": "1e79d2eb04c1d302f4d02b7f.webp",
+      "file": "images/7d9b22e59eff87732639989af5780af5.webp",
+      "size": 56348,
+      "mime": "image/webp"
+    },
+    "b59f2cd186995a85caf307577f174075": {
+      "type": "image",
+      "originalName": "jimeng-2026-12-05-1606-把人物扣下来.png",
+      "file": "images/b59f2cd186995a85caf307577f174075.png",
+      "size": 807005,
+      "mime": "image/png"
+    },
+    "7716d8120f9c9f23f45b308a8774b6d4": {
+      "type": "image",
+      "originalName": "819aaf02d37afe28d9e4bf91.webp",
+      "file": "images/7716d8120f9c9f23f45b308a8774b6d4.webp",
+      "size": 57636,
+      "mime": "image/webp"
+    },
+    "0df6f474f815b73a1af7dee218392083": {
+      "type": "font",
+      "originalName": "chiron-go-round-tc-chiron-go-round-tc-license-notice.txt",
+      "file": "fonts/0df6f474f815b73a1af7dee218392083.txt",
+      "size": 4898,
+      "mime": "application/octet-stream"
+    },
+    "b6450745fbe894c4a2aee5ec7757dc71": {
+      "type": "font",
+      "originalName": "chiron-hei-hk-chiron-hei-hk-license-notice.txt",
+      "file": "fonts/b6450745fbe894c4a2aee5ec7757dc71.txt",
+      "size": 4885,
+      "mime": "application/octet-stream"
+    },
+    "6f931c8451946b5e3bb5bdd302ea44a9": {
+      "type": "font",
+      "originalName": "chiron-sung-hk-chiron-sung-hk-license-notice.txt",
+      "file": "fonts/6f931c8451946b5e3bb5bdd302ea44a9.txt",
+      "size": 4888,
+      "mime": "application/octet-stream"
+    },
+    "e2dd0c850f0c2e0640bd9c30661cc60b": {
+      "type": "font",
+      "originalName": "dingtalk-jinbuti-dingtalk-jinbuti-license-notice.txt",
+      "file": "fonts/e2dd0c850f0c2e0640bd9c30661cc60b.txt",
+      "size": 388,
+      "mime": "application/octet-stream"
+    },
+    "575bfc8e1c3b0bdb65856c278e7d7c23": {
+      "type": "font",
+      "originalName": "douyin-sans-douyin-sans-license-notice.txt",
+      "file": "fonts/575bfc8e1c3b0bdb65856c278e7d7c23.txt",
+      "size": 4406,
+      "mime": "application/octet-stream"
+    },
+    "bd88c64f52d7fa9162cafe10d7752251": {
+      "type": "font",
+      "originalName": "ibm-plex-sans-ibm-plex-sans-license-notice.txt",
+      "file": "fonts/bd88c64f52d7fa9162cafe10d7752251.txt",
+      "size": 4403,
+      "mime": "application/octet-stream"
+    },
+    "df613121e58209d1b51d82f9da35e349": {
+      "type": "font",
+      "originalName": "ibm-plex-sans-LICENSE.txt",
+      "file": "fonts/df613121e58209d1b51d82f9da35e349.txt",
+      "size": 4363,
+      "mime": "application/octet-stream"
+    },
+    "020462d86da3e6fabb3d3a1ad5f9820e": {
+      "type": "font",
+      "originalName": "lxgw-wenkai-tc-lxgw-wenkai-tc-license-notice.txt",
+      "file": "fonts/020462d86da3e6fabb3d3a1ad5f9820e.txt",
+      "size": 4864,
+      "mime": "application/octet-stream"
+    },
+    "28fe8f153c80c4f43441489057748c1c": {
+      "type": "font",
+      "originalName": "ma-shan-zheng-ma-shan-zheng-license-notice.txt",
+      "file": "fonts/28fe8f153c80c4f43441489057748c1c.txt",
+      "size": 4884,
+      "mime": "application/octet-stream"
+    },
+    "8503f974221c6d744194dcf240cfc696": {
+      "type": "font",
+      "originalName": "noto-sans-sc-noto-sans-sc-license-notice.txt",
+      "file": "fonts/8503f974221c6d744194dcf240cfc696.txt",
+      "size": 4874,
+      "mime": "application/octet-stream"
+    },
+    "297fad21ebf8621c55e4b1037b3867ab": {
+      "type": "font",
+      "originalName": "noto-sans-tc-noto-sans-tc-license-notice.txt",
+      "file": "fonts/297fad21ebf8621c55e4b1037b3867ab.txt",
+      "size": 4874,
+      "mime": "application/octet-stream"
+    },
+    "fdd991014a49c8793ff6e5b0cdeb1100": {
+      "type": "font",
+      "originalName": "noto-serif-sc-noto-serif-sc-license-notice.txt",
+      "file": "fonts/fdd991014a49c8793ff6e5b0cdeb1100.txt",
+      "size": 4840,
+      "mime": "application/octet-stream"
+    },
+    "16fe9fce87d7694c387ed73e1ee7cb9e": {
+      "type": "font",
+      "originalName": "noto-serif-tc-noto-serif-tc-license-notice.txt",
+      "file": "fonts/16fe9fce87d7694c387ed73e1ee7cb9e.txt",
+      "size": 4840,
+      "mime": "application/octet-stream"
+    },
+    "feea8954aff500c639bd4435b11e8334": {
+      "type": "font",
+      "originalName": "oppo-sans-OPPO Sans 4.0 License Notice.txt",
+      "file": "fonts/feea8954aff500c639bd4435b11e8334.txt",
+      "size": 3304,
+      "mime": "application/octet-stream"
+    },
+    "918f423d214dbda8f837c01e94570a4f": {
+      "type": "font",
+      "originalName": "oppo-sans-oppo-sans-license-notice.txt",
+      "file": "fonts/918f423d214dbda8f837c01e94570a4f.txt",
+      "size": 367,
+      "mime": "application/octet-stream"
+    },
+    "026d7da455b084cd8d9bc834f3c93ccf": {
+      "type": "font",
+      "originalName": "plus-jakarta-sans-plus-jakarta-sans-license-notice.txt",
+      "file": "fonts/026d7da455b084cd8d9bc834f3c93ccf.txt",
+      "size": 4886,
+      "mime": "application/octet-stream"
+    },
+    "fa04345d2b72aef81ffcfe41c0302b8e": {
+      "type": "font",
+      "originalName": "source-han-sans-sc-LICENSE.txt",
+      "file": "fonts/fa04345d2b72aef81ffcfe41c0302b8e.txt",
+      "size": 4463,
+      "mime": "application/octet-stream"
+    },
+    "b64ad5d70c760279d1c6e444034ae317": {
+      "type": "font",
+      "originalName": "source-han-sans-sc-source-han-sans-sc-license-notice.txt",
+      "file": "fonts/b64ad5d70c760279d1c6e444034ae317.txt",
+      "size": 4424,
+      "mime": "application/octet-stream"
+    },
+    "9ba403f438f83b43914aa93297c1e063": {
+      "type": "font",
+      "originalName": "source-han-serif-sc-LICENSE.txt",
+      "file": "fonts/9ba403f438f83b43914aa93297c1e063.txt",
+      "size": 4463,
+      "mime": "application/octet-stream"
+    },
+    "3a9517ce5aef6534348afc8865008803": {
+      "type": "font",
+      "originalName": "source-han-serif-sc-source-han-serif-sc-license-notice.txt",
+      "file": "fonts/3a9517ce5aef6534348afc8865008803.txt",
+      "size": 4425,
+      "mime": "application/octet-stream"
+    },
+    "94cc37fecad01749238020857c47cb86": {
+      "type": "font",
+      "originalName": "NotoSansSC-Variable.ttf",
+      "file": "fonts/94cc37fecad01749238020857c47cb86.ttf",
+      "size": 17711448,
+      "mime": "font/ttf"
+    },
+    "bac8ecad2d6da4aa6b4200699a80a9dd": {
+      "type": "font",
+      "originalName": "PlusJakartaSans-Bold.ttf",
+      "file": "fonts/bac8ecad2d6da4aa6b4200699a80a9dd.ttf",
+      "size": 94772,
+      "mime": "font/ttf"
+    },
+    "f90855567d2c693a26e66f7184645099": {
+      "type": "font",
+      "originalName": "PlusJakartaSans-ExtraBold.ttf",
+      "file": "fonts/f90855567d2c693a26e66f7184645099.ttf",
+      "size": 94780,
+      "mime": "font/ttf"
+    },
+    "fdd89758261c9786825d3cdeaf8bc77d": {
+      "type": "font",
+      "originalName": "PlusJakartaSans-ExtraLight.ttf",
+      "file": "fonts/fdd89758261c9786825d3cdeaf8bc77d.ttf",
+      "size": 94760,
+      "mime": "font/ttf"
+    },
+    "96e9519e0b4b43793371e04336d658cb": {
+      "type": "font",
+      "originalName": "PlusJakartaSans-Light.ttf",
+      "file": "fonts/96e9519e0b4b43793371e04336d658cb.ttf",
+      "size": 94788,
+      "mime": "font/ttf"
+    },
+    "0a825b3e08f62af5a9bc9130843b12ff": {
+      "type": "font",
+      "originalName": "PlusJakartaSans-Medium.ttf",
+      "file": "fonts/0a825b3e08f62af5a9bc9130843b12ff.ttf",
+      "size": 94808,
+      "mime": "font/ttf"
+    },
+    "dd3a1370a03dc0f2d7d093bd0ffe7c0b": {
+      "type": "font",
+      "originalName": "PlusJakartaSans-Regular.ttf",
+      "file": "fonts/dd3a1370a03dc0f2d7d093bd0ffe7c0b.ttf",
+      "size": 94756,
+      "mime": "font/ttf"
+    },
+    "73de6fb49299ccb6478575127008c120": {
+      "type": "font",
+      "originalName": "PlusJakartaSans-SemiBold.ttf",
+      "file": "fonts/73de6fb49299ccb6478575127008c120.ttf",
+      "size": 94836,
+      "mime": "font/ttf"
+    },
+    "310b1a7f9485a07139308402422ccbae": {
+      "type": "font",
+      "originalName": "PlusJakartaSans-Variable.ttf",
+      "file": "fonts/310b1a7f9485a07139308402422ccbae.ttf",
+      "size": 173760,
+      "mime": "font/ttf"
+    }
+  },
+  "pathToHash": {
+    "ui/cursors/letsgal-presets/css-amber-pointer@2x.png": "images/db697f681dbe3c82c78f3797877ba290.png",
+    "db697f681dbe3c82c78f3797877ba290": "images/db697f681dbe3c82c78f3797877ba290.png",
+    "bgm/尘封的老相册.mp3": "audio/1e82da374b4a21ca3858dbe877caef43.mp3",
+    "1e82da374b4a21ca3858dbe877caef43": "audio/1e82da374b4a21ca3858dbe877caef43.mp3",
+    "se/开门-肯尼日常-02.ogg": "audio/d034fb2d9181e4235e11bfacc299e82a.ogg",
+    "d034fb2d9181e4235e11bfacc299e82a": "audio/d034fb2d9181e4235e11bfacc299e82a.ogg",
+    "bgm/安详.mp3": "audio/60adec704df1501b328770087820b4b1.mp3",
+    "60adec704df1501b328770087820b4b1": "audio/60adec704df1501b328770087820b4b1.mp3",
+    "se/木地板脚步-橡皮鸭二辑-03.ogg": "audio/7fbbd8bb62424497ca30398a39b92b5e.ogg",
+    "7fbbd8bb62424497ca30398a39b92b5e": "audio/7fbbd8bb62424497ca30398a39b92b5e.ogg",
+    "se/放下书本-肯尼日常-02.ogg": "audio/15c243c3b26cd9bf7d1b36406890cdec.ogg",
+    "15c243c3b26cd9bf7d1b36406890cdec": "audio/15c243c3b26cd9bf7d1b36406890cdec.ogg",
+    "se/物体刮擦-猫头鹰-03.wav": "audio/7aa32bfc2c0e5e51887209f947fd3dad.wav",
+    "7aa32bfc2c0e5e51887209f947fd3dad": "audio/7aa32bfc2c0e5e51887209f947fd3dad.wav",
+    "bgm/黑耀-日常1.mp3": "audio/c4c723bd22c761b741598fbc6f913c63.mp3",
+    "c4c723bd22c761b741598fbc6f913c63": "audio/c4c723bd22c761b741598fbc6f913c63.mp3",
+    "se/水龙头流水-猫头鹰-01.wav": "audio/17127c9c9b31f515aaed1c2a1140abb7.wav",
+    "17127c9c9b31f515aaed1c2a1140abb7": "audio/17127c9c9b31f515aaed1c2a1140abb7.wav",
+    "se/玻璃门敲门-大音库-02.mp3": "audio/6fe1b807c5d9e923294c5f91d5d3716b.mp3",
+    "6fe1b807c5d9e923294c5f91d5d3716b": "audio/6fe1b807c5d9e923294c5f91d5d3716b.mp3",
+    "bgm/紧张2.mp3": "audio/45ed99a71280a0ad3201c0785a095e9e.mp3",
+    "45ed99a71280a0ad3201c0785a095e9e": "audio/45ed99a71280a0ad3201c0785a095e9e.mp3",
+    "bgm/彷徨的虚幻回忆.mp3": "audio/88bf68b62d64ba9dbc441a8b7ef9d5ed.mp3",
+    "88bf68b62d64ba9dbc441a8b7ef9d5ed": "audio/88bf68b62d64ba9dbc441a8b7ef9d5ed.mp3",
+    "bgm/气愤.mp3": "audio/413cb0eecce11431d9625a384f9605c3.mp3",
+    "413cb0eecce11431d9625a384f9605c3": "audio/413cb0eecce11431d9625a384f9605c3.mp3",
+    "se/紧张喘息-猫头鹰-01.wav": "audio/b56b9d259e976c6df89b84e8d61f697c.wav",
+    "b56b9d259e976c6df89b84e8d61f697c": "audio/b56b9d259e976c6df89b84e8d61f697c.wav",
+    "bgm/伤感2.mp3": "audio/3bf45d08163883dbb10849bfb6658b8b.mp3",
+    "3bf45d08163883dbb10849bfb6658b8b": "audio/3bf45d08163883dbb10849bfb6658b8b.mp3",
+    "bgm/悲伤的过往.mp3": "audio/cd68cbf415e20fe19f2ef19dce9e738a.mp3",
+    "cd68cbf415e20fe19f2ef19dce9e738a": "audio/cd68cbf415e20fe19f2ef19dce9e738a.mp3",
+    "se/门体活动-橡皮鸭二辑-03.ogg": "audio/43f71392f19ef29d076689dd4240825e.ogg",
+    "43f71392f19ef29d076689dd4240825e": "audio/43f71392f19ef29d076689dd4240825e.ogg",
+    "bgm/富有的日常.mp3": "audio/1ce5b421755b2f6cda348684efdf9280.mp3",
+    "1ce5b421755b2f6cda348684efdf9280": "audio/1ce5b421755b2f6cda348684efdf9280.mp3",
+    "se/门体吱响-橡皮鸭一辑-01.ogg": "audio/303d53ac660ae19f1881236a724b2efd.ogg",
+    "303d53ac660ae19f1881236a724b2efd": "audio/303d53ac660ae19f1881236a724b2efd.ogg",
+    "se/女鞋行走脚步-猫头鹰-01.wav": "audio/1a9e3a10e8059ff4ce6f2cecf0226f88.wav",
+    "1a9e3a10e8059ff4ce6f2cecf0226f88": "audio/1a9e3a10e8059ff4ce6f2cecf0226f88.wav",
+    "bgm/永远的瞬间.mp3": "audio/9bd61c5ee37967d981ed6618a933b8ff.mp3",
+    "9bd61c5ee37967d981ed6618a933b8ff": "audio/9bd61c5ee37967d981ed6618a933b8ff.mp3",
+    "bgm/温柔.mp3": "audio/78b6d3706c33ebe9a4e76c858ecea606.mp3",
+    "78b6d3706c33ebe9a4e76c858ecea606": "audio/78b6d3706c33ebe9a4e76c858ecea606.mp3",
+    "bgm/告白或者事后.mp3": "audio/e14191d3bcdf7dcdb3792aa01c9d4839.mp3",
+    "e14191d3bcdf7dcdb3792aa01c9d4839": "audio/e14191d3bcdf7dcdb3792aa01c9d4839.mp3",
+    "backgrounds/家中.jpg": "images/3c512025f4fc2b09b55795ce3ad52ecf.jpg",
+    "3c512025f4fc2b09b55795ce3ad52ecf": "images/3c512025f4fc2b09b55795ce3ad52ecf.jpg",
+    "backgrounds/玄关.jpg": "images/8e6903f3e77fb3c6935ba08c5291db4a.jpg",
+    "8e6903f3e77fb3c6935ba08c5291db4a": "images/8e6903f3e77fb3c6935ba08c5291db4a.jpg",
+    "backgrounds/jimeng-2026-12-05-5116-以@图片1 为唯一参考，完整保留画面所有内容不变：一栋两层日式现代住宅（米白墙面....png": "images/f470563cac6863896feccdae1c3900c2.png",
+    "f470563cac6863896feccdae1c3900c2": "images/f470563cac6863896feccdae1c3900c2.png",
+    "backgrounds/微信图片_20261205181604_397_56.png": "images/2b7aa926dee7135e56ed83d813a6adda.png",
+    "2b7aa926dee7135e56ed83d813a6adda": "images/2b7aa926dee7135e56ed83d813a6adda.png",
+    "backgrounds/微信图片_20261205191846_399_56.png": "images/4b94b4da49d50d3e9824f282481c73ff.png",
+    "4b94b4da49d50d3e9824f282481c73ff": "images/4b94b4da49d50d3e9824f282481c73ff.png",
+    "backgrounds/jimeng-2026-12-05-9089-f42bb3caf2573e3caeaaebcedb82c3a9 改成晚上   ....png": "images/9d07b24f6efb796db268ec06780b86fe.png",
+    "9d07b24f6efb796db268ec06780b86fe": "images/9d07b24f6efb796db268ec06780b86fe.png",
+    "backgrounds/jimeng-2026-12-05-1140-6163075d89125d8949e4491ed2acf748将里面上面写着“....png": "images/28d7ff10a40e2ef2951a549218e8c0d8.png",
+    "28d7ff10a40e2ef2951a549218e8c0d8": "images/28d7ff10a40e2ef2951a549218e8c0d8.png",
+    "backgrounds/微信图片_20261205200940_417_56.png": "images/04f5ca204ed6fe0cc34d1f81613caee4.png",
+    "04f5ca204ed6fe0cc34d1f81613caee4": "images/04f5ca204ed6fe0cc34d1f81613caee4.png",
+    "backgrounds/微信图片_20261205192204_400_56.png": "images/bbe9f40d0a3cde8614ad36bfabe9a623.png",
+    "bbe9f40d0a3cde8614ad36bfabe9a623": "images/bbe9f40d0a3cde8614ad36bfabe9a623.png",
+    "backgrounds/jimeng-2026-12-05-8128-79f3e5a13c5da93f019531abca7452f2去掉水印并让画面....png": "images/6bedd2cc85cbcc8258aa59018012abf4.png",
+    "6bedd2cc85cbcc8258aa59018012abf4": "images/6bedd2cc85cbcc8258aa59018012abf4.png",
+    "backgrounds/jimeng-2026-12-06-8683-4e8b7900edd527e595943eb6743cf540光再昏暗一些，图....png": "images/bfac856a95d211a0f8658c61c1833230.png",
+    "bfac856a95d211a0f8658c61c1833230": "images/bfac856a95d211a0f8658c61c1833230.png",
+    "backgrounds/jimeng-2026-12-06-9087-右边的女儿可以再悲伤一点.png": "images/0ec7f80b9cf37b2024f9eb4719c8086d.png",
+    "0ec7f80b9cf37b2024f9eb4719c8086d": "images/0ec7f80b9cf37b2024f9eb4719c8086d.png",
+    "backgrounds/jimeng-2026-12-06-9716-efcac3671a87241a26f7df0215b103de光线昏暗，并且只....png": "images/d6ae09f7764bb11c3460e44d7eeb156c.png",
+    "d6ae09f7764bb11c3460e44d7eeb156c": "images/d6ae09f7764bb11c3460e44d7eeb156c.png",
+    "backgrounds/jimeng-2026-12-06-5243-月光再暗一些，母亲脸上流露淡淡的悲伤，没有眼泪.png": "images/f5b45b6eccccffa893188ffdd39790b7.png",
+    "f5b45b6eccccffa893188ffdd39790b7": "images/f5b45b6eccccffa893188ffdd39790b7.png",
+    "backgrounds/jimeng-2026-12-06-5781-泪痕是干的，会让纸在上面留下皱纹.png": "images/dc29db6c4d5919d83f146b7872be6f05.png",
+    "dc29db6c4d5919d83f146b7872be6f05": "images/dc29db6c4d5919d83f146b7872be6f05.png",
+    "backgrounds/jimeng-2026-12-06-9667-夜深，5e356f1c0b98bea993bdc0812dad2c4c客厅只亮着....png": "images/3f0d167b86ce88652da204bb13a4fd09.png",
+    "3f0d167b86ce88652da204bb13a4fd09": "images/3f0d167b86ce88652da204bb13a4fd09.png",
+    "backgrounds/jimeng-2026-12-06-3587-4e8401202be093fd32695b72cac9332d清晰一些.png": "images/4896ee862934397f9338c15411a13796.png",
+    "4896ee862934397f9338c15411a13796": "images/4896ee862934397f9338c15411a13796.png",
+    "backgrounds/jimeng-2026-12-07-5400-女生手背向上，手心向下，向小女孩做出抓取的样子，表情改的很严肃，男生视线再向下一....png": "images/5b26c56d22aa944e10845cdab4851ca6.png",
+    "5b26c56d22aa944e10845cdab4851ca6": "images/5b26c56d22aa944e10845cdab4851ca6.png",
+    "characters/担心.png": "images/a6f92be10fb7cc09aaaed3596c64fe99.png",
+    "a6f92be10fb7cc09aaaed3596c64fe99": "images/a6f92be10fb7cc09aaaed3596c64fe99.png",
+    "characters/.generated/dialogue-portraits/a34b052e30715e6cd9cd8df5.webp": "images/984c1919dd70c83c9c07949636d7bb91.webp",
+    "984c1919dd70c83c9c07949636d7bb91": "images/984c1919dd70c83c9c07949636d7bb91.webp",
+    "characters/尴尬.png": "images/101fdad615857f8da0370c3b57a87c16.png",
+    "101fdad615857f8da0370c3b57a87c16": "images/101fdad615857f8da0370c3b57a87c16.png",
+    "characters/.generated/dialogue-portraits/dca75fdcf346c66bca83d10b.webp": "images/46d0cd1722ee864369439989d286d858.webp",
+    "46d0cd1722ee864369439989d286d858": "images/46d0cd1722ee864369439989d286d858.webp",
+    "characters/高兴.png": "images/261f38f24bc2ad7a0bcc6d8728aa88e0.png",
+    "261f38f24bc2ad7a0bcc6d8728aa88e0": "images/261f38f24bc2ad7a0bcc6d8728aa88e0.png",
+    "characters/.generated/dialogue-portraits/c841be48009bae4c09d26222.webp": "images/82f98045983bbc752a2508fd5033c6f1.webp",
+    "82f98045983bbc752a2508fd5033c6f1": "images/82f98045983bbc752a2508fd5033c6f1.webp",
+    "characters/害羞.png": "images/fc2592d4290495c5a0f27f44f1e8d623.png",
+    "fc2592d4290495c5a0f27f44f1e8d623": "images/fc2592d4290495c5a0f27f44f1e8d623.png",
+    "characters/.generated/dialogue-portraits/87b2ce04e96ecc655068142c.webp": "images/3c8244e46356ab5ceb6e63a0a197d070.webp",
+    "3c8244e46356ab5ceb6e63a0a197d070": "images/3c8244e46356ab5ceb6e63a0a197d070.webp",
+    "characters/平静.png": "images/5eb6d4127caddb9a3098f39d97201350.png",
+    "5eb6d4127caddb9a3098f39d97201350": "images/5eb6d4127caddb9a3098f39d97201350.png",
+    "characters/.generated/dialogue-portraits/984043bba961275cb40aa7d6.webp": "images/80219fe9a92f946e35158346f201f67b.webp",
+    "80219fe9a92f946e35158346f201f67b": "images/80219fe9a92f946e35158346f201f67b.webp",
+    "characters/失落.png": "images/5e5b8f1f7bca597c9e1a5ae53a9e3690.png",
+    "5e5b8f1f7bca597c9e1a5ae53a9e3690": "images/5e5b8f1f7bca597c9e1a5ae53a9e3690.png",
+    "characters/.generated/dialogue-portraits/88a35afd9327003973940c03.webp": "images/a985033c63cfd76e212ac5faf8284567.webp",
+    "a985033c63cfd76e212ac5faf8284567": "images/a985033c63cfd76e212ac5faf8284567.webp",
+    "characters/jimeng-2026-12-05-1567.png": "images/457b5c71349ed0567f0a03a57d9ae7f6.png",
+    "457b5c71349ed0567f0a03a57d9ae7f6": "images/457b5c71349ed0567f0a03a57d9ae7f6.png",
+    "characters/.generated/dialogue-portraits/73df8e2304153f8d432e212f.webp": "images/b759b32b2a41a0f29d971f666a815db6.webp",
+    "b759b32b2a41a0f29d971f666a815db6": "images/b759b32b2a41a0f29d971f666a815db6.webp",
+    "characters/jimeng-2026-12-05-2925.png": "images/0a7faa2b586dfe02f9333c91c6237641.png",
+    "0a7faa2b586dfe02f9333c91c6237641": "images/0a7faa2b586dfe02f9333c91c6237641.png",
+    "characters/.generated/dialogue-portraits/0fa28d75f2a6756ab24b3a83.webp": "images/b80debe9598f23c0bbf535600f725a7d.webp",
+    "b80debe9598f23c0bbf535600f725a7d": "images/b80debe9598f23c0bbf535600f725a7d.webp",
+    "characters/jimeng-2026-12-05-7345.png": "images/c2b68f9adafec0f31c37506b5beba217.png",
+    "c2b68f9adafec0f31c37506b5beba217": "images/c2b68f9adafec0f31c37506b5beba217.png",
+    "characters/.generated/dialogue-portraits/ada60035fa82645f7f15111a.webp": "images/b38fdd9868e8af0cf906b0b979fd93c7.webp",
+    "b38fdd9868e8af0cf906b0b979fd93c7": "images/b38fdd9868e8af0cf906b0b979fd93c7.webp",
+    "characters/jimeng-2026-12-05-1707-抠图.png": "images/135c2c124435656bce6aafde905ac3b5.png",
+    "135c2c124435656bce6aafde905ac3b5": "images/135c2c124435656bce6aafde905ac3b5.png",
+    "characters/.generated/dialogue-portraits/7f80b5fdf60194230c3b18e8.webp": "images/841419118b8dffd2341a378692332245.webp",
+    "841419118b8dffd2341a378692332245": "images/841419118b8dffd2341a378692332245.webp",
+    "characters/jimeng-2026-12-03-1233.png": "images/ccfbdba327d84d82d7a5656c71abb0e8.png",
+    "ccfbdba327d84d82d7a5656c71abb0e8": "images/ccfbdba327d84d82d7a5656c71abb0e8.png",
+    "characters/.generated/dialogue-portraits/5b79c5f896d2b8f439e5274d.webp": "images/731ff8cd5f43fa21d275bd2e7090c3ca.webp",
+    "731ff8cd5f43fa21d275bd2e7090c3ca": "images/731ff8cd5f43fa21d275bd2e7090c3ca.webp",
+    "characters/jimeng-2026-12-03-2330.png": "images/5f2038fabe666c0675679e4c4372b3f5.png",
+    "5f2038fabe666c0675679e4c4372b3f5": "images/5f2038fabe666c0675679e4c4372b3f5.png",
+    "characters/.generated/dialogue-portraits/135ff1fe7329683f69d65495.webp": "images/500066ed41e50c42d7a4a8506d0cd053.webp",
+    "500066ed41e50c42d7a4a8506d0cd053": "images/500066ed41e50c42d7a4a8506d0cd053.webp",
+    "characters/jimeng-2026-12-03-5537.png": "images/a4c7cd2c135a7574419204c16e1f57fa.png",
+    "a4c7cd2c135a7574419204c16e1f57fa": "images/a4c7cd2c135a7574419204c16e1f57fa.png",
+    "characters/.generated/dialogue-portraits/7c1f8dc9efda75f2fe7eac26.webp": "images/b9e51212832c31598c2e2d2a9b5fec4a.webp",
+    "b9e51212832c31598c2e2d2a9b5fec4a": "images/b9e51212832c31598c2e2d2a9b5fec4a.webp",
+    "characters/jimeng-2026-12-03-6293.png": "images/66993679c87de6ab3aa441ed5dd0ab5e.png",
+    "66993679c87de6ab3aa441ed5dd0ab5e": "images/66993679c87de6ab3aa441ed5dd0ab5e.png",
+    "characters/.generated/dialogue-portraits/f15f439c275ddd7751f0520e.webp": "images/9eec8b9cae0449fb742cbdc99ae266cd.webp",
+    "9eec8b9cae0449fb742cbdc99ae266cd": "images/9eec8b9cae0449fb742cbdc99ae266cd.webp",
+    "characters/jimeng-2026-12-03-6780.png": "images/6d69292192f21843d2a63c11f9793efd.png",
+    "6d69292192f21843d2a63c11f9793efd": "images/6d69292192f21843d2a63c11f9793efd.png",
+    "characters/.generated/dialogue-portraits/0e0a34d09f035ae908454945.webp": "images/926174b53bcfd7795974be6ec440e0ba.webp",
+    "926174b53bcfd7795974be6ec440e0ba": "images/926174b53bcfd7795974be6ec440e0ba.webp",
+    "characters/纠结，害羞.png": "images/81806bd32f3e2d6e6fd003b83fb0b3ae.png",
+    "81806bd32f3e2d6e6fd003b83fb0b3ae": "images/81806bd32f3e2d6e6fd003b83fb0b3ae.png",
+    "characters/.generated/dialogue-portraits/7880840b8d011d887dc5893c.webp": "images/e446c2c57d96ac42e728510f9ad7efb1.webp",
+    "e446c2c57d96ac42e728510f9ad7efb1": "images/e446c2c57d96ac42e728510f9ad7efb1.webp",
+    "characters/平静-2.png": "images/46b3fbee16c2b3c6d5f0c3c7d069fa92.png",
+    "46b3fbee16c2b3c6d5f0c3c7d069fa92": "images/46b3fbee16c2b3c6d5f0c3c7d069fa92.png",
+    "characters/.generated/dialogue-portraits/b67dea81259d26c13512c07c.webp": "images/8d9c1d970289930cb6f8dc2e0abbe190.webp",
+    "8d9c1d970289930cb6f8dc2e0abbe190": "images/8d9c1d970289930cb6f8dc2e0abbe190.webp",
+    "characters/失望.png": "images/691f4028086f5446c6a4664837915888.png",
+    "691f4028086f5446c6a4664837915888": "images/691f4028086f5446c6a4664837915888.png",
+    "characters/.generated/dialogue-portraits/9443d2221a4a77c77771acad.webp": "images/65287fac548ee17148b494e81d633f30.webp",
+    "65287fac548ee17148b494e81d633f30": "images/65287fac548ee17148b494e81d633f30.webp",
+    "characters/jimeng-2026-12-05-1466.png": "images/66c308255faa34596eead4c00eafddcc.png",
+    "66c308255faa34596eead4c00eafddcc": "images/66c308255faa34596eead4c00eafddcc.png",
+    "characters/.generated/dialogue-portraits/bb04b42c47a95c25314eccc8.webp": "images/1fc212215838f27b1ead4391b5e4b4a9.webp",
+    "1fc212215838f27b1ead4391b5e4b4a9": "images/1fc212215838f27b1ead4391b5e4b4a9.webp",
+    "characters/jimeng-2026-12-05-9178-将人物抠出来.png": "images/1dd17ad72db7fae8ea97f441da680ac1.png",
+    "1dd17ad72db7fae8ea97f441da680ac1": "images/1dd17ad72db7fae8ea97f441da680ac1.png",
+    "characters/.generated/dialogue-portraits/e242a6ba3ad6e150d40373c1.webp": "images/04a63e755b688743c539b66da96219c3.webp",
+    "04a63e755b688743c539b66da96219c3": "images/04a63e755b688743c539b66da96219c3.webp",
+    "characters/jimeng-2026-12-05-3681-生成一张情绪悲伤激动的图片.png": "images/17b1ce7c9b71e93e9d05b53d92d9d7f7.png",
+    "17b1ce7c9b71e93e9d05b53d92d9d7f7": "images/17b1ce7c9b71e93e9d05b53d92d9d7f7.png",
+    "characters/.generated/dialogue-portraits/4d58333e3ddfde8fe514a3da.webp": "images/3790161046a2d290a3db74278db121ed.webp",
+    "3790161046a2d290a3db74278db121ed": "images/3790161046a2d290a3db74278db121ed.webp",
+    "characters/jimeng-2026-12-03-1272.png": "images/2dc8339bb0a93da553dc7cc613d3705b.png",
+    "2dc8339bb0a93da553dc7cc613d3705b": "images/2dc8339bb0a93da553dc7cc613d3705b.png",
+    "characters/.generated/dialogue-portraits/e37efc7c4acf40c4b273da7b.webp": "images/c6ad0c9e3d1a88454e667b00379d9141.webp",
+    "c6ad0c9e3d1a88454e667b00379d9141": "images/c6ad0c9e3d1a88454e667b00379d9141.webp",
+    "characters/jimeng-2026-12-03-2596.png": "images/0f9f89d4ff2d2d7f3f8881898c4907f9.png",
+    "0f9f89d4ff2d2d7f3f8881898c4907f9": "images/0f9f89d4ff2d2d7f3f8881898c4907f9.png",
+    "characters/.generated/dialogue-portraits/070652ca8f76bf873a2afc64.webp": "images/3280e0157526a713f25b3ed8cab6921e.webp",
+    "3280e0157526a713f25b3ed8cab6921e": "images/3280e0157526a713f25b3ed8cab6921e.webp",
+    "characters/jimeng-2026-12-03-3699.png": "images/3d4208184bd3384507269bcfef1f7b73.png",
+    "3d4208184bd3384507269bcfef1f7b73": "images/3d4208184bd3384507269bcfef1f7b73.png",
+    "characters/.generated/dialogue-portraits/b021c56240021107698fc482.webp": "images/032cf6e37aa4e95b0aea9a72ff569164.webp",
+    "032cf6e37aa4e95b0aea9a72ff569164": "images/032cf6e37aa4e95b0aea9a72ff569164.webp",
+    "characters/jimeng-2026-12-03-7284.png": "images/da0fcd5c1ae10d944205943c8c6dad24.png",
+    "da0fcd5c1ae10d944205943c8c6dad24": "images/da0fcd5c1ae10d944205943c8c6dad24.png",
+    "characters/.generated/dialogue-portraits/ea658a6bea60651420e008eb.webp": "images/fe89041e746a63b1858011adbda1f9bd.webp",
+    "fe89041e746a63b1858011adbda1f9bd": "images/fe89041e746a63b1858011adbda1f9bd.webp",
+    "characters/jimeng-2026-12-03-7332.png": "images/1694eb8702bfc7343255c279525ab9a1.png",
+    "1694eb8702bfc7343255c279525ab9a1": "images/1694eb8702bfc7343255c279525ab9a1.png",
+    "characters/.generated/dialogue-portraits/4509d716f44373cc3fa27e00.webp": "images/2f1da15bc75717d08a1e59c97d7b6634.webp",
+    "2f1da15bc75717d08a1e59c97d7b6634": "images/2f1da15bc75717d08a1e59c97d7b6634.webp",
+    "characters/jimeng-2026-12-03-9990.png": "images/3ede161ebc568f01df424139a12714a0.png",
+    "3ede161ebc568f01df424139a12714a0": "images/3ede161ebc568f01df424139a12714a0.png",
+    "characters/.generated/dialogue-portraits/3c20421ec55ff55767acf60f.webp": "images/61cfb03d8acbbc59aab03acc478c74ad.webp",
+    "61cfb03d8acbbc59aab03acc478c74ad": "images/61cfb03d8acbbc59aab03acc478c74ad.webp",
+    "characters/jimeng-2026-12-03-1674.png": "images/d7508b4b49dc0c6e4f6bca9f27a17fd7.png",
+    "d7508b4b49dc0c6e4f6bca9f27a17fd7": "images/d7508b4b49dc0c6e4f6bca9f27a17fd7.png",
+    "characters/.generated/dialogue-portraits/54c3532039152e594ede70a6.webp": "images/ae52faaaab157c3f621881764af553de.webp",
+    "ae52faaaab157c3f621881764af553de": "images/ae52faaaab157c3f621881764af553de.webp",
+    "characters/jimeng-2026-12-03-1792.png": "images/0f5459977317b33deccec0e800715a36.png",
+    "0f5459977317b33deccec0e800715a36": "images/0f5459977317b33deccec0e800715a36.png",
+    "characters/.generated/dialogue-portraits/73d77c1f1ea78b24a90573d3.webp": "images/6bb819f9953e79ef4f7d659e08a31cc6.webp",
+    "6bb819f9953e79ef4f7d659e08a31cc6": "images/6bb819f9953e79ef4f7d659e08a31cc6.webp",
+    "characters/jimeng-2026-12-03-3022.png": "images/a87fb2920c7abb69101de4a5504238b0.png",
+    "a87fb2920c7abb69101de4a5504238b0": "images/a87fb2920c7abb69101de4a5504238b0.png",
+    "characters/.generated/dialogue-portraits/0b061bdd80c050bd2a4af935.webp": "images/574857c74280235b830fd310b5d75bd7.webp",
+    "574857c74280235b830fd310b5d75bd7": "images/574857c74280235b830fd310b5d75bd7.webp",
+    "characters/jimeng-2026-12-03-4267.png": "images/8ee85bca0b6fd1cb79c999ff40f580e4.png",
+    "8ee85bca0b6fd1cb79c999ff40f580e4": "images/8ee85bca0b6fd1cb79c999ff40f580e4.png",
+    "characters/.generated/dialogue-portraits/a10f9a69da97f613311e4b29.webp": "images/386175fc2368bed2e24d192545c956aa.webp",
+    "386175fc2368bed2e24d192545c956aa": "images/386175fc2368bed2e24d192545c956aa.webp",
+    "characters/jimeng-2026-12-03-7068.png": "images/bb4ec72f171448767f91f6a868badc6c.png",
+    "bb4ec72f171448767f91f6a868badc6c": "images/bb4ec72f171448767f91f6a868badc6c.png",
+    "characters/.generated/dialogue-portraits/e82faa29d927e6f94df1506f.webp": "images/38c26255f2c7fb78bbfa92daba7d2091.webp",
+    "38c26255f2c7fb78bbfa92daba7d2091": "images/38c26255f2c7fb78bbfa92daba7d2091.webp",
+    "characters/jimeng-2026-12-03-9567.png": "images/33aa1965f6407a7d809ee477eb427b26.png",
+    "33aa1965f6407a7d809ee477eb427b26": "images/33aa1965f6407a7d809ee477eb427b26.png",
+    "characters/.generated/dialogue-portraits/260563822b419c61ee84e044.webp": "images/db61df455868c32aa6b8c5128b2edb8c.webp",
+    "db61df455868c32aa6b8c5128b2edb8c": "images/db61df455868c32aa6b8c5128b2edb8c.webp",
+    "characters/jimeng-2026-12-03-9996.png": "images/7bf8a35df63d33f5e719c14033dffbab.png",
+    "7bf8a35df63d33f5e719c14033dffbab": "images/7bf8a35df63d33f5e719c14033dffbab.png",
+    "characters/.generated/dialogue-portraits/7331844cd7bb97731ef5feb0.webp": "images/a2de60931c720c9fb5ee3fd1d27da64b.webp",
+    "a2de60931c720c9fb5ee3fd1d27da64b": "images/a2de60931c720c9fb5ee3fd1d27da64b.webp",
+    "characters/jimeng-2026-12-05-1061-将人物抠出来.png": "images/fc59c0ee98b75c2ffcb62cc17773dbb5.png",
+    "fc59c0ee98b75c2ffcb62cc17773dbb5": "images/fc59c0ee98b75c2ffcb62cc17773dbb5.png",
+    "characters/.generated/dialogue-portraits/2a9d1d1bb3420b6d3da962af.webp": "images/d7e6318cc8dd699d70f83c28e9233ada.webp",
+    "d7e6318cc8dd699d70f83c28e9233ada": "images/d7e6318cc8dd699d70f83c28e9233ada.webp",
+    "characters/jimeng-2026-12-03-3746.png": "images/32e1a17ea39a845c4aab848e18f7bc60.png",
+    "32e1a17ea39a845c4aab848e18f7bc60": "images/32e1a17ea39a845c4aab848e18f7bc60.png",
+    "characters/.generated/dialogue-portraits/b649ca9c4147aa592fc140d1.webp": "images/3503cd1a2f65e480b618bb5369afff9a.webp",
+    "3503cd1a2f65e480b618bb5369afff9a": "images/3503cd1a2f65e480b618bb5369afff9a.webp",
+    "characters/jimeng-2026-12-03-5107.png": "images/7a28a5ec0863a5e448119dbf659ef732.png",
+    "7a28a5ec0863a5e448119dbf659ef732": "images/7a28a5ec0863a5e448119dbf659ef732.png",
+    "characters/.generated/dialogue-portraits/a54fd0a6da4bba47b8e5288d.webp": "images/d5afdf79a08a4bd71ec91c39c926a1dc.webp",
+    "d5afdf79a08a4bd71ec91c39c926a1dc": "images/d5afdf79a08a4bd71ec91c39c926a1dc.webp",
+    "characters/jimeng-2026-12-03-6586.png": "images/f96d3374a0b71d9287965d00db6228d0.png",
+    "f96d3374a0b71d9287965d00db6228d0": "images/f96d3374a0b71d9287965d00db6228d0.png",
+    "characters/.generated/dialogue-portraits/b30e42011ef81bdc8b3821d9.webp": "images/96b3e272c10b13e23d2815e82b43053e.webp",
+    "96b3e272c10b13e23d2815e82b43053e": "images/96b3e272c10b13e23d2815e82b43053e.webp",
+    "characters/jimeng-2026-12-03-6791.png": "images/e4ec6472d3dbc48a8ad6c37a96179daf.png",
+    "e4ec6472d3dbc48a8ad6c37a96179daf": "images/e4ec6472d3dbc48a8ad6c37a96179daf.png",
+    "characters/.generated/dialogue-portraits/5ce3751e203552064ce47e5c.webp": "images/04682ee8848bfcf330784039836033f4.webp",
+    "04682ee8848bfcf330784039836033f4": "images/04682ee8848bfcf330784039836033f4.webp",
+    "characters/jimeng-2026-12-03-8033.png": "images/b9da066b90cb68b134c420aae9fec072.png",
+    "b9da066b90cb68b134c420aae9fec072": "images/b9da066b90cb68b134c420aae9fec072.png",
+    "characters/.generated/dialogue-portraits/5fea96584c719469be3f4560.webp": "images/82cceebd819ce4a30b1b4c2e43d41236.webp",
+    "82cceebd819ce4a30b1b4c2e43d41236": "images/82cceebd819ce4a30b1b4c2e43d41236.webp",
+    "characters/jimeng-2026-12-03-9968.png": "images/5973265f6ba0cc801b0a081712fc5e45.png",
+    "5973265f6ba0cc801b0a081712fc5e45": "images/5973265f6ba0cc801b0a081712fc5e45.png",
+    "characters/.generated/dialogue-portraits/5d8b874c60ab4aa60087e54c.webp": "images/98b6f77de8f455ddee20bec1fba75280.webp",
+    "98b6f77de8f455ddee20bec1fba75280": "images/98b6f77de8f455ddee20bec1fba75280.webp",
+    "characters/jimeng-2026-12-03-1380.png": "images/16045fbb91349fd7a4c9dc0a1f4e5bf9.png",
+    "16045fbb91349fd7a4c9dc0a1f4e5bf9": "images/16045fbb91349fd7a4c9dc0a1f4e5bf9.png",
+    "characters/.generated/dialogue-portraits/15b349449d419660e46547c3.webp": "images/aa99134816dd3aaf9fad4843075b7a4b.webp",
+    "aa99134816dd3aaf9fad4843075b7a4b": "images/aa99134816dd3aaf9fad4843075b7a4b.webp",
+    "characters/jimeng-2026-12-04-3707.png": "images/096be757b7b190a69d25600a4659b4b9.png",
+    "096be757b7b190a69d25600a4659b4b9": "images/096be757b7b190a69d25600a4659b4b9.png",
+    "characters/.generated/dialogue-portraits/4013b3eeda6e30dcef80fe4e.webp": "images/fbebc6bf375792e973343f24ca20b99f.webp",
+    "fbebc6bf375792e973343f24ca20b99f": "images/fbebc6bf375792e973343f24ca20b99f.webp",
+    "characters/jimeng-2026-12-05-7322.png": "images/e15064897232dd1efca8e7447ed9ba42.png",
+    "e15064897232dd1efca8e7447ed9ba42": "images/e15064897232dd1efca8e7447ed9ba42.png",
+    "characters/.generated/dialogue-portraits/6897a2ec90c1a561e1d0d761.webp": "images/0aaf10a349687e545ce0f908c69106e7.webp",
+    "0aaf10a349687e545ce0f908c69106e7": "images/0aaf10a349687e545ce0f908c69106e7.webp",
+    "characters/jimeng-2026-12-05-5588-抠图.png": "images/c7bfcb2092c998f512f0fa8b266ddf55.png",
+    "c7bfcb2092c998f512f0fa8b266ddf55": "images/c7bfcb2092c998f512f0fa8b266ddf55.png",
+    "characters/.generated/dialogue-portraits/1e79d2eb04c1d302f4d02b7f.webp": "images/7d9b22e59eff87732639989af5780af5.webp",
+    "7d9b22e59eff87732639989af5780af5": "images/7d9b22e59eff87732639989af5780af5.webp",
+    "characters/jimeng-2026-12-05-1606-把人物扣下来.png": "images/b59f2cd186995a85caf307577f174075.png",
+    "b59f2cd186995a85caf307577f174075": "images/b59f2cd186995a85caf307577f174075.png",
+    "characters/.generated/dialogue-portraits/819aaf02d37afe28d9e4bf91.webp": "images/7716d8120f9c9f23f45b308a8774b6d4.webp",
+    "7716d8120f9c9f23f45b308a8774b6d4": "images/7716d8120f9c9f23f45b308a8774b6d4.webp",
+    "fonts/licenses/chiron-go-round-tc-chiron-go-round-tc-license-notice.txt": "fonts/0df6f474f815b73a1af7dee218392083.txt",
+    "0df6f474f815b73a1af7dee218392083": "fonts/0df6f474f815b73a1af7dee218392083.txt",
+    "fonts/licenses/chiron-hei-hk-chiron-hei-hk-license-notice.txt": "fonts/b6450745fbe894c4a2aee5ec7757dc71.txt",
+    "b6450745fbe894c4a2aee5ec7757dc71": "fonts/b6450745fbe894c4a2aee5ec7757dc71.txt",
+    "fonts/licenses/chiron-sung-hk-chiron-sung-hk-license-notice.txt": "fonts/6f931c8451946b5e3bb5bdd302ea44a9.txt",
+    "6f931c8451946b5e3bb5bdd302ea44a9": "fonts/6f931c8451946b5e3bb5bdd302ea44a9.txt",
+    "fonts/licenses/dingtalk-jinbuti-dingtalk-jinbuti-license-notice.txt": "fonts/e2dd0c850f0c2e0640bd9c30661cc60b.txt",
+    "e2dd0c850f0c2e0640bd9c30661cc60b": "fonts/e2dd0c850f0c2e0640bd9c30661cc60b.txt",
+    "fonts/licenses/douyin-sans-douyin-sans-license-notice.txt": "fonts/575bfc8e1c3b0bdb65856c278e7d7c23.txt",
+    "575bfc8e1c3b0bdb65856c278e7d7c23": "fonts/575bfc8e1c3b0bdb65856c278e7d7c23.txt",
+    "fonts/licenses/ibm-plex-sans-ibm-plex-sans-license-notice.txt": "fonts/bd88c64f52d7fa9162cafe10d7752251.txt",
+    "bd88c64f52d7fa9162cafe10d7752251": "fonts/bd88c64f52d7fa9162cafe10d7752251.txt",
+    "fonts/licenses/ibm-plex-sans-license.txt": "fonts/df613121e58209d1b51d82f9da35e349.txt",
+    "df613121e58209d1b51d82f9da35e349": "fonts/df613121e58209d1b51d82f9da35e349.txt",
+    "fonts/licenses/lxgw-wenkai-tc-lxgw-wenkai-tc-license-notice.txt": "fonts/020462d86da3e6fabb3d3a1ad5f9820e.txt",
+    "020462d86da3e6fabb3d3a1ad5f9820e": "fonts/020462d86da3e6fabb3d3a1ad5f9820e.txt",
+    "fonts/licenses/ma-shan-zheng-ma-shan-zheng-license-notice.txt": "fonts/28fe8f153c80c4f43441489057748c1c.txt",
+    "28fe8f153c80c4f43441489057748c1c": "fonts/28fe8f153c80c4f43441489057748c1c.txt",
+    "fonts/licenses/noto-sans-sc-noto-sans-sc-license-notice.txt": "fonts/8503f974221c6d744194dcf240cfc696.txt",
+    "8503f974221c6d744194dcf240cfc696": "fonts/8503f974221c6d744194dcf240cfc696.txt",
+    "fonts/licenses/noto-sans-tc-noto-sans-tc-license-notice.txt": "fonts/297fad21ebf8621c55e4b1037b3867ab.txt",
+    "297fad21ebf8621c55e4b1037b3867ab": "fonts/297fad21ebf8621c55e4b1037b3867ab.txt",
+    "fonts/licenses/noto-serif-sc-noto-serif-sc-license-notice.txt": "fonts/fdd991014a49c8793ff6e5b0cdeb1100.txt",
+    "fdd991014a49c8793ff6e5b0cdeb1100": "fonts/fdd991014a49c8793ff6e5b0cdeb1100.txt",
+    "fonts/licenses/noto-serif-tc-noto-serif-tc-license-notice.txt": "fonts/16fe9fce87d7694c387ed73e1ee7cb9e.txt",
+    "16fe9fce87d7694c387ed73e1ee7cb9e": "fonts/16fe9fce87d7694c387ed73e1ee7cb9e.txt",
+    "fonts/licenses/oppo-sans-oppo sans 4.0 license notice.txt": "fonts/feea8954aff500c639bd4435b11e8334.txt",
+    "feea8954aff500c639bd4435b11e8334": "fonts/feea8954aff500c639bd4435b11e8334.txt",
+    "fonts/licenses/oppo-sans-oppo-sans-license-notice.txt": "fonts/918f423d214dbda8f837c01e94570a4f.txt",
+    "918f423d214dbda8f837c01e94570a4f": "fonts/918f423d214dbda8f837c01e94570a4f.txt",
+    "fonts/licenses/plus-jakarta-sans-plus-jakarta-sans-license-notice.txt": "fonts/026d7da455b084cd8d9bc834f3c93ccf.txt",
+    "026d7da455b084cd8d9bc834f3c93ccf": "fonts/026d7da455b084cd8d9bc834f3c93ccf.txt",
+    "fonts/licenses/source-han-sans-sc-license.txt": "fonts/fa04345d2b72aef81ffcfe41c0302b8e.txt",
+    "fa04345d2b72aef81ffcfe41c0302b8e": "fonts/fa04345d2b72aef81ffcfe41c0302b8e.txt",
+    "fonts/licenses/source-han-sans-sc-source-han-sans-sc-license-notice.txt": "fonts/b64ad5d70c760279d1c6e444034ae317.txt",
+    "b64ad5d70c760279d1c6e444034ae317": "fonts/b64ad5d70c760279d1c6e444034ae317.txt",
+    "fonts/licenses/source-han-serif-sc-license.txt": "fonts/9ba403f438f83b43914aa93297c1e063.txt",
+    "9ba403f438f83b43914aa93297c1e063": "fonts/9ba403f438f83b43914aa93297c1e063.txt",
+    "fonts/licenses/source-han-serif-sc-source-han-serif-sc-license-notice.txt": "fonts/3a9517ce5aef6534348afc8865008803.txt",
+    "3a9517ce5aef6534348afc8865008803": "fonts/3a9517ce5aef6534348afc8865008803.txt",
+    "fonts/notosanssc-variable.ttf": "fonts/94cc37fecad01749238020857c47cb86.ttf",
+    "94cc37fecad01749238020857c47cb86": "fonts/94cc37fecad01749238020857c47cb86.ttf",
+    "fonts/plusjakartasans-bold.ttf": "fonts/bac8ecad2d6da4aa6b4200699a80a9dd.ttf",
+    "bac8ecad2d6da4aa6b4200699a80a9dd": "fonts/bac8ecad2d6da4aa6b4200699a80a9dd.ttf",
+    "fonts/plusjakartasans-extrabold.ttf": "fonts/f90855567d2c693a26e66f7184645099.ttf",
+    "f90855567d2c693a26e66f7184645099": "fonts/f90855567d2c693a26e66f7184645099.ttf",
+    "fonts/plusjakartasans-extralight.ttf": "fonts/fdd89758261c9786825d3cdeaf8bc77d.ttf",
+    "fdd89758261c9786825d3cdeaf8bc77d": "fonts/fdd89758261c9786825d3cdeaf8bc77d.ttf",
+    "fonts/plusjakartasans-light.ttf": "fonts/96e9519e0b4b43793371e04336d658cb.ttf",
+    "96e9519e0b4b43793371e04336d658cb": "fonts/96e9519e0b4b43793371e04336d658cb.ttf",
+    "fonts/plusjakartasans-medium.ttf": "fonts/0a825b3e08f62af5a9bc9130843b12ff.ttf",
+    "0a825b3e08f62af5a9bc9130843b12ff": "fonts/0a825b3e08f62af5a9bc9130843b12ff.ttf",
+    "fonts/plusjakartasans-regular.ttf": "fonts/dd3a1370a03dc0f2d7d093bd0ffe7c0b.ttf",
+    "dd3a1370a03dc0f2d7d093bd0ffe7c0b": "fonts/dd3a1370a03dc0f2d7d093bd0ffe7c0b.ttf",
+    "fonts/plusjakartasans-semibold.ttf": "fonts/73de6fb49299ccb6478575127008c120.ttf",
+    "73de6fb49299ccb6478575127008c120": "fonts/73de6fb49299ccb6478575127008c120.ttf",
+    "fonts/plusjakartasans-variable.ttf": "fonts/310b1a7f9485a07139308402422ccbae.ttf",
+    "310b1a7f9485a07139308402422ccbae": "fonts/310b1a7f9485a07139308402422ccbae.ttf",
+    "css-amber-pointer@2x.png": "images/db697f681dbe3c82c78f3797877ba290.png",
+    "尘封的老相册.mp3": "audio/1e82da374b4a21ca3858dbe877caef43.mp3",
+    "开门-肯尼日常-02.ogg": "audio/d034fb2d9181e4235e11bfacc299e82a.ogg",
+    "安详.mp3": "audio/60adec704df1501b328770087820b4b1.mp3",
+    "木地板脚步-橡皮鸭二辑-03.ogg": "audio/7fbbd8bb62424497ca30398a39b92b5e.ogg",
+    "放下书本-肯尼日常-02.ogg": "audio/15c243c3b26cd9bf7d1b36406890cdec.ogg",
+    "物体刮擦-猫头鹰-03.wav": "audio/7aa32bfc2c0e5e51887209f947fd3dad.wav",
+    "黑耀-日常1.mp3": "audio/c4c723bd22c761b741598fbc6f913c63.mp3",
+    "水龙头流水-猫头鹰-01.wav": "audio/17127c9c9b31f515aaed1c2a1140abb7.wav",
+    "玻璃门敲门-大音库-02.mp3": "audio/6fe1b807c5d9e923294c5f91d5d3716b.mp3",
+    "紧张2.mp3": "audio/45ed99a71280a0ad3201c0785a095e9e.mp3",
+    "彷徨的虚幻回忆.mp3": "audio/88bf68b62d64ba9dbc441a8b7ef9d5ed.mp3",
+    "气愤.mp3": "audio/413cb0eecce11431d9625a384f9605c3.mp3",
+    "紧张喘息-猫头鹰-01.wav": "audio/b56b9d259e976c6df89b84e8d61f697c.wav",
+    "伤感2.mp3": "audio/3bf45d08163883dbb10849bfb6658b8b.mp3",
+    "悲伤的过往.mp3": "audio/cd68cbf415e20fe19f2ef19dce9e738a.mp3",
+    "门体活动-橡皮鸭二辑-03.ogg": "audio/43f71392f19ef29d076689dd4240825e.ogg",
+    "富有的日常.mp3": "audio/1ce5b421755b2f6cda348684efdf9280.mp3",
+    "门体吱响-橡皮鸭一辑-01.ogg": "audio/303d53ac660ae19f1881236a724b2efd.ogg",
+    "女鞋行走脚步-猫头鹰-01.wav": "audio/1a9e3a10e8059ff4ce6f2cecf0226f88.wav",
+    "永远的瞬间.mp3": "audio/9bd61c5ee37967d981ed6618a933b8ff.mp3",
+    "温柔.mp3": "audio/78b6d3706c33ebe9a4e76c858ecea606.mp3",
+    "告白或者事后.mp3": "audio/e14191d3bcdf7dcdb3792aa01c9d4839.mp3",
+    "家中.jpg": "images/3c512025f4fc2b09b55795ce3ad52ecf.jpg",
+    "玄关.jpg": "images/8e6903f3e77fb3c6935ba08c5291db4a.jpg",
+    "jimeng-2026-12-05-5116-以@图片1 为唯一参考，完整保留画面所有内容不变：一栋两层日式现代住宅（米白墙面....png": "images/f470563cac6863896feccdae1c3900c2.png",
+    "微信图片_20261205181604_397_56.png": "images/2b7aa926dee7135e56ed83d813a6adda.png",
+    "微信图片_20261205191846_399_56.png": "images/4b94b4da49d50d3e9824f282481c73ff.png",
+    "jimeng-2026-12-05-9089-f42bb3caf2573e3caeaaebcedb82c3a9 改成晚上   ....png": "images/9d07b24f6efb796db268ec06780b86fe.png",
+    "jimeng-2026-12-05-1140-6163075d89125d8949e4491ed2acf748将里面上面写着“....png": "images/28d7ff10a40e2ef2951a549218e8c0d8.png",
+    "微信图片_20261205200940_417_56.png": "images/04f5ca204ed6fe0cc34d1f81613caee4.png",
+    "微信图片_20261205192204_400_56.png": "images/bbe9f40d0a3cde8614ad36bfabe9a623.png",
+    "jimeng-2026-12-05-8128-79f3e5a13c5da93f019531abca7452f2去掉水印并让画面....png": "images/6bedd2cc85cbcc8258aa59018012abf4.png",
+    "jimeng-2026-12-06-8683-4e8b7900edd527e595943eb6743cf540光再昏暗一些，图....png": "images/bfac856a95d211a0f8658c61c1833230.png",
+    "jimeng-2026-12-06-9087-右边的女儿可以再悲伤一点.png": "images/0ec7f80b9cf37b2024f9eb4719c8086d.png",
+    "jimeng-2026-12-06-9716-efcac3671a87241a26f7df0215b103de光线昏暗，并且只....png": "images/d6ae09f7764bb11c3460e44d7eeb156c.png",
+    "jimeng-2026-12-06-5243-月光再暗一些，母亲脸上流露淡淡的悲伤，没有眼泪.png": "images/f5b45b6eccccffa893188ffdd39790b7.png",
+    "jimeng-2026-12-06-5781-泪痕是干的，会让纸在上面留下皱纹.png": "images/dc29db6c4d5919d83f146b7872be6f05.png",
+    "jimeng-2026-12-06-9667-夜深，5e356f1c0b98bea993bdc0812dad2c4c客厅只亮着....png": "images/3f0d167b86ce88652da204bb13a4fd09.png",
+    "jimeng-2026-12-06-3587-4e8401202be093fd32695b72cac9332d清晰一些.png": "images/4896ee862934397f9338c15411a13796.png",
+    "jimeng-2026-12-07-5400-女生手背向上，手心向下，向小女孩做出抓取的样子，表情改的很严肃，男生视线再向下一....png": "images/5b26c56d22aa944e10845cdab4851ca6.png",
+    "担心.png": "images/a6f92be10fb7cc09aaaed3596c64fe99.png",
+    "a34b052e30715e6cd9cd8df5.webp": "images/984c1919dd70c83c9c07949636d7bb91.webp",
+    "尴尬.png": "images/101fdad615857f8da0370c3b57a87c16.png",
+    "dca75fdcf346c66bca83d10b.webp": "images/46d0cd1722ee864369439989d286d858.webp",
+    "高兴.png": "images/261f38f24bc2ad7a0bcc6d8728aa88e0.png",
+    "c841be48009bae4c09d26222.webp": "images/82f98045983bbc752a2508fd5033c6f1.webp",
+    "害羞.png": "images/fc2592d4290495c5a0f27f44f1e8d623.png",
+    "87b2ce04e96ecc655068142c.webp": "images/3c8244e46356ab5ceb6e63a0a197d070.webp",
+    "平静.png": "images/5eb6d4127caddb9a3098f39d97201350.png",
+    "984043bba961275cb40aa7d6.webp": "images/80219fe9a92f946e35158346f201f67b.webp",
+    "失落.png": "images/5e5b8f1f7bca597c9e1a5ae53a9e3690.png",
+    "88a35afd9327003973940c03.webp": "images/a985033c63cfd76e212ac5faf8284567.webp",
+    "jimeng-2026-12-05-1567.png": "images/457b5c71349ed0567f0a03a57d9ae7f6.png",
+    "73df8e2304153f8d432e212f.webp": "images/b759b32b2a41a0f29d971f666a815db6.webp",
+    "jimeng-2026-12-05-2925.png": "images/0a7faa2b586dfe02f9333c91c6237641.png",
+    "0fa28d75f2a6756ab24b3a83.webp": "images/b80debe9598f23c0bbf535600f725a7d.webp",
+    "jimeng-2026-12-05-7345.png": "images/c2b68f9adafec0f31c37506b5beba217.png",
+    "ada60035fa82645f7f15111a.webp": "images/b38fdd9868e8af0cf906b0b979fd93c7.webp",
+    "jimeng-2026-12-05-1707-抠图.png": "images/135c2c124435656bce6aafde905ac3b5.png",
+    "7f80b5fdf60194230c3b18e8.webp": "images/841419118b8dffd2341a378692332245.webp",
+    "jimeng-2026-12-03-1233.png": "images/ccfbdba327d84d82d7a5656c71abb0e8.png",
+    "5b79c5f896d2b8f439e5274d.webp": "images/731ff8cd5f43fa21d275bd2e7090c3ca.webp",
+    "jimeng-2026-12-03-2330.png": "images/5f2038fabe666c0675679e4c4372b3f5.png",
+    "135ff1fe7329683f69d65495.webp": "images/500066ed41e50c42d7a4a8506d0cd053.webp",
+    "jimeng-2026-12-03-5537.png": "images/a4c7cd2c135a7574419204c16e1f57fa.png",
+    "7c1f8dc9efda75f2fe7eac26.webp": "images/b9e51212832c31598c2e2d2a9b5fec4a.webp",
+    "jimeng-2026-12-03-6293.png": "images/66993679c87de6ab3aa441ed5dd0ab5e.png",
+    "f15f439c275ddd7751f0520e.webp": "images/9eec8b9cae0449fb742cbdc99ae266cd.webp",
+    "jimeng-2026-12-03-6780.png": "images/6d69292192f21843d2a63c11f9793efd.png",
+    "0e0a34d09f035ae908454945.webp": "images/926174b53bcfd7795974be6ec440e0ba.webp",
+    "纠结，害羞.png": "images/81806bd32f3e2d6e6fd003b83fb0b3ae.png",
+    "7880840b8d011d887dc5893c.webp": "images/e446c2c57d96ac42e728510f9ad7efb1.webp",
+    "平静-2.png": "images/46b3fbee16c2b3c6d5f0c3c7d069fa92.png",
+    "b67dea81259d26c13512c07c.webp": "images/8d9c1d970289930cb6f8dc2e0abbe190.webp",
+    "失望.png": "images/691f4028086f5446c6a4664837915888.png",
+    "9443d2221a4a77c77771acad.webp": "images/65287fac548ee17148b494e81d633f30.webp",
+    "jimeng-2026-12-05-1466.png": "images/66c308255faa34596eead4c00eafddcc.png",
+    "bb04b42c47a95c25314eccc8.webp": "images/1fc212215838f27b1ead4391b5e4b4a9.webp",
+    "jimeng-2026-12-05-9178-将人物抠出来.png": "images/1dd17ad72db7fae8ea97f441da680ac1.png",
+    "e242a6ba3ad6e150d40373c1.webp": "images/04a63e755b688743c539b66da96219c3.webp",
+    "jimeng-2026-12-05-3681-生成一张情绪悲伤激动的图片.png": "images/17b1ce7c9b71e93e9d05b53d92d9d7f7.png",
+    "4d58333e3ddfde8fe514a3da.webp": "images/3790161046a2d290a3db74278db121ed.webp",
+    "jimeng-2026-12-03-1272.png": "images/2dc8339bb0a93da553dc7cc613d3705b.png",
+    "e37efc7c4acf40c4b273da7b.webp": "images/c6ad0c9e3d1a88454e667b00379d9141.webp",
+    "jimeng-2026-12-03-2596.png": "images/0f9f89d4ff2d2d7f3f8881898c4907f9.png",
+    "070652ca8f76bf873a2afc64.webp": "images/3280e0157526a713f25b3ed8cab6921e.webp",
+    "jimeng-2026-12-03-3699.png": "images/3d4208184bd3384507269bcfef1f7b73.png",
+    "b021c56240021107698fc482.webp": "images/032cf6e37aa4e95b0aea9a72ff569164.webp",
+    "jimeng-2026-12-03-7284.png": "images/da0fcd5c1ae10d944205943c8c6dad24.png",
+    "ea658a6bea60651420e008eb.webp": "images/fe89041e746a63b1858011adbda1f9bd.webp",
+    "jimeng-2026-12-03-7332.png": "images/1694eb8702bfc7343255c279525ab9a1.png",
+    "4509d716f44373cc3fa27e00.webp": "images/2f1da15bc75717d08a1e59c97d7b6634.webp",
+    "jimeng-2026-12-03-9990.png": "images/3ede161ebc568f01df424139a12714a0.png",
+    "3c20421ec55ff55767acf60f.webp": "images/61cfb03d8acbbc59aab03acc478c74ad.webp",
+    "jimeng-2026-12-03-1674.png": "images/d7508b4b49dc0c6e4f6bca9f27a17fd7.png",
+    "54c3532039152e594ede70a6.webp": "images/ae52faaaab157c3f621881764af553de.webp",
+    "jimeng-2026-12-03-1792.png": "images/0f5459977317b33deccec0e800715a36.png",
+    "73d77c1f1ea78b24a90573d3.webp": "images/6bb819f9953e79ef4f7d659e08a31cc6.webp",
+    "jimeng-2026-12-03-3022.png": "images/a87fb2920c7abb69101de4a5504238b0.png",
+    "0b061bdd80c050bd2a4af935.webp": "images/574857c74280235b830fd310b5d75bd7.webp",
+    "jimeng-2026-12-03-4267.png": "images/8ee85bca0b6fd1cb79c999ff40f580e4.png",
+    "a10f9a69da97f613311e4b29.webp": "images/386175fc2368bed2e24d192545c956aa.webp",
+    "jimeng-2026-12-03-7068.png": "images/bb4ec72f171448767f91f6a868badc6c.png",
+    "e82faa29d927e6f94df1506f.webp": "images/38c26255f2c7fb78bbfa92daba7d2091.webp",
+    "jimeng-2026-12-03-9567.png": "images/33aa1965f6407a7d809ee477eb427b26.png",
+    "260563822b419c61ee84e044.webp": "images/db61df455868c32aa6b8c5128b2edb8c.webp",
+    "jimeng-2026-12-03-9996.png": "images/7bf8a35df63d33f5e719c14033dffbab.png",
+    "7331844cd7bb97731ef5feb0.webp": "images/a2de60931c720c9fb5ee3fd1d27da64b.webp",
+    "jimeng-2026-12-05-1061-将人物抠出来.png": "images/fc59c0ee98b75c2ffcb62cc17773dbb5.png",
+    "2a9d1d1bb3420b6d3da962af.webp": "images/d7e6318cc8dd699d70f83c28e9233ada.webp",
+    "jimeng-2026-12-03-3746.png": "images/32e1a17ea39a845c4aab848e18f7bc60.png",
+    "b649ca9c4147aa592fc140d1.webp": "images/3503cd1a2f65e480b618bb5369afff9a.webp",
+    "jimeng-2026-12-03-5107.png": "images/7a28a5ec0863a5e448119dbf659ef732.png",
+    "a54fd0a6da4bba47b8e5288d.webp": "images/d5afdf79a08a4bd71ec91c39c926a1dc.webp",
+    "jimeng-2026-12-03-6586.png": "images/f96d3374a0b71d9287965d00db6228d0.png",
+    "b30e42011ef81bdc8b3821d9.webp": "images/96b3e272c10b13e23d2815e82b43053e.webp",
+    "jimeng-2026-12-03-6791.png": "images/e4ec6472d3dbc48a8ad6c37a96179daf.png",
+    "5ce3751e203552064ce47e5c.webp": "images/04682ee8848bfcf330784039836033f4.webp",
+    "jimeng-2026-12-03-8033.png": "images/b9da066b90cb68b134c420aae9fec072.png",
+    "5fea96584c719469be3f4560.webp": "images/82cceebd819ce4a30b1b4c2e43d41236.webp",
+    "jimeng-2026-12-03-9968.png": "images/5973265f6ba0cc801b0a081712fc5e45.png",
+    "5d8b874c60ab4aa60087e54c.webp": "images/98b6f77de8f455ddee20bec1fba75280.webp",
+    "jimeng-2026-12-03-1380.png": "images/16045fbb91349fd7a4c9dc0a1f4e5bf9.png",
+    "15b349449d419660e46547c3.webp": "images/aa99134816dd3aaf9fad4843075b7a4b.webp",
+    "jimeng-2026-12-04-3707.png": "images/096be757b7b190a69d25600a4659b4b9.png",
+    "4013b3eeda6e30dcef80fe4e.webp": "images/fbebc6bf375792e973343f24ca20b99f.webp",
+    "jimeng-2026-12-05-7322.png": "images/e15064897232dd1efca8e7447ed9ba42.png",
+    "6897a2ec90c1a561e1d0d761.webp": "images/0aaf10a349687e545ce0f908c69106e7.webp",
+    "jimeng-2026-12-05-5588-抠图.png": "images/c7bfcb2092c998f512f0fa8b266ddf55.png",
+    "1e79d2eb04c1d302f4d02b7f.webp": "images/7d9b22e59eff87732639989af5780af5.webp",
+    "jimeng-2026-12-05-1606-把人物扣下来.png": "images/b59f2cd186995a85caf307577f174075.png",
+    "819aaf02d37afe28d9e4bf91.webp": "images/7716d8120f9c9f23f45b308a8774b6d4.webp",
+    "chiron-go-round-tc-chiron-go-round-tc-license-notice.txt": "fonts/0df6f474f815b73a1af7dee218392083.txt",
+    "chiron-hei-hk-chiron-hei-hk-license-notice.txt": "fonts/b6450745fbe894c4a2aee5ec7757dc71.txt",
+    "chiron-sung-hk-chiron-sung-hk-license-notice.txt": "fonts/6f931c8451946b5e3bb5bdd302ea44a9.txt",
+    "dingtalk-jinbuti-dingtalk-jinbuti-license-notice.txt": "fonts/e2dd0c850f0c2e0640bd9c30661cc60b.txt",
+    "douyin-sans-douyin-sans-license-notice.txt": "fonts/575bfc8e1c3b0bdb65856c278e7d7c23.txt",
+    "ibm-plex-sans-ibm-plex-sans-license-notice.txt": "fonts/bd88c64f52d7fa9162cafe10d7752251.txt",
+    "ibm-plex-sans-license.txt": "fonts/df613121e58209d1b51d82f9da35e349.txt",
+    "lxgw-wenkai-tc-lxgw-wenkai-tc-license-notice.txt": "fonts/020462d86da3e6fabb3d3a1ad5f9820e.txt",
+    "ma-shan-zheng-ma-shan-zheng-license-notice.txt": "fonts/28fe8f153c80c4f43441489057748c1c.txt",
+    "noto-sans-sc-noto-sans-sc-license-notice.txt": "fonts/8503f974221c6d744194dcf240cfc696.txt",
+    "noto-sans-tc-noto-sans-tc-license-notice.txt": "fonts/297fad21ebf8621c55e4b1037b3867ab.txt",
+    "noto-serif-sc-noto-serif-sc-license-notice.txt": "fonts/fdd991014a49c8793ff6e5b0cdeb1100.txt",
+    "noto-serif-tc-noto-serif-tc-license-notice.txt": "fonts/16fe9fce87d7694c387ed73e1ee7cb9e.txt",
+    "oppo-sans-oppo sans 4.0 license notice.txt": "fonts/feea8954aff500c639bd4435b11e8334.txt",
+    "oppo-sans-oppo-sans-license-notice.txt": "fonts/918f423d214dbda8f837c01e94570a4f.txt",
+    "plus-jakarta-sans-plus-jakarta-sans-license-notice.txt": "fonts/026d7da455b084cd8d9bc834f3c93ccf.txt",
+    "source-han-sans-sc-license.txt": "fonts/fa04345d2b72aef81ffcfe41c0302b8e.txt",
+    "source-han-sans-sc-source-han-sans-sc-license-notice.txt": "fonts/b64ad5d70c760279d1c6e444034ae317.txt",
+    "source-han-serif-sc-license.txt": "fonts/9ba403f438f83b43914aa93297c1e063.txt",
+    "source-han-serif-sc-source-han-serif-sc-license-notice.txt": "fonts/3a9517ce5aef6534348afc8865008803.txt",
+    "notosanssc-variable.ttf": "fonts/94cc37fecad01749238020857c47cb86.ttf",
+    "plusjakartasans-bold.ttf": "fonts/bac8ecad2d6da4aa6b4200699a80a9dd.ttf",
+    "plusjakartasans-extrabold.ttf": "fonts/f90855567d2c693a26e66f7184645099.ttf",
+    "plusjakartasans-extralight.ttf": "fonts/fdd89758261c9786825d3cdeaf8bc77d.ttf",
+    "plusjakartasans-light.ttf": "fonts/96e9519e0b4b43793371e04336d658cb.ttf",
+    "plusjakartasans-medium.ttf": "fonts/0a825b3e08f62af5a9bc9130843b12ff.ttf",
+    "plusjakartasans-regular.ttf": "fonts/dd3a1370a03dc0f2d7d093bd0ffe7c0b.ttf",
+    "plusjakartasans-semibold.ttf": "fonts/73de6fb49299ccb6478575127008c120.ttf",
+    "plusjakartasans-variable.ttf": "fonts/310b1a7f9485a07139308402422ccbae.ttf"
+  },
+  "galleryThumbnails": {
+    "version": 1,
+    "maxEdge": 512,
+    "variants": {
+      "images/2b7aa926dee7135e56ed83d813a6adda.png": "gallery-thumbnails/2b7aa926dee7135e56ed83d813a6adda.webp",
+      "images/4b94b4da49d50d3e9824f282481c73ff.png": "gallery-thumbnails/4b94b4da49d50d3e9824f282481c73ff.webp",
+      "images/3c512025f4fc2b09b55795ce3ad52ecf.jpg": "gallery-thumbnails/3c512025f4fc2b09b55795ce3ad52ecf.webp",
+      "images/bbe9f40d0a3cde8614ad36bfabe9a623.png": "gallery-thumbnails/bbe9f40d0a3cde8614ad36bfabe9a623.webp",
+      "images/04f5ca204ed6fe0cc34d1f81613caee4.png": "gallery-thumbnails/04f5ca204ed6fe0cc34d1f81613caee4.webp",
+      "images/8e6903f3e77fb3c6935ba08c5291db4a.jpg": "gallery-thumbnails/8e6903f3e77fb3c6935ba08c5291db4a.webp",
+      "images/28d7ff10a40e2ef2951a549218e8c0d8.png": "gallery-thumbnails/28d7ff10a40e2ef2951a549218e8c0d8.webp",
+      "images/f470563cac6863896feccdae1c3900c2.png": "gallery-thumbnails/f470563cac6863896feccdae1c3900c2.webp",
+      "images/6bedd2cc85cbcc8258aa59018012abf4.png": "gallery-thumbnails/6bedd2cc85cbcc8258aa59018012abf4.webp",
+      "images/4896ee862934397f9338c15411a13796.png": "gallery-thumbnails/4896ee862934397f9338c15411a13796.webp",
+      "images/9d07b24f6efb796db268ec06780b86fe.png": "gallery-thumbnails/9d07b24f6efb796db268ec06780b86fe.webp",
+      "images/f5b45b6eccccffa893188ffdd39790b7.png": "gallery-thumbnails/f5b45b6eccccffa893188ffdd39790b7.webp",
+      "images/dc29db6c4d5919d83f146b7872be6f05.png": "gallery-thumbnails/dc29db6c4d5919d83f146b7872be6f05.webp",
+      "images/bfac856a95d211a0f8658c61c1833230.png": "gallery-thumbnails/bfac856a95d211a0f8658c61c1833230.webp",
+      "images/d6ae09f7764bb11c3460e44d7eeb156c.png": "gallery-thumbnails/d6ae09f7764bb11c3460e44d7eeb156c.webp",
+      "images/0ec7f80b9cf37b2024f9eb4719c8086d.png": "gallery-thumbnails/0ec7f80b9cf37b2024f9eb4719c8086d.webp",
+      "images/3f0d167b86ce88652da204bb13a4fd09.png": "gallery-thumbnails/3f0d167b86ce88652da204bb13a4fd09.webp",
+      "images/5b26c56d22aa944e10845cdab4851ca6.png": "gallery-thumbnails/5b26c56d22aa944e10845cdab4851ca6.webp"
+    }
+  }
+}
