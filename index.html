@@ -23,5 +23,55 @@
   <body>
     <div id="app"></div>
     <script src="./process-shim.js"></script>
+
+    <!--
+      BGM 预热：引擎播放 BGM 时不会等待音频下载完成（fire-and-forget），
+      在慢速网络上会出现"画面已经推进、音乐几十秒后才响"的错位。
+      这里在首屏资源就绪后，按剧情顺序把 12 首 BGM 依次拉进 HTTP 缓存，
+      之后引擎播放时直接命中缓存，音乐就能和画面同步。
+    -->
+    <script>
+      (function () {
+        var BGM = [
+          "audio/1e82da374b4a21ca3858dbe877caef43.mp3",
+          "audio/60adec704df1501b328770087820b4b1.mp3",
+          "audio/c4c723bd22c761b741598fbc6f913c63.mp3",
+          "audio/45ed99a71280a0ad3201c0785a095e9e.mp3",
+          "audio/88bf68b62d64ba9dbc441a8b7ef9d5ed.mp3",
+          "audio/413cb0eecce11431d9625a384f9605c3.mp3",
+          "audio/3bf45d08163883dbb10849bfb6658b8b.mp3",
+          "audio/cd68cbf415e20fe19f2ef19dce9e738a.mp3",
+          "audio/1ce5b421755b2f6cda348684efdf9280.mp3",
+          "audio/9bd61c5ee37967d981ed6618a933b8ff.mp3",
+          "audio/78b6d3706c33ebe9a4e76c858ecea606.mp3",
+          "audio/e14191d3bcdf7dcdb3792aa01c9d4839.mp3"
+        ];
+        var BASE = "./assets/";
+        var idx = 0;
+        var started = false;
+
+        function next() {
+          if (idx >= BGM.length) return;
+          var url = BASE + BGM[idx++];
+          try {
+            fetch(url, { cache: "force-cache" }).catch(function () {}).then(function () {
+              // 每首之间留一点空隙，避免和场景图抢带宽
+              setTimeout(next, 400);
+            });
+          } catch (e) {
+            setTimeout(next, 400);
+          }
+        }
+
+        function boot() {
+          if (started) return;
+          started = true;
+          setTimeout(next, 3000);
+        }
+
+        if (document.readyState === "complete") boot();
+        else window.addEventListener("load", boot, { once: true });
+      })();
+    </script>
   </body>
 </html>
