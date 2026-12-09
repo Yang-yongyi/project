@@ -1,0 +1,21 @@
+# 构建产物 / 本地临时文件
+*.zip
+*.7z
+*.rar
+dist/
+build/
+out/
+release/
+
+# Windows
+Thumbs.db
+desktop.ini
+*.lnk
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+
+# 日志
+*.log
