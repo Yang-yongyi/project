@@ -1,7 +1,10 @@
 # BUILD · 从源数据到可玩版本
 
-本作由 **LetsGal Studio** 制作并导出，引擎代码不在本仓库。
-仓库里的 `src/` + `assets/` 就是"装配一份可玩版本"所需的全部输入。
+本作由 **LetsGal Studio** 制作并导出。**LetsGal 是第三方非开源引擎**：
+本仓库不包含其源代码，只包含它导出的官方运行时（`player-static/`、`extensions/`、`ui/`）
+以及作者创作的 `src/` + `assets/`。许可范围见 [NOTICE.md](NOTICE.md)。
+
+仓库里的 `src/` + `assets/` 就是"装配一份可玩版本"所需的全部作者输入。
 
 ---
 
@@ -74,11 +77,14 @@
 <仓库根>/
 ├─ index.html            ← 入口（config.json 里 assetsUrl = "./assets/"）
 ├─ config.json
-├─ player-static/        ← 播放器内核（LetsGal Studio 导出）
-├─ extensions/           ← 扩展（.mjs，需要正确的 MIME）
-├─ ui/
+├─ player-static/        ← 播放器内核（LetsGal 官方构建产物，第三方非开源）
+├─ extensions/           ← 扩展（.mjs，需要正确的 MIME；同样是 LetsGal 产物）
+├─ ui/                   ← 默认 UI 布局
 └─ assets/               ← manifest.json / meta.json / chapters / images / audio / fonts
 ```
+
+> `player-static/`、`extensions/`、`ui/` 属于第三方非开源运行时，**不是本项目的代码**，
+> 放在仓库里只为让评审点开链接就能玩。许可声明见 [NOTICE.md](NOTICE.md)。
 
 **线上地址：https://yang-yongyi.github.io/project/**
 
