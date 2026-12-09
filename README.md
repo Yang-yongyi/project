@@ -12,14 +12,23 @@
 
 | 平台 | 获取方式 |
 |---|---|
-| **网页版（推荐，最快）** | `<https://你的试玩地址/web/index.html>` ← 发布前替换；浏览器直接玩，无需下载 |
-| **Windows x64** | [Releases](../../releases) → `门内的春天-1.0.0-win32.zip` → 解压 → 双击 `门内的春天.exe`（免安装） |
-| **macOS（Apple 芯片）** | [Releases](../../releases) → `门内的春天-1.0.0-darwin-arm64.zip` → 解压 → 打开 `门内的春天.app`（首次需「右键 → 打开」绕过 Gatekeeper） |
-| **macOS（Intel）** | [Releases](../../releases) → `门内的春天-1.0.0-darwin-x64.zip` |
-| **Android** | [Releases](../../releases) → `门内的春天-1.0.0-android.zip` → 内含 `门内的春天-1.0.0-debug.apk`（需允许"未知来源"安装） |
-| **30 秒演示** | `<视频链接或仓库内 screenshots/demo.gif>` |
+| **网页版（推荐，最快）** | **https://yang-yongyi.github.io/project/** ← 浏览器直接玩，无需下载 |
+| **Windows x64** | [Releases](../../releases) → `1.0.0win32.zip` → 解压 → 双击 `门内的春天.exe`（免安装） |
+| **macOS（Apple 芯片）** | [Releases](../../releases) → `1.0.0darwinarm64.zip` → 解压 → 打开 `门内的春天.app`（首次需「右键 → 打开」绕过 Gatekeeper） |
+| **macOS（Intel）** | [Releases](../../releases) → `1.0.0darwinx64.zip` |
+| **Android** | [Releases](../../releases) → `1.0.0android.zip` → 内含 `门内的春天-1.0.0-debug.apk`（需允许"未知来源"安装） |
+| **30 秒演示** | `<视频链接>`（录制中） |
 
 > 5 个平台包都是 **v1.0.0**：桌面端构建 `2026-12-09T03:36:51Z`，网页端构建 `2026-12-09T05:15:11Z`。
+
+### 三张关键画面
+
+| | |
+|---|---|
+| ![深夜的书桌](screenshots/01-night-desk.jpg) | ![走廊里的争吵](screenshots/02-hallway-quarrel.jpg) |
+| 序章 · 他还攥着母亲的照片和旧手表 | 间章 · 第一次真正的冲突 |
+| ![门后的小女儿](screenshots/03-daughter-door.jpg) | ![门两侧的两个人](screenshots/04-brother-sister-door.jpg) |
+| 第5章 · 门一关上，笑意就褪了 | 第10章 · 隔着一扇门，各自沉默 |
 
 如果只有一分钟：直接看 `screenshots/` 里的三张关键画面，再决定要不要玩。
 

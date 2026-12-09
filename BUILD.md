@@ -66,26 +66,39 @@
 > 当前播放器**不校验**这两个字段（`ChapterLoader` 只做 `fetch + JSON.parse`），
 > 所以不改也能跑；但如果要交给校验更严的构建，请用 Studio 重新导出。
 
-### C. 网页版（推荐给评审）
+### C. 网页版（本仓库已内置，GitHub Pages 直接跑）
 
-`门内的春天-1.0.0-web.zip` 解压后是**两层结构**（不是单目录站点）：
+仓库根目录本身就是一份可运行的网页版：
 
 ```
-<发布根目录>/
-├─ assets/                ← 资源：manifest.json / meta.json / chapters / images / audio / fonts
-│                          （config.json 里 assetsUrl = "../assets/"）
-└─ web/                   ← 播放器：index.html / config.json / player-static/ / extensions/
+<仓库根>/
+├─ index.html            ← 入口（config.json 里 assetsUrl = "./assets/"）
+├─ config.json
+├─ player-static/        ← 播放器内核（LetsGal Studio 导出）
+├─ extensions/           ← 扩展（.mjs，需要正确的 MIME）
+├─ ui/
+└─ assets/               ← manifest.json / meta.json / chapters / images / audio / fonts
 ```
 
-**发布根目录必须选解压后的那一层**（同时包含 `assets/` 和 `web/`），
-访问入口是 **`/web/index.html`**，不是根路径：
+**线上地址：https://yang-yongyi.github.io/project/**
 
-- 本地验证：`npx serve <发布根目录>` → 打开 `http://localhost:3000/web/index.html`
-- Cloudflare Pages / Netlify：Build output directory 选这一层，然后在浏览器里开 `/web/index.html`
-- 需要 HTTP 环境（`file://` 打不开，ES Module 跨域会失败）
+启用方式：仓库 → Settings → Pages → Source `Deploy from a branch` → Branch `main` + 目录 `/ (root)`。
 
-> 已实测：按上述结构部署后，`../assets/` 解析正常，全站 **0 个 404**。
-> 如果直接发布 `web/` 子目录，会因 `../assets/` 越界而白屏。
+已实测（2026-12-09）：
+
+| 资源 | 状态 | Content-Type |
+|---|---|---|
+| `/index.html` | 200 | `text/html` |
+| `/assets/manifest.json` | 200 | `application/json` |
+| `/player-static/*.js` | 200 | `application/javascript` |
+| `/extensions/*/dist/index.mjs` | 200 | **`text/javascript`** ✅ |
+
+> 关键点：`.mjs` 必须被服务成 JavaScript，否则扩展加载失败会白屏。
+> 仓库根的 `.nojekyll` 就是为绕过 Jekyll 处理、避免 `.mjs` 被当成静态文件忽略。
+> 另外 `.gitignore` 里必须写 `/dist/` 而不是 `dist/`，否则 `extensions/*/dist/` 会被忽略。
+
+导出的 `门内的春天-1.0.0-web.zip` 是两层结构（`assets/` + `web/`，入口 `/web/index.html`），
+适合丢到任意静态托管；本仓库根目录这份是为了 Pages 重新组织过路径的版本。
 
 ## 4. 尾声黑屏的修复（已应用 ✅）
 
