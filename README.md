@@ -17,7 +17,7 @@
 | **macOS（Apple 芯片）** | [Releases](../../releases) → `1.0.0darwinarm64.zip` → 解压 → 打开 `门内的春天.app`（首次需「右键 → 打开」绕过 Gatekeeper） |
 | **macOS（Intel）** | [Releases](../../releases) → `1.0.0darwinx64.zip` |
 | **Android** | [Releases](../../releases) → `1.0.0android.zip` → 内含 `门内的春天-1.0.0-debug.apk`（需允许"未知来源"安装） |
-| **30 秒演示** | `<视频链接>`（录制中） |
+| **演示视频** | **[B 站 · 门内的春天 演示](https://www.bilibili.com/video/BV145Cqz6E3L)**（4 分 54 秒） |
 
 > 5 个平台包都是 **v1.0.0**：桌面端构建 `2026-12-09T03:36:51Z`，网页端构建 `2026-12-09T05:15:11Z`。
 >
@@ -33,7 +33,15 @@
 | ![门后的小女儿](screenshots/03-daughter-door.jpg) | ![门两侧的两个人](screenshots/04-brother-sister-door.jpg) |
 | 第5章 · 门一关上，笑意就褪了 | 第10章 · 隔着一扇门，各自沉默 |
 
-如果只有一分钟：直接看 `screenshots/` 里的三张关键画面，再决定要不要玩。
+如果只有一分钟：**直接看下面这段 4 分 54 秒的演示视频**，或看 `screenshots/` 里的关键画面，再决定要不要玩。
+
+## 演示视频
+
+[![演示视频](screenshots/01-night-desk.jpg)](https://www.bilibili.com/video/BV145Cqz6E3L)
+
+**B 站：https://www.bilibili.com/video/BV145Cqz6E3L**（4 分 54 秒）
+
+视频里依次展示了：标题画面 → 序章（旧手表与空餐桌）→ 间章（走廊争吵）→ 第 10 章（隔着一扇门各自沉默）→ 第 11 章「落幕」后**回到标题**。
 
 ---
 
