@@ -62,7 +62,7 @@
 1. **先看数据。** 13 个章节 JSON 全量解析，统计演出块类型：
    `dialogue 142 / narration 49 / removeCharacter 29 / sound 26 / curtain 26 / scene 23 / destroyScene 10 / ...`
    —— 发现所有章节里**没有 `endChapter`、没有 `returnToEntry`**。
-2. **再看尾声。** 第 11 章只有 5 个块，最后一块是：
+2. **再看尾声。** 第 11 章**修复前只有 5 个块**，最后一块是：
 
    ```json
    {"type":"curtain","props":{"op":"close","mode":"full-screen","curtainSize":"100","color":"#000000","duration":"1000"}}
@@ -157,7 +157,7 @@
 > **我**：`我已在deepseekharness上链接GitHub账号，能否直接使用`
 >
 > **Agent**：（读账号 → 读仓库 → 指出：仓库里 `PROCESS. md` 带了空格、缺源码工程、
-> 190 MB 素材无法通过 API 上传，需要本地推）
+> 152 MB 素材无法通过 API 上传，需要本地推）
 
 ### 5.2 美术生成（即梦 AI）
 
@@ -207,7 +207,8 @@
 `2026-12-09T05:15:11Z`（网页端），已验证：
 
 - 第 11 章 `chapters/ad3506e0e4f1.json` 最后一个块是 `returnToEntry`；
-- 网页版按「zip 根目录 + `/web/index.html`」部署，`../assets/` 解析正常，全站 **0 个 404**。
+- 网页版最终以**仓库根目录**作为站点根（`index.html` + `assets/` + `player-static/`）部署到 GitHub Pages，
+  入口就是 `https://yang-yongyi.github.io/project/`；`assets/manifest.json`、`.mjs` 扩展与图片都验证过 **0 个 404**。
 
 ### 6.2 遗留问题（不影响评审）
 
@@ -219,11 +220,12 @@
 
 ### 6.3 网页版性能专项：首屏 18.2 MB → 7.3 MB（110 s → 约 25 s）
 
-仓库、Release、文档都齐了之后，开始盯"评审点开链接那一刻的体验"。三个现象逐个排：
+仓库、Release、文档都齐了之后，开始盯"评审点开链接那一刻的体验"。四个现象逐个排：
 
 1. 手机端点一次，特效叠一次；
 2. 桌面端"极易卡顿"；
-3. 点「开始游戏」后只看到标题图，像卡死。
+3. 点「开始游戏」后只看到标题图，像卡死；
+4. BGM 比画面晚十几到几十秒才响。
 
 #### 方法：不猜，直接驱动浏览器
 

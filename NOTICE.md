@@ -34,11 +34,16 @@
 
 ## 3. 字体
 
-`assets/fonts/` 下均为开源 / 可商用字体，许可证原文见 `assets/fonts/licenses/`：
+`assets/fonts/` 下**实际随包内置两种字体**：
 
-Noto Sans SC / Noto Serif SC / Noto Sans TC / Noto Serif TC、思源黑体、思源宋体、
-霞鹜文楷 TC、马善政毛笔楷书、抖音美好体、OPPO Sans、Chiron（黑 / 宋 / Go Round）、
-Plus Jakarta Sans、IBM Plex Sans。
+| 字体 | 文件 | 用途 |
+|---|---|---|
+| **Noto Sans SC** | `94cc37…ttf`（变量字体，已子集化到 606 KB / 1,762 字） | 全部中文正文与 UI |
+| **Plus Jakarta Sans** | 7 个字重（约 0.65 MB 合计） | 数字与拉丁字符 |
+
+其余字体的**许可证原文**（Noto Serif SC/TC、思源黑体/宋体、霞鹜文楷 TC、马善政毛笔楷书、
+抖音美好体、OPPO Sans、Chiron、IBM Plex Sans）也保存在 `assets/fonts/licenses/` 下——
+它们是字体库的历史记录，**并不随包分发**，本作没有使用。
 
 ## 4. BGM 与音效
 

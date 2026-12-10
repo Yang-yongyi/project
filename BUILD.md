@@ -28,11 +28,11 @@
 
 | 文件 | 平台 | 内容 |
 |---|---|---|
-| `门内的春天-1.0.0-win32.zip` | Windows x64 | `门内的春天.exe` + `resources/` |
-| `门内的春天-1.0.0-darwin-arm64.zip` | macOS Apple 芯片 | `门内的春天.app` |
-| `门内的春天-1.0.0-darwin-x64.zip` | macOS Intel | `门内的春天.app` |
-| `门内的春天-1.0.0-android.zip` | Android | `门内的春天-1.0.0-debug.apk`（调试签名） |
-| `门内的春天-1.0.0-web.zip` | 浏览器 | `assets/` + `web/`，见 §3 C |
+| `1.0.0win32.zip` | Windows x64 | `门内的春天.exe` + `resources/` |
+| `1.0.0darwinarm64.zip` | macOS Apple 芯片 | `门内的春天.app` |
+| `1.0.0darwinx64.zip` | macOS Intel | `门内的春天.app` |
+| `1.0.0android.zip` | Android | `门内的春天-1.0.0-debug.apk`（调试签名） |
+| `1.0.0web.zip`（原始导出包） | 浏览器 | `assets/` + `web/`，见 §3 C |
 
 ## 2. 源数据 ⇄ 运行时目录的对应关系
 
@@ -106,7 +106,7 @@
 > 仓库根的 `.nojekyll` 就是为绕过 Jekyll 处理、避免 `.mjs` 被当成静态文件忽略。
 > 另外 `.gitignore` 里必须写 `/dist/` 而不是 `dist/`，否则 `extensions/*/dist/` 会被忽略。
 
-导出的 `门内的春天-1.0.0-web.zip` 是两层结构（`assets/` + `web/`，入口 `/web/index.html`），
+导出的 `1.0.0web.zip` 是两层结构（`assets/` + `web/`，入口 `/web/index.html`），
 适合丢到任意静态托管；本仓库根目录这份是为了 Pages 重新组织过路径的版本。
 
 ## 4. 尾声黑屏的修复（已应用 ✅）
