@@ -217,6 +217,41 @@
    不重置音轨。要彻底解决需在 `returnToEntry` 前加一个 `stopSound(BGM)` 块。
 3. 仅适配桌面 16:9；移动端（浏览器）未做触屏适配；网页版依赖 WebGL。
 4. 提交的 Android 包是 debug 构建（`-debug.apk`），体积 177 MB。
+5. **网页版后台标签不暂停 BGM**（详见 §6.4）。
+
+### 6.4 一个查到根因、但主动决定不修的问题
+
+**现象**：有人反馈"关掉游戏后音乐还在响，而且没有窗口、没有任务栏"。
+
+**排查过程**：
+
+1. 先按"壳层没退出"的方向查：读 `main-core.jsc` 的字符串，确认
+   `window-all-closed` / `before-quit` / `will-quit` / `shuttingDown` 都存在，且**没有托盘常驻**逻辑。
+2. 再做实测对照：正常启动后向主窗口发 `WM_CLOSE`，**5 个进程（main / gpu / network / renderer / audio service）2 秒内全部退出**；
+   在**BGM 正在播放**时重复一次，同样 2 秒内退干净。
+3. 让当事人跑 `Get-CimInstance Win32_Process` 按 `ExecutablePath` 过滤，结果**没有任何进程**。
+4. 最后定位到：声音来自 **Chrome 里的网页版标签页**。
+
+**根因**：引擎的「页面隐藏时挂起音频」只在 Android 壳启用——
+
+```js
+installPlayerVisibilityAudioLifecycle({ enabled: androidShell?.pauseInBackground === true, ... })
+```
+
+桌面浏览器这条路是 `false`，所以标签切到后台后 WebAudio 继续循环。安装包不受影响（窗口销毁即渲染进程死亡）。
+
+**为什么决定不修**：
+
+- 触发条件苛刻：必须把标签留在后台不管；"看完关标签"不会遇到；
+- 提交前仓库已冻结（一旦改动就要同步 tag 与 Release 源码快照），
+  在距截止不到 3 小时时，改 `index.html` 的风险大于收益；
+- 这是**第三方引擎的默认行为**，不属于本作内容的缺陷。
+
+**后续方案（已写在 README 已知问题第 6 条）**：
+
+1. 在 `index.html` 里先包一层 `AudioContext` 构造器捕获实例，监听 `visibilitychange` 调用 `suspend()/resume()`（约 10 行，不改引擎）；
+2. 或导出时打开 `pauseInBackground`；
+3. 临时规避：关闭标签页，或在 `chrome://settings/content/sound` 里把该站点静音。
 
 ### 6.3 网页版性能专项：首屏 18.2 MB → 7.3 MB（110 s → 约 25 s）
 
