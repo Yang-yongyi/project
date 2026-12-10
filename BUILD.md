@@ -32,7 +32,7 @@
 | `1.0.0darwinarm64.zip` | macOS Apple 芯片 | `门内的春天.app` |
 | `1.0.0darwinx64.zip` | macOS Intel | `门内的春天.app` |
 | `1.0.0android.zip` | Android | `门内的春天-1.0.0-debug.apk`（调试签名） |
-| `1.0.0web.zip`（原始导出包） | 浏览器 | `assets/` + `web/`，见 §3 C |
+| `1.0.0web.zip`（52 MB，已含优化资源） | 浏览器 | `assets/` + `web/`，见 §3 C |
 
 ## 2. 源数据 ⇄ 运行时目录的对应关系
 
